@@ -1,0 +1,3211 @@
+{
+  "model_version": "wildlife-v3.1",
+  "duration": 3.02,
+  "primary": {
+    "id": "bkcdon",
+    "common": "Black-capped Donacobius",
+    "scientific": "Donacobius atricapilla",
+    "score": 0.7036656737327576
+  },
+  "recording_alternatives": [
+    {
+      "id": "bkcdon",
+      "common": "Black-capped Donacobius",
+      "scientific": "Donacobius atricapilla",
+      "score": 0.7036656737327576
+    },
+    {
+      "id": "22973",
+      "common": "Whistling Grass Frog",
+      "scientific": "Leptodactylus fuscus",
+      "score": 0.14054207503795624
+    },
+    {
+      "id": "compau",
+      "common": "Pauraque",
+      "scientific": "Nyctidromus albicollis",
+      "score": 0.042056500911712646
+    },
+    {
+      "id": "grasal3",
+      "common": "Bluish-grey Saltator",
+      "scientific": "Saltator coerulescens",
+      "score": 0.015895802527666092
+    },
+    {
+      "id": "sobcac1",
+      "common": "Solitary Cacique",
+      "scientific": "Cacicus solitarius",
+      "score": 0.010265994817018509
+    }
+  ],
+  "unified": {
+    "policy_version": "unified-v1.2",
+    "primary": {
+      "id": "taxon:Donacobius atricapilla",
+      "scientific": "Donacobius atricapilla",
+      "common": "Black-capped Donacobius",
+      "reliability": "agreement",
+      "review_required": false,
+      "evidence": [
+        "Both classifiers rank this species first; their shared backbone makes this correlated evidence."
+      ],
+      "sources": [
+        "native",
+        "specialized"
+      ],
+      "native_index": 4286,
+      "native_rank": 1,
+      "specialized_rank": 1,
+      "historical_percentile": null,
+      "first_window": 0,
+      "window_indices": [
+        0
+      ],
+      "intervals": [
+        {
+          "start": 0,
+          "end": 3.02
+        }
+      ],
+      "alert_window_indices": [],
+      "alert_intervals": [],
+      "support_windows": 1,
+      "total_windows": 1
+    },
+    "abstained": false,
+    "reason": "Both classifiers agree and meet their separate margin checks. This is corroborated evidence, not a calibrated presence probability.",
+    "historically_supported_alerts": [],
+    "candidates": [
+      {
+        "id": "taxon:Donacobius atricapilla",
+        "scientific": "Donacobius atricapilla",
+        "common": "Black-capped Donacobius",
+        "reliability": "agreement",
+        "review_required": false,
+        "evidence": [
+          "Both classifiers rank this species first; their shared backbone makes this correlated evidence."
+        ],
+        "sources": [
+          "native",
+          "specialized"
+        ],
+        "native_index": 4286,
+        "native_rank": 1,
+        "specialized_rank": 1,
+        "historical_percentile": null,
+        "first_window": 0,
+        "window_indices": [
+          0
+        ],
+        "intervals": [
+          {
+            "start": 0,
+            "end": 3.02
+          }
+        ],
+        "alert_window_indices": [],
+        "alert_intervals": []
+      },
+      {
+        "id": "taxon:Nyctidromus albicollis",
+        "scientific": "Nyctidromus albicollis",
+        "common": "Pauraque",
+        "reliability": "exploratory",
+        "review_required": false,
+        "evidence": [],
+        "sources": [
+          "native",
+          "specialized"
+        ],
+        "native_index": 8965,
+        "native_rank": 2,
+        "specialized_rank": 3,
+        "historical_percentile": null,
+        "first_window": 0,
+        "window_indices": [
+          0
+        ],
+        "intervals": [
+          {
+            "start": 0,
+            "end": 3.02
+          }
+        ],
+        "alert_window_indices": [],
+        "alert_intervals": []
+      },
+      {
+        "id": "taxon:Cardinalis cardinalis",
+        "scientific": "Cardinalis cardinalis",
+        "common": "",
+        "reliability": "exploratory",
+        "review_required": false,
+        "evidence": [
+          "Outside the specialized focal taxonomy; its forced alternative cannot disprove this species."
+        ],
+        "sources": [
+          "native"
+        ],
+        "native_index": 2247,
+        "native_rank": 3,
+        "specialized_rank": null,
+        "historical_percentile": null,
+        "first_window": 0,
+        "window_indices": [
+          0
+        ],
+        "intervals": [
+          {
+            "start": 0,
+            "end": 3.02
+          }
+        ],
+        "alert_window_indices": [],
+        "alert_intervals": []
+      },
+      {
+        "id": "taxon:Cardinalis sinuatus",
+        "scientific": "Cardinalis sinuatus",
+        "common": "",
+        "reliability": "exploratory",
+        "review_required": false,
+        "evidence": [
+          "Outside the specialized focal taxonomy; its forced alternative cannot disprove this species."
+        ],
+        "sources": [
+          "native"
+        ],
+        "native_index": 2249,
+        "native_rank": 4,
+        "specialized_rank": null,
+        "historical_percentile": null,
+        "first_window": 0,
+        "window_indices": [
+          0
+        ],
+        "intervals": [
+          {
+            "start": 0,
+            "end": 3.02
+          }
+        ],
+        "alert_window_indices": [],
+        "alert_intervals": []
+      },
+      {
+        "id": "taxon:Pterorhinus chinensis",
+        "scientific": "Pterorhinus chinensis",
+        "common": "",
+        "reliability": "exploratory",
+        "review_required": false,
+        "evidence": [
+          "Outside the specialized focal taxonomy; its forced alternative cannot disprove this species."
+        ],
+        "sources": [
+          "native"
+        ],
+        "native_index": 11531,
+        "native_rank": 5,
+        "specialized_rank": null,
+        "historical_percentile": null,
+        "first_window": 0,
+        "window_indices": [
+          0
+        ],
+        "intervals": [
+          {
+            "start": 0,
+            "end": 3.02
+          }
+        ],
+        "alert_window_indices": [],
+        "alert_intervals": []
+      },
+      {
+        "id": "taxon:Leptodactylus fuscus",
+        "scientific": "Leptodactylus fuscus",
+        "common": "Whistling Grass Frog",
+        "reliability": "exploratory",
+        "review_required": false,
+        "evidence": [],
+        "sources": [
+          "native",
+          "specialized"
+        ],
+        "native_index": null,
+        "native_rank": 8,
+        "specialized_rank": 2,
+        "historical_percentile": null,
+        "first_window": 0,
+        "window_indices": [
+          0
+        ],
+        "intervals": [
+          {
+            "start": 0,
+            "end": 3.02
+          }
+        ],
+        "alert_window_indices": [],
+        "alert_intervals": []
+      }
+    ],
+    "windows": [
+      {
+        "primary": {
+          "id": "taxon:Donacobius atricapilla",
+          "scientific": "Donacobius atricapilla",
+          "common": "Black-capped Donacobius",
+          "reliability": "agreement",
+          "review_required": false,
+          "evidence": [
+            "Both classifiers rank this species first; their shared backbone makes this correlated evidence."
+          ],
+          "sources": [
+            "native",
+            "specialized"
+          ],
+          "native_index": 4286,
+          "native_rank": 1,
+          "specialized_rank": 1,
+          "historical_percentile": null,
+          "first_window": 0,
+          "window_indices": [
+            0
+          ],
+          "intervals": [
+            {
+              "start": 0,
+              "end": 3.02
+            }
+          ],
+          "alert_window_indices": [],
+          "alert_intervals": []
+        },
+        "abstained": false,
+        "reason": "Both classifiers agree and meet their separate margin checks. This is corroborated evidence, not a calibrated presence probability.",
+        "sound_context": "Alarm",
+        "historically_supported_alerts": [],
+        "candidates": [
+          {
+            "id": "taxon:Donacobius atricapilla",
+            "scientific": "Donacobius atricapilla",
+            "common": "Black-capped Donacobius",
+            "reliability": "agreement",
+            "review_required": false,
+            "evidence": [
+              "Both classifiers rank this species first; their shared backbone makes this correlated evidence."
+            ],
+            "sources": [
+              "native",
+              "specialized"
+            ],
+            "native_index": 4286,
+            "native_rank": 1,
+            "specialized_rank": 1,
+            "historical_percentile": null,
+            "first_window": 0,
+            "window_indices": [
+              0
+            ],
+            "intervals": [
+              {
+                "start": 0,
+                "end": 3.02
+              }
+            ],
+            "alert_window_indices": [],
+            "alert_intervals": []
+          },
+          {
+            "id": "taxon:Nyctidromus albicollis",
+            "scientific": "Nyctidromus albicollis",
+            "common": "Pauraque",
+            "reliability": "exploratory",
+            "review_required": false,
+            "evidence": [],
+            "sources": [
+              "native",
+              "specialized"
+            ],
+            "native_index": 8965,
+            "native_rank": 2,
+            "specialized_rank": 3,
+            "historical_percentile": null,
+            "first_window": 0,
+            "window_indices": [
+              0
+            ],
+            "intervals": [
+              {
+                "start": 0,
+                "end": 3.02
+              }
+            ],
+            "alert_window_indices": [],
+            "alert_intervals": []
+          },
+          {
+            "id": "taxon:Cardinalis cardinalis",
+            "scientific": "Cardinalis cardinalis",
+            "common": "",
+            "reliability": "exploratory",
+            "review_required": false,
+            "evidence": [
+              "Outside the specialized focal taxonomy; its forced alternative cannot disprove this species."
+            ],
+            "sources": [
+              "native"
+            ],
+            "native_index": 2247,
+            "native_rank": 3,
+            "specialized_rank": null,
+            "historical_percentile": null,
+            "first_window": 0,
+            "window_indices": [
+              0
+            ],
+            "intervals": [
+              {
+                "start": 0,
+                "end": 3.02
+              }
+            ],
+            "alert_window_indices": [],
+            "alert_intervals": []
+          },
+          {
+            "id": "taxon:Cardinalis sinuatus",
+            "scientific": "Cardinalis sinuatus",
+            "common": "",
+            "reliability": "exploratory",
+            "review_required": false,
+            "evidence": [
+              "Outside the specialized focal taxonomy; its forced alternative cannot disprove this species."
+            ],
+            "sources": [
+              "native"
+            ],
+            "native_index": 2249,
+            "native_rank": 4,
+            "specialized_rank": null,
+            "historical_percentile": null,
+            "first_window": 0,
+            "window_indices": [
+              0
+            ],
+            "intervals": [
+              {
+                "start": 0,
+                "end": 3.02
+              }
+            ],
+            "alert_window_indices": [],
+            "alert_intervals": []
+          },
+          {
+            "id": "taxon:Pterorhinus chinensis",
+            "scientific": "Pterorhinus chinensis",
+            "common": "",
+            "reliability": "exploratory",
+            "review_required": false,
+            "evidence": [
+              "Outside the specialized focal taxonomy; its forced alternative cannot disprove this species."
+            ],
+            "sources": [
+              "native"
+            ],
+            "native_index": 11531,
+            "native_rank": 5,
+            "specialized_rank": null,
+            "historical_percentile": null,
+            "first_window": 0,
+            "window_indices": [
+              0
+            ],
+            "intervals": [
+              {
+                "start": 0,
+                "end": 3.02
+              }
+            ],
+            "alert_window_indices": [],
+            "alert_intervals": []
+          },
+          {
+            "id": "taxon:Leptodactylus fuscus",
+            "scientific": "Leptodactylus fuscus",
+            "common": "Whistling Grass Frog",
+            "reliability": "exploratory",
+            "review_required": false,
+            "evidence": [],
+            "sources": [
+              "native",
+              "specialized"
+            ],
+            "native_index": null,
+            "native_rank": 8,
+            "specialized_rank": 2,
+            "historical_percentile": null,
+            "first_window": 0,
+            "window_indices": [
+              0
+            ],
+            "intervals": [
+              {
+                "start": 0,
+                "end": 3.02
+              }
+            ],
+            "alert_window_indices": [],
+            "alert_intervals": []
+          }
+        ]
+      }
+    ],
+    "decision_coverage": 1,
+    "interpretation": "Automatic suggestions, not certainty. Historical alerts keep their original thresholds. Exploratory ranks are not detections; abstention is not proof of absence."
+  },
+  "exploration": {
+    "candidates": [
+      {
+        "id": "native:4286",
+        "index": 4286,
+        "scientific": "Donacobius atricapilla",
+        "common": "Black-capped Donacobius",
+        "kind": "species",
+        "label": "Donacobius atricapilla",
+        "score": 9.4458646774292,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:8965",
+        "index": 8965,
+        "scientific": "Nyctidromus albicollis",
+        "common": "Pauraque",
+        "kind": "species",
+        "label": "Nyctidromus albicollis",
+        "score": 7.228525161743164,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:2247",
+        "index": 2247,
+        "scientific": "Cardinalis cardinalis",
+        "common": "",
+        "kind": "species",
+        "label": "Cardinalis cardinalis",
+        "score": 6.768872261047363,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:2249",
+        "index": 2249,
+        "scientific": "Cardinalis sinuatus",
+        "common": "",
+        "kind": "species",
+        "label": "Cardinalis sinuatus",
+        "score": 6.583708763122559,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:11531",
+        "index": 11531,
+        "scientific": "Pterorhinus chinensis",
+        "common": "",
+        "kind": "species",
+        "label": "Pterorhinus chinensis",
+        "score": 6.42999792098999,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:6815",
+        "index": 6815,
+        "scientific": "Laniarius funebris",
+        "common": "",
+        "kind": "species",
+        "label": "Laniarius funebris",
+        "score": 6.4207940101623535,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:12257",
+        "index": 12257,
+        "scientific": "Saltator coerulescens",
+        "common": "Bluish-grey Saltator",
+        "kind": "species",
+        "label": "Saltator coerulescens",
+        "score": 6.410004615783691,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:7006",
+        "index": 7006,
+        "scientific": "Leptodactylus fuscus",
+        "common": "Whistling Grass Frog",
+        "kind": "species",
+        "label": "Leptodactylus fuscus",
+        "score": 6.294347763061523,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:2703",
+        "index": 2703,
+        "scientific": "Chlorophoneus olivaceus",
+        "common": "",
+        "kind": "species",
+        "label": "Chlorophoneus olivaceus",
+        "score": 6.107575416564941,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:3439",
+        "index": 3439,
+        "scientific": "Corvus corax",
+        "common": "",
+        "kind": "species",
+        "label": "Corvus corax",
+        "score": 5.954895496368408,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:1926",
+        "index": 1926,
+        "scientific": "Cacicus solitarius",
+        "common": "Solitary Cacique",
+        "kind": "species",
+        "label": "Cacicus solitarius",
+        "score": 5.8842058181762695,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:4273",
+        "index": 4273,
+        "scientific": "Dives dives",
+        "common": "",
+        "kind": "species",
+        "label": "Dives dives",
+        "score": 5.812960147857666,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:2226",
+        "index": 2226,
+        "scientific": "Caprimulgus pectoralis",
+        "common": "",
+        "kind": "species",
+        "label": "Caprimulgus pectoralis",
+        "score": 5.684539794921875,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:13053",
+        "index": 13053,
+        "scientific": "Strepera graculina",
+        "common": "",
+        "kind": "species",
+        "label": "Strepera graculina",
+        "score": 5.6640729904174805,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:13502",
+        "index": 13502,
+        "scientific": "Telophorus zeylonus",
+        "common": "",
+        "kind": "species",
+        "label": "Telophorus zeylonus",
+        "score": 5.494340896606445,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:10083",
+        "index": 10083,
+        "scientific": "Pheugopedius mystacalis",
+        "common": "",
+        "kind": "species",
+        "label": "Pheugopedius mystacalis",
+        "score": 5.441134929656982,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:6813",
+        "index": 6813,
+        "scientific": "Laniarius ferrugineus",
+        "common": "",
+        "kind": "species",
+        "label": "Laniarius ferrugineus",
+        "score": 5.366634845733643,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:8943",
+        "index": 8943,
+        "scientific": "Numenius arquata",
+        "common": "",
+        "kind": "species",
+        "label": "Numenius arquata",
+        "score": 5.2584943771362305,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:13706",
+        "index": 13706,
+        "scientific": "Thryophilus nicefori",
+        "common": "",
+        "kind": "species",
+        "label": "Thryophilus nicefori",
+        "score": 5.217891693115234,
+        "status": "exploratory",
+        "peak_window": 0
+      },
+      {
+        "id": "native:10977",
+        "index": 10977,
+        "scientific": "Pomatorhinus musicus",
+        "common": "",
+        "kind": "species",
+        "label": "Pomatorhinus musicus",
+        "score": 5.217205047607422,
+        "status": "exploratory",
+        "peak_window": 0
+      }
+    ],
+    "status": "exploratory_not_validated_alerts",
+    "score_type": "raw native Perch logit; uncalibrated ranking score, not a presence probability",
+    "aggregation": "maximum over five-second windows; not recording-average softmax",
+    "uncertainty_policy": "No OOD rejection threshold validated. Disagreement, margins and distance are advisory, not probabilities.",
+    "taxonomy": {
+      "output_count": 14795,
+      "taxon_count": 14597,
+      "species_name_count": 14593,
+      "complex_count": 4,
+      "sound_event_count": 198,
+      "accepted_taxonomy_status": "Native species labels; not an independent audit of current accepted taxonomic status.",
+      "source": "https://huggingface.co/cgeorgiaw/Perch/resolve/c3c3c816976a6c1bb75140b8fbaef7397a6f708f/assets/labels.csv",
+      "independent_source": "https://huggingface.co/tphakala/Perch-v2/resolve/d1eca4ca7e1fd0f65f50eba85fd58ce91b75219c/labels.txt",
+      "ordered_names_sha256": "e5e044ce013d9eb04d36f4bfbca3ea8df9c0b8409913c7688fdacfe944d63279"
+    }
+  },
+  "species_present": [],
+  "windows": [
+    {
+      "start": 0,
+      "end": 3.02,
+      "focal": [
+        {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.7036656737327576
+        },
+        {
+          "id": "22973",
+          "common": "Whistling Grass Frog",
+          "scientific": "Leptodactylus fuscus",
+          "score": 0.14054207503795624
+        },
+        {
+          "id": "compau",
+          "common": "Pauraque",
+          "scientific": "Nyctidromus albicollis",
+          "score": 0.042056500911712646
+        },
+        {
+          "id": "grasal3",
+          "common": "Bluish-grey Saltator",
+          "scientific": "Saltator coerulescens",
+          "score": 0.015895802527666092
+        },
+        {
+          "id": "sobcac1",
+          "common": "Solitary Cacique",
+          "scientific": "Cacicus solitarius",
+          "score": 0.010265994817018509
+        }
+      ],
+      "detections": [],
+      "soundscape_alternatives": [
+        {
+          "id": "1176823",
+          "common": "Wrestler Frog",
+          "scientific": "Leptodactylus luctator",
+          "alert_eligible": false,
+          "percentile": 1
+        },
+        {
+          "id": "1595929",
+          "common": "Uruguay Harlequin Frog",
+          "scientific": "Lysapsus limellum",
+          "alert_eligible": false,
+          "percentile": 1
+        },
+        {
+          "id": "22956",
+          "common": "Mustached Frog",
+          "scientific": "Leptodactylus mystacinus",
+          "alert_eligible": false,
+          "percentile": 1
+        },
+        {
+          "id": "22983",
+          "common": "Pepper Frog",
+          "scientific": "Leptodactylus labyrinthicus",
+          "alert_eligible": false,
+          "percentile": 1
+        },
+        {
+          "id": "47158son02",
+          "common": "Insect sonotype02",
+          "scientific": "Insect son02",
+          "alert_eligible": false,
+          "percentile": 1
+        }
+      ],
+      "soundscape_scores": [
+        0.006211180124223602,
+        0.968944099378882,
+        1,
+        0.2608695652173913,
+        1,
+        0.37267080745341613,
+        0.7080745341614907,
+        1,
+        0.546583850931677,
+        0.5031055900621118,
+        0.8633540372670807,
+        1,
+        0,
+        0.2981366459627329,
+        0.10559006211180125,
+        0.7763975155279503,
+        0.391304347826087,
+        0.19254658385093168,
+        0.453416149068323,
+        0.024844720496894408,
+        0.2360248447204969,
+        0.2608695652173913,
+        0.08074534161490683,
+        0.9937888198757764,
+        0.2236024844720497,
+        0.4782608695652174,
+        0.6583850931677019,
+        0.06832298136645963,
+        0.2857142857142857,
+        0.2111801242236025,
+        0.5714285714285714,
+        1,
+        0.7204968944099379,
+        0.9627329192546584,
+        1,
+        0.7080745341614907,
+        0.7515527950310559,
+        0.546583850931677,
+        0.45962732919254656,
+        0.906832298136646,
+        0.9440993788819876,
+        0.6273291925465838,
+        0.9813664596273292,
+        0.6459627329192547,
+        0.9627329192546584,
+        0.9627329192546584,
+        0.8819875776397516,
+        0.7080745341614907,
+        0.6335403726708074,
+        0.546583850931677,
+        0.8385093167701864,
+        0.6708074534161491,
+        0.6708074534161491,
+        0.9937888198757764,
+        0.8944099378881988,
+        0.2857142857142857,
+        0.37888198757763975,
+        0.006211180124223602,
+        0.8322981366459627,
+        0.012422360248447204,
+        0.09937888198757763,
+        0.2795031055900621,
+        0.2795031055900621,
+        0.2360248447204969,
+        0.4782608695652174,
+        0.6894409937888198,
+        0.13664596273291926,
+        0.13043478260869565,
+        0,
+        0.2981366459627329,
+        1,
+        0.10559006211180125,
+        0.012422360248447204,
+        0.031055900621118012,
+        0.9565217391304348,
+        0.12422360248447205,
+        0.5590062111801242,
+        0.7701863354037267,
+        0.40372670807453415,
+        0.5031055900621118,
+        0.2546583850931677,
+        0.7018633540372671,
+        1,
+        0.7515527950310559,
+        0.2795031055900621,
+        0.577639751552795,
+        0.055900621118012424,
+        0.043478260869565216,
+        0.09937888198757763,
+        0.4472049689440994,
+        0.2857142857142857,
+        0.15527950310559005,
+        0.6024844720496895,
+        0.2670807453416149,
+        0.17391304347826086,
+        0.5590062111801242,
+        0.9751552795031055,
+        0.4161490683229814,
+        0.6832298136645962,
+        0.09316770186335403,
+        0.6024844720496895,
+        0.6335403726708074,
+        0.18012422360248448,
+        0.5527950310559007,
+        0.049689440993788817,
+        0.5900621118012422,
+        0.06832298136645963,
+        0.7515527950310559,
+        0.6086956521739131,
+        0.8074534161490683,
+        0.09937888198757763,
+        0.6956521739130435,
+        0.7391304347826086,
+        0.422360248447205,
+        0.006211180124223602,
+        0.14906832298136646,
+        0.018633540372670808,
+        0.9503105590062112,
+        0,
+        1,
+        0.08074534161490683,
+        0.018633540372670808,
+        0.2795031055900621,
+        0.9130434782608695,
+        0.11180124223602485,
+        0.2795031055900621,
+        0.8571428571428571,
+        0.37267080745341613,
+        0.043478260869565216,
+        0.40372670807453415,
+        0.6832298136645962,
+        0.2546583850931677,
+        0.4968944099378882,
+        0.7391304347826086,
+        0.6956521739130435,
+        0.6273291925465838,
+        0.08074534161490683,
+        0.3167701863354037,
+        0.5403726708074534,
+        0.6149068322981367,
+        0.906832298136646,
+        0.20496894409937888,
+        0.515527950310559,
+        0.32298136645962733,
+        0,
+        0.84472049689441,
+        0.7142857142857143,
+        1,
+        0.09937888198757763,
+        0.5217391304347826,
+        0.6335403726708074,
+        0.5652173913043478,
+        0.6832298136645962,
+        0,
+        0.2236024844720497,
+        0.11801242236024845,
+        0.4161490683229814,
+        0.4658385093167702,
+        0.7453416149068323,
+        0,
+        0,
+        0.13043478260869565,
+        0.20496894409937888,
+        0.4658385093167702,
+        0.16770186335403728,
+        0.012422360248447204,
+        0.30434782608695654,
+        0,
+        0.6459627329192547,
+        0.9627329192546584,
+        1,
+        0.049689440993788817,
+        0.7515527950310559,
+        0.5341614906832298,
+        0.5031055900621118,
+        0.422360248447205,
+        0.055900621118012424,
+        0.006211180124223602,
+        0.33540372670807456,
+        0.043478260869565216,
+        0.11180124223602485,
+        0.36645962732919257,
+        0.20496894409937888,
+        0.14285714285714285,
+        0.4968944099378882,
+        0.6583850931677019,
+        0.2360248447204969,
+        0.19875776397515527,
+        0.7701863354037267,
+        0.40993788819875776,
+        0.38509316770186336,
+        0.968944099378882,
+        0.037267080745341616,
+        1,
+        0.4472049689440994,
+        0.6086956521739131,
+        0.40372670807453415,
+        0.6521739130434783,
+        0.3105590062111801,
+        0.3416149068322981,
+        0.012422360248447204,
+        0.049689440993788817,
+        0.8757763975155279,
+        0,
+        0.08695652173913043,
+        0.4782608695652174,
+        0.012422360248447204,
+        0.2236024844720497,
+        0.6211180124223602,
+        0.37267080745341613,
+        0.018633540372670808,
+        0.07453416149068323,
+        0.006211180124223602,
+        0.19254658385093168,
+        0.6211180124223602,
+        0.2111801242236025,
+        0.8260869565217391,
+        0.018633540372670808,
+        0.055900621118012424,
+        0.7080745341614907,
+        0.8260869565217391,
+        0.2111801242236025,
+        0.7763975155279503,
+        0.18633540372670807,
+        0.8757763975155279,
+        0.7267080745341615,
+        0.6521739130434783,
+        0.09937888198757763,
+        0.38509316770186336,
+        0.12422360248447205,
+        0.6335403726708074,
+        0.9937888198757764,
+        0.8198757763975155,
+        0.453416149068323
+      ],
+      "exploration": {
+        "candidates": [
+          {
+            "id": "native:4286",
+            "index": 4286,
+            "scientific": "Donacobius atricapilla",
+            "common": "Black-capped Donacobius",
+            "kind": "species",
+            "label": "Donacobius atricapilla",
+            "score": 9.4458646774292,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:8965",
+            "index": 8965,
+            "scientific": "Nyctidromus albicollis",
+            "common": "Pauraque",
+            "kind": "species",
+            "label": "Nyctidromus albicollis",
+            "score": 7.228525161743164,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:2247",
+            "index": 2247,
+            "scientific": "Cardinalis cardinalis",
+            "common": "",
+            "kind": "species",
+            "label": "Cardinalis cardinalis",
+            "score": 6.768872261047363,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:2249",
+            "index": 2249,
+            "scientific": "Cardinalis sinuatus",
+            "common": "",
+            "kind": "species",
+            "label": "Cardinalis sinuatus",
+            "score": 6.583708763122559,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:11531",
+            "index": 11531,
+            "scientific": "Pterorhinus chinensis",
+            "common": "",
+            "kind": "species",
+            "label": "Pterorhinus chinensis",
+            "score": 6.42999792098999,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:6815",
+            "index": 6815,
+            "scientific": "Laniarius funebris",
+            "common": "",
+            "kind": "species",
+            "label": "Laniarius funebris",
+            "score": 6.4207940101623535,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:12257",
+            "index": 12257,
+            "scientific": "Saltator coerulescens",
+            "common": "Bluish-grey Saltator",
+            "kind": "species",
+            "label": "Saltator coerulescens",
+            "score": 6.410004615783691,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:7006",
+            "index": 7006,
+            "scientific": "Leptodactylus fuscus",
+            "common": "Whistling Grass Frog",
+            "kind": "species",
+            "label": "Leptodactylus fuscus",
+            "score": 6.294347763061523,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:2703",
+            "index": 2703,
+            "scientific": "Chlorophoneus olivaceus",
+            "common": "",
+            "kind": "species",
+            "label": "Chlorophoneus olivaceus",
+            "score": 6.107575416564941,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:3439",
+            "index": 3439,
+            "scientific": "Corvus corax",
+            "common": "",
+            "kind": "species",
+            "label": "Corvus corax",
+            "score": 5.954895496368408,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:1926",
+            "index": 1926,
+            "scientific": "Cacicus solitarius",
+            "common": "Solitary Cacique",
+            "kind": "species",
+            "label": "Cacicus solitarius",
+            "score": 5.8842058181762695,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:4273",
+            "index": 4273,
+            "scientific": "Dives dives",
+            "common": "",
+            "kind": "species",
+            "label": "Dives dives",
+            "score": 5.812960147857666,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:2226",
+            "index": 2226,
+            "scientific": "Caprimulgus pectoralis",
+            "common": "",
+            "kind": "species",
+            "label": "Caprimulgus pectoralis",
+            "score": 5.684539794921875,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:13053",
+            "index": 13053,
+            "scientific": "Strepera graculina",
+            "common": "",
+            "kind": "species",
+            "label": "Strepera graculina",
+            "score": 5.6640729904174805,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:13502",
+            "index": 13502,
+            "scientific": "Telophorus zeylonus",
+            "common": "",
+            "kind": "species",
+            "label": "Telophorus zeylonus",
+            "score": 5.494340896606445,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:10083",
+            "index": 10083,
+            "scientific": "Pheugopedius mystacalis",
+            "common": "",
+            "kind": "species",
+            "label": "Pheugopedius mystacalis",
+            "score": 5.441134929656982,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:6813",
+            "index": 6813,
+            "scientific": "Laniarius ferrugineus",
+            "common": "",
+            "kind": "species",
+            "label": "Laniarius ferrugineus",
+            "score": 5.366634845733643,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:8943",
+            "index": 8943,
+            "scientific": "Numenius arquata",
+            "common": "",
+            "kind": "species",
+            "label": "Numenius arquata",
+            "score": 5.2584943771362305,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:13706",
+            "index": 13706,
+            "scientific": "Thryophilus nicefori",
+            "common": "",
+            "kind": "species",
+            "label": "Thryophilus nicefori",
+            "score": 5.217891693115234,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:10977",
+            "index": 10977,
+            "scientific": "Pomatorhinus musicus",
+            "common": "",
+            "kind": "species",
+            "label": "Pomatorhinus musicus",
+            "score": 5.217205047607422,
+            "status": "exploratory"
+          }
+        ],
+        "sound_events": [
+          {
+            "id": "native:335",
+            "index": 335,
+            "scientific": "",
+            "common": "Alarm",
+            "kind": "sound_event",
+            "label": "Alarm",
+            "score": 6.6187238693237305,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:720",
+            "index": 720,
+            "scientific": "",
+            "common": "Animal",
+            "kind": "sound_event",
+            "label": "Animal",
+            "score": 4.788148403167725,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:14459",
+            "index": 14459,
+            "scientific": "",
+            "common": "Wild animals",
+            "kind": "sound_event",
+            "label": "Wild_animals",
+            "score": 4.503641128540039,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:14344",
+            "index": 14344,
+            "scientific": "",
+            "common": "Vehicle",
+            "kind": "sound_event",
+            "label": "Vehicle",
+            "score": 4.428543567657471,
+            "status": "exploratory"
+          },
+          {
+            "id": "native:8314",
+            "index": 8314,
+            "scientific": "",
+            "common": "Motor vehicle (road)",
+            "kind": "sound_event",
+            "label": "Motor_vehicle_(road)",
+            "score": 4.1965813636779785,
+            "status": "exploratory"
+          }
+        ],
+        "uncertainty": {
+          "audible": true,
+          "focal_margin": 0.5631235837936401,
+          "standardized_embedding_rms": 0.978079617023468,
+          "native_focal_disagreement": false,
+          "native_margin": 2.217339515686035,
+          "rejection_applied": false
+        }
+      }
+    }
+  ],
+  "waveform": [
+    -0.0015274595934897661,
+    -0.0025473013520240784,
+    -0.002137779723852873,
+    0.0020287923980504274,
+    0.002072955947369337,
+    -0.002391661051660776,
+    -0.0018908071797341108,
+    -0.002493760548532009,
+    -0.0023463245015591383,
+    -0.0016824505291879177,
+    0.0020705582574009895,
+    0.0016770832007750869,
+    0.001732387812808156,
+    0.0019437822047621012,
+    -0.0017457087524235249,
+    -0.0019369564251974225,
+    0.002277055522426963,
+    -0.0017660557059571147,
+    0.0016679910477250814,
+    0.002214576117694378,
+    -0.0018777040531858802,
+    0.0018300246447324753,
+    -0.0015514327678829432,
+    0.0016185326967388391,
+    0.002469786908477545,
+    0.0023567420430481434,
+    -0.0018674515886232257,
+    -0.00239514815621078,
+    0.002482932060956955,
+    -0.002398413373157382,
+    0.0028931102715432644,
+    -0.002070982940495014,
+    0.001834683120250702,
+    0.0023079640232026577,
+    0.002124336315318942,
+    0.0022103325463831425,
+    -0.0020707680378109217,
+    -0.0025099855847656727,
+    -0.002002687193453312,
+    0.0022281308192759752,
+    -0.0024550477974116802,
+    -0.0016017489833757281,
+    -0.002046694979071617,
+    0.0019133323803544044,
+    -0.0013607428409159184,
+    0.002036182675510645,
+    -0.0018287168350070715,
+    -0.0015116964932531118,
+    -0.0020020445808768272,
+    -0.0016726934118196368,
+    -0.002468452323228121,
+    -0.0027984282933175564,
+    -0.002970736473798752,
+    0.0015785772120580077,
+    -0.002039805054664612,
+    0.0018504131585359573,
+    0.0028503439389169216,
+    -0.0024657580070197582,
+    -0.0026538961101323366,
+    0.0026167260948568583,
+    -0.002104633254930377,
+    0.0018834929214790463,
+    0.0023827115073800087,
+    0.002067464403808117,
+    -0.0017416414339095354,
+    0.0019893047865480185,
+    0.0032613736111670732,
+    0.001429219264537096,
+    0.0018587352242320776,
+    -0.0019249573815613985,
+    0.0015703091630712152,
+    -0.001826853258535266,
+    -0.0019195690983906388,
+    0.001668147393502295,
+    0.001824666396714747,
+    -0.0019687763415277004,
+    -0.002138270065188408,
+    -0.002380815800279379,
+    -0.002255904022604227,
+    0.002215380547568202,
+    -0.0018108425429090858,
+    -0.0026868118438869715,
+    -0.001980491913855076,
+    0.001599558163434267,
+    0.00128356262575835,
+    -0.002293012570589781,
+    -0.0019623888656497,
+    -0.0018818830139935017,
+    -0.0021572583355009556,
+    -0.001962121110409498,
+    0.002365647815167904,
+    -0.0036200140602886677,
+    -0.002803119830787182,
+    0.0028579127974808216,
+    -0.002675522118806839,
+    -0.00206976430490613,
+    -0.0018955814884975553,
+    0.0020908843725919724,
+    0.002053835429251194,
+    0.001659012632444501,
+    0.0023572826758027077,
+    0.002031109295785427,
+    -0.0024013675283640623,
+    0.0014624656178057194,
+    -0.0016788351349532604,
+    0.0013997924979776144,
+    -0.00252365879714489,
+    0.0023455913178622723,
+    -0.0018485169857740402,
+    -0.0015448412159457803,
+    -0.0019666492007672787,
+    0.0015863054431974888,
+    0.001974418293684721,
+    -0.0021851661149412394,
+    0.0019572318997234106,
+    0.001854064641520381,
+    0.0018327945144847035,
+    0.0019286028109490871,
+    -0.001981627196073532,
+    -0.0020697058644145727,
+    -0.002033050637692213,
+    0.001408992218784988,
+    0.0021026073954999447,
+    0.0019273585639894009,
+    -0.0021002432331442833,
+    0.0020640508737415075,
+    -0.0023738997988402843,
+    0.0018912649247795343,
+    -0.0022468117531389,
+    0.0018910231301560998,
+    0.0017641490558162332,
+    0.0017332920106127858,
+    -0.002229839563369751,
+    0.0024406053125858307,
+    -0.00189736089669168,
+    0.0016542506637051702,
+    0.0019478023750707507,
+    -0.0025307703763246536,
+    -0.0017759822076186538,
+    0.0014078231761232018,
+    0.0018431500066071749,
+    -0.0012864600867033005,
+    -0.002270717406645417,
+    -0.0021832981146872044,
+    -0.002174285938963294,
+    -0.0019320135470479727,
+    -0.002649681642651558,
+    -0.002791551873087883,
+    -0.002597714774310589,
+    -0.001953178783878684,
+    -0.0022686365991830826,
+    0.002239386085420847,
+    0.0018997787265107036,
+    0.001856332877650857,
+    0.0028784964233636856,
+    0.0019153967732563615,
+    -0.0026139956898987293,
+    -0.0023146867752075195,
+    -0.0031710313633084297,
+    -0.0016508512198925018,
+    -0.002070869319140911,
+    -0.0020811613649129868,
+    -0.002211394952610135,
+    0.0029870301950722933,
+    -0.0016750028589740396,
+    0.002021100604906678,
+    0.001982580404728651,
+    -0.0020110332407057285,
+    0.0015944393817335367,
+    0.0019485228694975376,
+    0.0026002712547779083,
+    0.0029570648912340403,
+    -0.00159630854614079,
+    0.0019098564516752958,
+    -0.0022830022498965263,
+    -0.0019892894197255373,
+    0.0017551339697092772,
+    0.003082606941461563,
+    -0.002100733108818531,
+    0.0018055130494758487,
+    0.002092286478728056,
+    -0.001332715037278831,
+    0.0015459496062248945,
+    -0.0016109810676425695,
+    -0.002040245570242405,
+    -0.0017139046685770154,
+    -0.0017361636273562908,
+    0.0017847191775217652,
+    0.0019663271959871054,
+    -0.0017656811978667974,
+    0.0017901984974741936,
+    -0.0018729129806160927,
+    0.0013392536202445626,
+    -0.002323929686099291,
+    -0.002377894474193454,
+    0.0026459423825144768,
+    0.0022939476184546947,
+    -0.002261408371850848,
+    0.001683882437646389,
+    0.0019114566966891289,
+    -0.001962660811841488,
+    0.002167193219065666,
+    0.0028745101299136877,
+    0.0019556954503059387,
+    -0.002629200927913189,
+    -0.0025093997828662395,
+    0.0041248076595366,
+    0.005092436447739601,
+    0.00797668844461441,
+    0.010194242000579834,
+    -0.013677706941962242,
+    -0.018134217709302902,
+    0.021805569529533386,
+    0.027024323120713234,
+    -0.034414079040288925,
+    -0.036350544542074203,
+    0.043059565126895905,
+    0.04534201696515083,
+    -0.054567739367485046,
+    -0.06338612735271454,
+    -0.0724823921918869,
+    -0.07254042476415634,
+    -0.07623302191495895,
+    0.08781526237726212,
+    0.09086073935031891,
+    -0.10225851088762283,
+    0.10372114181518555,
+    0.11126621812582016,
+    -0.11723412573337555,
+    0.11778897047042847,
+    0.12054142355918884,
+    0.11802762001752853,
+    0.12897838652133942,
+    -0.1372707337141037,
+    0.14000347256660461,
+    -0.1380923092365265,
+    0.13779640197753906,
+    0.13653038442134857,
+    0.14808130264282227,
+    0.14174994826316833,
+    -0.13710904121398926,
+    0.13997435569763184,
+    -0.1371101438999176,
+    0.1364976465702057,
+    0.13600191473960876,
+    0.13690033555030823,
+    0.13481059670448303,
+    -0.13743218779563904,
+    -0.13579869270324707,
+    0.12279988825321198,
+    -0.12356234341859818,
+    -0.1192995011806488,
+    0.12902265787124634,
+    0.12894102931022644,
+    -0.11770209670066833,
+    0.11207921802997589,
+    -0.11204506456851959,
+    -0.09433102607727051,
+    0.08684432506561279,
+    0.08136782795190811,
+    -0.07400170713663101,
+    0.06732723116874695,
+    0.06235969066619873,
+    0.050589773803949356,
+    -0.04775289446115494,
+    -0.04551711678504944,
+    -0.04326824098825455,
+    0.03259424865245819,
+    -0.03119216486811638,
+    0.028144169598817825,
+    -0.024002626538276672,
+    -0.019105859100818634,
+    0.017209243029356003,
+    -0.012723291292786598,
+    -0.010082429274916649,
+    0.008013224229216576,
+    -0.005343647673726082,
+    -0.00352676585316658,
+    0.0020364196971058846,
+    -0.0021835723891854286,
+    0.0016273180954158306,
+    -0.002041205298155546,
+    0.0020484693814069033,
+    -0.002576617058366537,
+    -0.0020982094574719667,
+    0.0020010662265121937,
+    -0.0020116185769438744,
+    -0.0018715339247137308,
+    0.002160208998247981,
+    -0.002030540956184268,
+    -0.0020552449859678745,
+    0.001972900005057454,
+    0.002507495228201151,
+    -0.0024009656626731157,
+    -0.0019899611361324787,
+    -0.0022177319042384624,
+    0.0027403642889112234,
+    -0.002160194329917431,
+    -0.0026315508875995874,
+    -0.00207849545404315,
+    0.0022977131884545088,
+    0.0014424966648221016,
+    0.002138952724635601,
+    -0.002461448311805725,
+    -0.0015585660003125668,
+    -0.0019669258035719395,
+    0.002435110043734312,
+    0.003344242461025715,
+    -0.0036912676878273487,
+    0.005929235368967056,
+    -0.008840540423989296,
+    -0.011235540732741356,
+    -0.016553130000829697,
+    -0.020377716049551964,
+    -0.023919105529785156,
+    0.029557252302765846,
+    0.03320816904306412,
+    0.038505639880895615,
+    -0.04177834838628769,
+    -0.04807962477207184,
+    -0.05593400076031685,
+    0.06263184547424316,
+    -0.0723053365945816,
+    -0.07759785652160645,
+    -0.07986026257276535,
+    0.09345610439777374,
+    0.09677688032388687,
+    -0.10495470464229584,
+    0.11437077820301056,
+    -0.11518502235412598,
+    -0.12399744242429733,
+    -0.12247339636087418,
+    -0.12462953478097916,
+    -0.13459022343158722,
+    0.13796481490135193,
+    -0.139093279838562,
+    0.1506248414516449,
+    0.1544570028781891,
+    -0.14851590991020203,
+    -0.16218961775302887,
+    -0.18140196800231934,
+    0.18021135032176971,
+    -0.1777815818786621,
+    0.16899526119232178,
+    0.17238368093967438,
+    -0.17705634236335754,
+    -0.1825624406337738,
+    0.1910826861858368,
+    -0.19368743896484375,
+    -0.18791832029819489,
+    -0.17105120420455933,
+    -0.1616673320531845,
+    -0.15799638628959656,
+    -0.14588101208209991,
+    0.1371968388557434,
+    0.12672868371009827,
+    -0.1237843781709671,
+    0.11637748777866364,
+    0.10413758456707001,
+    0.0993906706571579,
+    0.08701755106449127,
+    -0.08282588422298431,
+    0.07397590577602386,
+    0.06931619346141815,
+    -0.05975320190191269,
+    0.05336892604827881,
+    -0.04925873130559921,
+    -0.04417593777179718,
+    0.03995852544903755,
+    0.03484289348125458,
+    -0.03010600619018078,
+    0.024929296225309372,
+    0.022925151512026787,
+    -0.01929023489356041,
+    0.01746535301208496,
+    -0.013272563926875591,
+    -0.008936166763305664,
+    0.006979111582040787,
+    0.00416263472288847,
+    -0.002693387446925044,
+    0.002439483068883419,
+    0.0018899431452155113,
+    0.0016191499307751656,
+    -0.002157650887966156,
+    0.002800708170980215,
+    0.0020715356804430485,
+    0.002546895295381546,
+    0.0025176736526191235,
+    0.0020418199710547924,
+    0.0015049155335873365,
+    0.0012280142400413752,
+    0.002403917023912072,
+    -0.001840810407884419,
+    0.0018166594672948122,
+    -0.0014843614771962166,
+    -0.0017537573585286736,
+    0.0023395810276269913,
+    -0.0015523482579737902,
+    0.0017057377845048904,
+    0.0021154312416911125,
+    0.0016730738570913672,
+    -0.0018973954720422626,
+    0.0014292802661657333,
+    -0.0020569153130054474,
+    -0.001970471814274788,
+    -0.0013697999529540539,
+    -0.002661354374140501,
+    -0.0017407319974154234,
+    0.0019522584043443203,
+    -0.0021792547777295113,
+    -0.002821169560775161,
+    0.0020195385441184044,
+    -0.002339622937142849,
+    -0.0022029848769307137,
+    0.0016785729676485062,
+    0.0018898446578532457,
+    -0.0019051579292863607,
+    0.0024039759300649166,
+    -0.001889705192297697,
+    0.0016491611022502184,
+    0.0025393948890268803,
+    -0.0017861140659078956,
+    -0.0024995561689138412,
+    -0.0016657223459333181,
+    -0.0015938403084874153,
+    -0.0023153619840741158,
+    0.0016678061801940203,
+    -0.0020258408039808273,
+    -0.0023078247904777527,
+    0.001816894393414259,
+    0.0020039116498082876,
+    0.0016250732587650418,
+    0.0031105540692806244,
+    0.0020764763467013836,
+    -0.0018609901890158653,
+    0.0021017224062234163,
+    -0.0017775329761207104,
+    -0.0023342061322182417,
+    0.0020184125751256943,
+    0.00213445583358407,
+    -0.0022197579964995384,
+    0.001871635438874364,
+    0.001961290370672941,
+    -0.001659826491959393,
+    0.00184660404920578,
+    -0.0015208867844194174,
+    0.002235815627500415,
+    0.003028289182111621,
+    0.0022959571797400713,
+    0.002937811892479658,
+    -0.0019057230092585087,
+    -0.0016932975267991424,
+    -0.003936712630093098,
+    -0.0018002582946792245,
+    -0.0018707388080656528,
+    0.0018912949599325657,
+    0.002387308981269598,
+    -0.0017193438252434134,
+    -0.0022343851160258055,
+    -0.0020086877048015594,
+    -0.0019259589025750756,
+    0.0015637042233720422,
+    -0.002398418728262186,
+    -0.002811397658661008,
+    -0.00186072732321918,
+    0.001870766282081604,
+    -0.0027634762227535248,
+    0.0022622658871114254,
+    0.0015561094041913748,
+    -0.001719307852908969,
+    0.002067363355308771,
+    -0.0017397624906152487,
+    0.0025824035983532667,
+    0.0018713725730776787,
+    0.0017742947675287724,
+    0.001424874528311193,
+    0.0022723576985299587,
+    0.0023713018745183945,
+    0.00192475866060704,
+    -0.001971509773284197,
+    -0.002176559530198574,
+    0.0019905930384993553,
+    -0.002554322127252817,
+    -0.0019361063605174422,
+    -0.0015671208966523409,
+    -0.002326261717826128,
+    -0.0014572062063962221,
+    -0.002100184094160795,
+    0.001842704601585865,
+    0.0021808373276144266,
+    -0.0022101751528680325,
+    0.0023298172745853662,
+    0.0023112986236810684,
+    0.0017972413916140795,
+    -0.0019435948925092816,
+    0.002067794557660818,
+    -0.002085982821881771,
+    -0.0025246809236705303,
+    0.0021789504680782557,
+    0.0015465589240193367,
+    0.0012748059816658497,
+    0.0016622624825686216,
+    -0.0018436424434185028,
+    -0.0014249044470489025,
+    0.00214408989995718,
+    -0.0017961981939151883,
+    0.002049075672402978,
+    -0.0021156063303351402,
+    -0.002551585901528597,
+    0.0013438848545774817,
+    0.00009912389214150608,
+    -0.000032344963983632624
+  ],
+  "spectrogram": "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",
+  "soundscape_classes": [
+    {
+      "id": "1161364",
+      "common": "Guyalna cuta",
+      "scientific": "Guyalna cuta",
+      "alert_eligible": false
+    },
+    {
+      "id": "116570",
+      "common": "Southern Spectacled Caiman",
+      "scientific": "Caiman yacare",
+      "alert_eligible": false
+    },
+    {
+      "id": "1176823",
+      "common": "Wrestler Frog",
+      "scientific": "Leptodactylus luctator",
+      "alert_eligible": false
+    },
+    {
+      "id": "1491113",
+      "common": "Guaraní leaf-litter frog",
+      "scientific": "Adenomera guarani",
+      "alert_eligible": false
+    },
+    {
+      "id": "1595929",
+      "common": "Uruguay Harlequin Frog",
+      "scientific": "Lysapsus limellum",
+      "alert_eligible": false
+    },
+    {
+      "id": "209233",
+      "common": "Feral Horse",
+      "scientific": "Equus caballus",
+      "alert_eligible": false
+    },
+    {
+      "id": "22930",
+      "common": "Basin White-lipped Frog",
+      "scientific": "Leptodactylus syphax",
+      "alert_eligible": false
+    },
+    {
+      "id": "22956",
+      "common": "Mustached Frog",
+      "scientific": "Leptodactylus mystacinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "22961",
+      "common": "Pointedbelly Frog",
+      "scientific": "Leptodactylus podicipinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "22967",
+      "common": "Marbled White-lipped Frog",
+      "scientific": "Leptodactylus elenae",
+      "alert_eligible": true
+    },
+    {
+      "id": "22973",
+      "common": "Whistling Grass Frog",
+      "scientific": "Leptodactylus fuscus",
+      "alert_eligible": true
+    },
+    {
+      "id": "22983",
+      "common": "Pepper Frog",
+      "scientific": "Leptodactylus labyrinthicus",
+      "alert_eligible": false
+    },
+    {
+      "id": "22985",
+      "common": "Peter's Jungle Frog",
+      "scientific": "Leptodactylus petersii",
+      "alert_eligible": false
+    },
+    {
+      "id": "23150",
+      "common": "Central Dwarf Frog",
+      "scientific": "Physalaemus centralis",
+      "alert_eligible": false
+    },
+    {
+      "id": "23154",
+      "common": "Bahia Dwarf Frog",
+      "scientific": "Physalaemus albifrons",
+      "alert_eligible": false
+    },
+    {
+      "id": "23158",
+      "common": "Pale-legged Weeping Frog",
+      "scientific": "Physalaemus albonotatus",
+      "alert_eligible": true
+    },
+    {
+      "id": "23176",
+      "common": "Cope's Swamp Froglet",
+      "scientific": "Pseudopaludicola mystacalis",
+      "alert_eligible": false
+    },
+    {
+      "id": "23724",
+      "common": "Waxy Monkey Tree Frog",
+      "scientific": "Phyllomedusa sauvagii",
+      "alert_eligible": false
+    },
+    {
+      "id": "24279",
+      "common": "Lesser Snouted Tree Frog",
+      "scientific": "Scinax nasicus",
+      "alert_eligible": true
+    },
+    {
+      "id": "24285",
+      "common": "Snouted Tree Frog",
+      "scientific": "Scinax fuscovarius",
+      "alert_eligible": false
+    },
+    {
+      "id": "24287",
+      "common": "Brown-bordered Snouted Tree Frog",
+      "scientific": "Scinax fuscomarginatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "24321",
+      "common": "Mato Grosso Snouted Tree Frog",
+      "scientific": "Scinax acuminatus",
+      "alert_eligible": true
+    },
+    {
+      "id": "244024",
+      "common": "Giant Cicada",
+      "scientific": "Quesada gigas",
+      "alert_eligible": false
+    },
+    {
+      "id": "25073",
+      "common": "Chiasmocleis mehelyi",
+      "scientific": "Chiasmocleis mehelyi",
+      "alert_eligible": false
+    },
+    {
+      "id": "25092",
+      "common": "Two-colored oval frog",
+      "scientific": "Elachistocleis bicolor",
+      "alert_eligible": false
+    },
+    {
+      "id": "25214",
+      "common": "Muller's Termite Frog",
+      "scientific": "Dermatonotus muelleri",
+      "alert_eligible": false
+    },
+    {
+      "id": "326272",
+      "common": "Weeping Frog",
+      "scientific": "Physalaemus biligonigerus",
+      "alert_eligible": false
+    },
+    {
+      "id": "41970",
+      "common": "Jaguar",
+      "scientific": "Panthera onca",
+      "alert_eligible": false
+    },
+    {
+      "id": "43435",
+      "common": "Black Howling Monkey",
+      "scientific": "Alouatta caraya",
+      "alert_eligible": false
+    },
+    {
+      "id": "47144",
+      "common": "Domestic Dog",
+      "scientific": "Canis familiaris",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son01",
+      "common": "Insect sonotype01",
+      "scientific": "Insect son01",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son02",
+      "common": "Insect sonotype02",
+      "scientific": "Insect son02",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son03",
+      "common": "Insect sonotype03",
+      "scientific": "Insect son03",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son04",
+      "common": "Insect sonotype04",
+      "scientific": "Insect son04",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son05",
+      "common": "Insect sonotype05",
+      "scientific": "Insect son05",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son06",
+      "common": "Insect sonotype06",
+      "scientific": "Insect son06",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son07",
+      "common": "Insect sonotype07",
+      "scientific": "Insect son07",
+      "alert_eligible": true
+    },
+    {
+      "id": "47158son08",
+      "common": "Insect sonotype08",
+      "scientific": "Insect son08",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son09",
+      "common": "Insect sonotype09",
+      "scientific": "Insect son09",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son10",
+      "common": "Insect sonotype10",
+      "scientific": "Insect son10",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son11",
+      "common": "Insect sonotype11",
+      "scientific": "Insect son11",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son12",
+      "common": "Insect sonotype12",
+      "scientific": "Insect son12",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son13",
+      "common": "Insect sonotype13",
+      "scientific": "Insect son13",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son14",
+      "common": "Insect sonotype14",
+      "scientific": "Insect son14",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son15",
+      "common": "Insect sonotype15",
+      "scientific": "Insect son15",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son16",
+      "common": "Insect sonotype16",
+      "scientific": "Insect son16",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son17",
+      "common": "Insect sonotype17",
+      "scientific": "Insect son17",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son18",
+      "common": "Insect sonotype18",
+      "scientific": "Insect son18",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son19",
+      "common": "Insect sonotype19",
+      "scientific": "Insect son19",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son20",
+      "common": "Insect sonotype20",
+      "scientific": "Insect son20",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son21",
+      "common": "Insect sonotype21",
+      "scientific": "Insect son21",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son22",
+      "common": "Insect sonotype22",
+      "scientific": "Insect son22",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son23",
+      "common": "Insect sonotype23",
+      "scientific": "Insect son23",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son24",
+      "common": "Insect sonotype24",
+      "scientific": "Insect son24",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son25",
+      "common": "Insect sonotype25",
+      "scientific": "Insect son25",
+      "alert_eligible": false
+    },
+    {
+      "id": "476521",
+      "common": "Cuyaba Dwarf Frog",
+      "scientific": "Physalaemus nattereri",
+      "alert_eligible": false
+    },
+    {
+      "id": "516975",
+      "common": "Hooded Capuchin",
+      "scientific": "Sapajus cay",
+      "alert_eligible": false
+    },
+    {
+      "id": "517063",
+      "common": "Southern Orange-legged Leaf Frog",
+      "scientific": "Pithecopus azureus",
+      "alert_eligible": true
+    },
+    {
+      "id": "555123",
+      "common": "Usina Tree Frog",
+      "scientific": "Boana lundii",
+      "alert_eligible": false
+    },
+    {
+      "id": "555145",
+      "common": "Polka-dot Tree Frog",
+      "scientific": "Boana punctata",
+      "alert_eligible": false
+    },
+    {
+      "id": "555146",
+      "common": "Chaco Tree Frog",
+      "scientific": "Boana raniceps",
+      "alert_eligible": true
+    },
+    {
+      "id": "64898",
+      "common": "Yungas de la Paz Poison Frog",
+      "scientific": "Ameerega picta",
+      "alert_eligible": false
+    },
+    {
+      "id": "65377",
+      "common": "Lesser Tree Frog",
+      "scientific": "Dendropsophus minutus",
+      "alert_eligible": false
+    },
+    {
+      "id": "65380",
+      "common": "Dwarf Tree Frog",
+      "scientific": "Dendropsophus nanus",
+      "alert_eligible": true
+    },
+    {
+      "id": "66971",
+      "common": "Paraguayan Swimming Frog",
+      "scientific": "Pseudis platensis",
+      "alert_eligible": true
+    },
+    {
+      "id": "67107",
+      "common": "Rococo Toad",
+      "scientific": "Rhinella diptycha",
+      "alert_eligible": false
+    },
+    {
+      "id": "67252",
+      "common": "Milk Frog",
+      "scientific": "Trachycephalus typhonius",
+      "alert_eligible": false
+    },
+    {
+      "id": "70711",
+      "common": "Cei's White-lipped Frog",
+      "scientific": "Leptodactylus macrosternum",
+      "alert_eligible": false
+    },
+    {
+      "id": "738183",
+      "common": "White-coated Titi",
+      "scientific": "Plecturocebus pallescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "74113",
+      "common": "Highland",
+      "scientific": "Bos taurus",
+      "alert_eligible": false
+    },
+    {
+      "id": "74580",
+      "common": "Black-tailed Marmoset",
+      "scientific": "Mico melanurus",
+      "alert_eligible": false
+    },
+    {
+      "id": "760266",
+      "common": "Prionacris erosa",
+      "scientific": "Prionacris erosa",
+      "alert_eligible": false
+    },
+    {
+      "id": "ashgre1",
+      "common": "Ashy-headed Greenlet",
+      "scientific": "Hylophilus pectoralis",
+      "alert_eligible": false
+    },
+    {
+      "id": "astcra1",
+      "common": "Ash-throated Crake",
+      "scientific": "Mustelirallus albicollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "bafcur1",
+      "common": "Bare-faced Curassow",
+      "scientific": "Crax fasciolata",
+      "alert_eligible": false
+    },
+    {
+      "id": "baffal1",
+      "common": "Barred Forest-Falcon",
+      "scientific": "Micrastur ruficollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "banana",
+      "common": "Bananaquit",
+      "scientific": "Coereba flaveola",
+      "alert_eligible": false
+    },
+    {
+      "id": "barant1",
+      "common": "Barred Antshrike",
+      "scientific": "Thamnophilus doliatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "batbel1",
+      "common": "Bare-throated Bellbird",
+      "scientific": "Procnias nudicollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "baymac",
+      "common": "Blue-and-yellow Macaw",
+      "scientific": "Ara ararauna",
+      "alert_eligible": false
+    },
+    {
+      "id": "bbwduc",
+      "common": "Black-bellied Whistling Duck",
+      "scientific": "Dendrocygna autumnalis",
+      "alert_eligible": false
+    },
+    {
+      "id": "bcwfin2",
+      "common": "Black-capped Warbling Finch",
+      "scientific": "Microspingus melanoleucus",
+      "alert_eligible": false
+    },
+    {
+      "id": "bkcdon",
+      "common": "Black-capped Donacobius",
+      "scientific": "Donacobius atricapilla",
+      "alert_eligible": false
+    },
+    {
+      "id": "bkhpar",
+      "common": "Nanday Parakeet",
+      "scientific": "Aratinga nenday",
+      "alert_eligible": false
+    },
+    {
+      "id": "blchaw1",
+      "common": "Black-collared Hawk",
+      "scientific": "Busarellus nigricollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "blheag1",
+      "common": "Black Hawk-Eagle",
+      "scientific": "Spizaetus tyrannus",
+      "alert_eligible": false
+    },
+    {
+      "id": "blttit1",
+      "common": "Black-tailed Tityra",
+      "scientific": "Tityra cayana",
+      "alert_eligible": false
+    },
+    {
+      "id": "bncfly",
+      "common": "Brown-crested Flycatcher",
+      "scientific": "Myiarchus tyrannulus",
+      "alert_eligible": false
+    },
+    {
+      "id": "bobfly1",
+      "common": "Boat-billed Flycatcher",
+      "scientific": "Megarynchus pitangua",
+      "alert_eligible": false
+    },
+    {
+      "id": "brcmar1",
+      "common": "Brown-chested Martin",
+      "scientific": "Progne tapera",
+      "alert_eligible": false
+    },
+    {
+      "id": "brnowl",
+      "common": "American Barn Owl",
+      "scientific": "Tyto furcata",
+      "alert_eligible": false
+    },
+    {
+      "id": "bucmot4",
+      "common": "Amazonian Motmot",
+      "scientific": "Momotus momota",
+      "alert_eligible": false
+    },
+    {
+      "id": "bucpar",
+      "common": "Blue-crowned Parakeet",
+      "scientific": "Thectocercus acuticaudatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "bufpar",
+      "common": "Turquoise-fronted Amazon",
+      "scientific": "Amazona aestiva",
+      "alert_eligible": false
+    },
+    {
+      "id": "bunibi1",
+      "common": "Buff-necked Ibis",
+      "scientific": "Theristicus caudatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "burowl",
+      "common": "Burrowing Owl",
+      "scientific": "Athene cunicularia",
+      "alert_eligible": false
+    },
+    {
+      "id": "camfli1",
+      "common": "Campo Flicker",
+      "scientific": "Colaptes campestris",
+      "alert_eligible": false
+    },
+    {
+      "id": "chacha1",
+      "common": "Chaco Chachalaca",
+      "scientific": "Ortalis canicollis",
+      "alert_eligible": true
+    },
+    {
+      "id": "chbmoc1",
+      "common": "Chalk-browed Mockingbird",
+      "scientific": "Mimus saturninus",
+      "alert_eligible": false
+    },
+    {
+      "id": "chobla1",
+      "common": "Chopi Blackbird",
+      "scientific": "Gnorimopsar chopi",
+      "alert_eligible": false
+    },
+    {
+      "id": "chvcon1",
+      "common": "Chestnut-vented Conebill",
+      "scientific": "Conirostrum speciosum",
+      "alert_eligible": false
+    },
+    {
+      "id": "cibspi1",
+      "common": "Cinereous-breasted Spinetail",
+      "scientific": "Synallaxis hypospodia",
+      "alert_eligible": false
+    },
+    {
+      "id": "coffal1",
+      "common": "Collared Forest-Falcon",
+      "scientific": "Micrastur semitorquatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "compau",
+      "common": "Pauraque",
+      "scientific": "Nyctidromus albicollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "compot1",
+      "common": "Common Potoo",
+      "scientific": "Nyctibius griseus",
+      "alert_eligible": false
+    },
+    {
+      "id": "crbthr1",
+      "common": "Creamy-bellied Thrush",
+      "scientific": "Turdus amaurochalinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "crebec1",
+      "common": "Crested Becard",
+      "scientific": "Pachyramphus validus",
+      "alert_eligible": false
+    },
+    {
+      "id": "dwatin1",
+      "common": "Dwarf Tinamou",
+      "scientific": "Taoniscus nanus",
+      "alert_eligible": false
+    },
+    {
+      "id": "epaori4",
+      "common": "Variable Oriole",
+      "scientific": "Icterus pyrrhopterus",
+      "alert_eligible": false
+    },
+    {
+      "id": "eulfly1",
+      "common": "Euler's Flycatcher",
+      "scientific": "Lathrotriccus euleri",
+      "alert_eligible": false
+    },
+    {
+      "id": "fabwre1",
+      "common": "Fawn-breasted Wren",
+      "scientific": "Cantorchilus guarayanus",
+      "alert_eligible": false
+    },
+    {
+      "id": "fepowl",
+      "common": "Ferruginous Pygmy Owl",
+      "scientific": "Glaucidium brasilianum",
+      "alert_eligible": false
+    },
+    {
+      "id": "ficman1",
+      "common": "Fiery-capped Manakin",
+      "scientific": "Machaeropterus pyrocephalus",
+      "alert_eligible": false
+    },
+    {
+      "id": "flawar1",
+      "common": "Flavescent Warbler",
+      "scientific": "Myiothlypis flaveola",
+      "alert_eligible": false
+    },
+    {
+      "id": "fotfly",
+      "common": "Fork-tailed Flycatcher",
+      "scientific": "Tyrannus savana",
+      "alert_eligible": false
+    },
+    {
+      "id": "fusfly1",
+      "common": "Fuscous Flycatcher",
+      "scientific": "Cnemotriccus fuscatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "gilhum1",
+      "common": "Gilded Hummingbird",
+      "scientific": "Hylocharis chrysura",
+      "alert_eligible": false
+    },
+    {
+      "id": "giwrai1",
+      "common": "Giant Wood Rail",
+      "scientific": "Aramides ypecaha",
+      "alert_eligible": false
+    },
+    {
+      "id": "glteme1",
+      "common": "Glittering-throated Emerald",
+      "scientific": "Chionomesa fimbriata",
+      "alert_eligible": false
+    },
+    {
+      "id": "grasal3",
+      "common": "Bluish-grey Saltator",
+      "scientific": "Saltator coerulescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "greani1",
+      "common": "Greater Ani",
+      "scientific": "Crotophaga major",
+      "alert_eligible": false
+    },
+    {
+      "id": "greant1",
+      "common": "Great Antshrike",
+      "scientific": "Taraba major",
+      "alert_eligible": false
+    },
+    {
+      "id": "greela",
+      "common": "Greenish Elaenia",
+      "scientific": "Myiopagis viridicata",
+      "alert_eligible": false
+    },
+    {
+      "id": "grekis",
+      "common": "Great Kiskadee",
+      "scientific": "Pitangus sulphuratus",
+      "alert_eligible": false
+    },
+    {
+      "id": "grepot1",
+      "common": "Great Potoo",
+      "scientific": "Nyctibius grandis",
+      "alert_eligible": false
+    },
+    {
+      "id": "gretho2",
+      "common": "Greater Thornbird",
+      "scientific": "Phacellodomus ruber",
+      "alert_eligible": false
+    },
+    {
+      "id": "greyel",
+      "common": "Greater Yellowlegs",
+      "scientific": "Tringa melanoleuca",
+      "alert_eligible": false
+    },
+    {
+      "id": "grfdov1",
+      "common": "Grey-fronted Dove",
+      "scientific": "Leptotila rufaxilla",
+      "alert_eligible": false
+    },
+    {
+      "id": "grhtan1",
+      "common": "Grey-headed Tanager",
+      "scientific": "Eucometis penicillata",
+      "alert_eligible": false
+    },
+    {
+      "id": "gycwor1",
+      "common": "Grey-cowled Wood Rail",
+      "scientific": "Aramides cajaneus",
+      "alert_eligible": false
+    },
+    {
+      "id": "horscr1",
+      "common": "Horned Screamer",
+      "scientific": "Anhima cornuta",
+      "alert_eligible": false
+    },
+    {
+      "id": "houspa",
+      "common": "House Sparrow",
+      "scientific": "Passer domesticus",
+      "alert_eligible": false
+    },
+    {
+      "id": "hyamac1",
+      "common": "Hyacinth Macaw",
+      "scientific": "Anodorhynchus hyacinthinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "larela1",
+      "common": "Large Elaenia",
+      "scientific": "Elaenia spectabilis",
+      "alert_eligible": false
+    },
+    {
+      "id": "lesela1",
+      "common": "Lesser Elaenia",
+      "scientific": "Elaenia chiriquensis",
+      "alert_eligible": false
+    },
+    {
+      "id": "lesgrf1",
+      "common": "Lesser Grass-Finch",
+      "scientific": "Emberizoides ypiranganus",
+      "alert_eligible": false
+    },
+    {
+      "id": "limpki",
+      "common": "Limpkin",
+      "scientific": "Aramus guarauna",
+      "alert_eligible": false
+    },
+    {
+      "id": "linwoo1",
+      "common": "Lineated Woodpecker",
+      "scientific": "Dryocopus lineatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "litcuc2",
+      "common": "Little Cuckoo",
+      "scientific": "Coccycua minuta",
+      "alert_eligible": false
+    },
+    {
+      "id": "litnig1",
+      "common": "Little Nightjar",
+      "scientific": "Setopagis parvula",
+      "alert_eligible": false
+    },
+    {
+      "id": "mabpar",
+      "common": "Maroon-bellied Parakeet",
+      "scientific": "Pyrrhura frontalis",
+      "alert_eligible": false
+    },
+    {
+      "id": "magant1",
+      "common": "Mato Grosso Antbird",
+      "scientific": "Cercomacra melanaria",
+      "alert_eligible": true
+    },
+    {
+      "id": "magtan2",
+      "common": "Magpie Tanager",
+      "scientific": "Cissopis leverianus",
+      "alert_eligible": false
+    },
+    {
+      "id": "masgna1",
+      "common": "Masked Gnatcatcher",
+      "scientific": "Polioptila dumicola",
+      "alert_eligible": false
+    },
+    {
+      "id": "nacnig1",
+      "common": "Nacunda Nighthawk",
+      "scientific": "Chordeiles nacunda",
+      "alert_eligible": false
+    },
+    {
+      "id": "ocecra1",
+      "common": "Ocellated Crake",
+      "scientific": "Rufirallus schomburgkii",
+      "alert_eligible": false
+    },
+    {
+      "id": "oliwoo1",
+      "common": "Olivaceous Woodcreeper",
+      "scientific": "Sittasomus griseicapillus",
+      "alert_eligible": false
+    },
+    {
+      "id": "orbtro3",
+      "common": "Orange-backed Troupial",
+      "scientific": "Icterus croconotus",
+      "alert_eligible": false
+    },
+    {
+      "id": "orwpar",
+      "common": "Orange-winged Amazon",
+      "scientific": "Amazona amazonica",
+      "alert_eligible": true
+    },
+    {
+      "id": "osprey",
+      "common": "Osprey",
+      "scientific": "Pandion haliaetus",
+      "alert_eligible": false
+    },
+    {
+      "id": "pabspi1",
+      "common": "Pale-breasted Spinetail",
+      "scientific": "Synallaxis albescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "palhor3",
+      "common": "Pale-legged Hornero",
+      "scientific": "Furnarius leucopus",
+      "alert_eligible": false
+    },
+    {
+      "id": "paltan1",
+      "common": "Palm Tanager",
+      "scientific": "Thraupis palmarum",
+      "alert_eligible": false
+    },
+    {
+      "id": "phecuc1",
+      "common": "Pheasant Cuckoo",
+      "scientific": "Dromococcyx phasianellus",
+      "alert_eligible": false
+    },
+    {
+      "id": "picpig2",
+      "common": "Picazuro Pigeon",
+      "scientific": "Patagioenas picazuro",
+      "alert_eligible": false
+    },
+    {
+      "id": "pirfly1",
+      "common": "Piratic Flycatcher",
+      "scientific": "Legatus leucophaius",
+      "alert_eligible": false
+    },
+    {
+      "id": "plasla1",
+      "common": "Planalto Slaty Antshrike",
+      "scientific": "Thamnophilus pelzelni",
+      "alert_eligible": false
+    },
+    {
+      "id": "platyr1",
+      "common": "Plain Inezia",
+      "scientific": "Inezia inornata",
+      "alert_eligible": false
+    },
+    {
+      "id": "plcjay1",
+      "common": "Plush-crested Jay",
+      "scientific": "Cyanocorax chrysops",
+      "alert_eligible": false
+    },
+    {
+      "id": "pluibi1",
+      "common": "Plumbeous Ibis",
+      "scientific": "Theristicus caerulescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "purjay1",
+      "common": "Purplish Jay",
+      "scientific": "Cyanocorax cyanomelas",
+      "alert_eligible": false
+    },
+    {
+      "id": "pvttyr1",
+      "common": "Pearly-vented Tody-Tyrant",
+      "scientific": "Hemitriccus margaritaceiventer",
+      "alert_eligible": false
+    },
+    {
+      "id": "ragmac1",
+      "common": "Red-and-green Macaw",
+      "scientific": "Ara chloropterus",
+      "alert_eligible": false
+    },
+    {
+      "id": "rebscy1",
+      "common": "Red-billed Scythebill",
+      "scientific": "Campylorhamphus trochilirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "recfin1",
+      "common": "Red-crested Finch",
+      "scientific": "Coryphospingus cucullatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "redjun",
+      "common": "Red Junglefowl",
+      "scientific": "Gallus gallus",
+      "alert_eligible": false
+    },
+    {
+      "id": "relser1",
+      "common": "Red-legged Seriema",
+      "scientific": "Cariama cristata",
+      "alert_eligible": false
+    },
+    {
+      "id": "rinkin1",
+      "common": "Ringed Kingfisher",
+      "scientific": "Megaceryle torquata",
+      "alert_eligible": false
+    },
+    {
+      "id": "rivwar1",
+      "common": "Riverbank Warbler",
+      "scientific": "Myiothlypis rivularis",
+      "alert_eligible": false
+    },
+    {
+      "id": "roahaw",
+      "common": "Roadside Hawk",
+      "scientific": "Rupornis magnirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "rubthr1",
+      "common": "Rufous-bellied Thrush",
+      "scientific": "Turdus rufiventris",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufcac2",
+      "common": "Rufous Cacholote",
+      "scientific": "Pseudoseisura unirufa",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufcas2",
+      "common": "Rufous Casiornis",
+      "scientific": "Casiornis rufus",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufgna3",
+      "common": "Rufous Gnateater",
+      "scientific": "Conopophaga lineata",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufhor2",
+      "common": "Rufous Hornero",
+      "scientific": "Furnarius rufus",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufnig1",
+      "common": "Rufous Nightjar",
+      "scientific": "Antrostomus rufus",
+      "alert_eligible": false
+    },
+    {
+      "id": "ruftho1",
+      "common": "Rufous-fronted Thornbird",
+      "scientific": "Phacellodomus rufifrons",
+      "alert_eligible": false
+    },
+    {
+      "id": "ruftof1",
+      "common": "Rusty-fronted Tody-Flycatcher",
+      "scientific": "Poecilotriccus latirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "rumfly1",
+      "common": "Rusty-margined Flycatcher",
+      "scientific": "Myiozetetes cayanensis",
+      "alert_eligible": false
+    },
+    {
+      "id": "ruther1",
+      "common": "Rufescent Tiger Heron",
+      "scientific": "Tigrisoma lineatum",
+      "alert_eligible": false
+    },
+    {
+      "id": "rutjac1",
+      "common": "Rufous-tailed Jacamar",
+      "scientific": "Galbula ruficauda",
+      "alert_eligible": false
+    },
+    {
+      "id": "sabspa1",
+      "common": "Saffron-billed Sparrow",
+      "scientific": "Arremon flavirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "saffin",
+      "common": "Saffron Finch",
+      "scientific": "Sicalis flaveola",
+      "alert_eligible": false
+    },
+    {
+      "id": "saytan1",
+      "common": "Sayaca Tanager",
+      "scientific": "Thraupis sayaca",
+      "alert_eligible": false
+    },
+    {
+      "id": "scadov1",
+      "common": "Scaled Dove",
+      "scientific": "Columbina squammata",
+      "alert_eligible": false
+    },
+    {
+      "id": "schpar1",
+      "common": "Scaly-headed Parrot",
+      "scientific": "Pionus maximiliani",
+      "alert_eligible": false
+    },
+    {
+      "id": "scther1",
+      "common": "Scale-throated Hermit",
+      "scientific": "Phaethornis eurynome",
+      "alert_eligible": false
+    },
+    {
+      "id": "shcfly1",
+      "common": "Short-crested Flycatcher",
+      "scientific": "Myiarchus ferox",
+      "alert_eligible": false
+    },
+    {
+      "id": "shshaw",
+      "common": "Sharp-shinned Hawk",
+      "scientific": "Accipiter striatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "shtnig1",
+      "common": "Short-tailed Nighthawk",
+      "scientific": "Lurocalis semitorquatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "sibtan2",
+      "common": "Silver-beaked Tanager",
+      "scientific": "Ramphocelus carbo",
+      "alert_eligible": false
+    },
+    {
+      "id": "smbani",
+      "common": "Smooth-billed Ani",
+      "scientific": "Crotophaga ani",
+      "alert_eligible": false
+    },
+    {
+      "id": "smbtin1",
+      "common": "Small-billed Tinamou",
+      "scientific": "Crypturellus parvirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "sobcac1",
+      "common": "Solitary Cacique",
+      "scientific": "Cacicus solitarius",
+      "alert_eligible": false
+    },
+    {
+      "id": "sobtyr1",
+      "common": "Southern Beardless Tyrannulet",
+      "scientific": "Camptostoma obsoletum",
+      "alert_eligible": false
+    },
+    {
+      "id": "socfly1",
+      "common": "Social Flycatcher",
+      "scientific": "Myiozetetes similis",
+      "alert_eligible": false
+    },
+    {
+      "id": "sofspi1",
+      "common": "Sooty-fronted Spinetail",
+      "scientific": "Synallaxis frontalis",
+      "alert_eligible": false
+    },
+    {
+      "id": "souant1",
+      "common": "Southern Antpipit",
+      "scientific": "Corythopis delalandi",
+      "alert_eligible": false
+    },
+    {
+      "id": "soulap1",
+      "common": "Southern Lapwing",
+      "scientific": "Vanellus chilensis",
+      "alert_eligible": false
+    },
+    {
+      "id": "souscr1",
+      "common": "Southern Screamer",
+      "scientific": "Chauna torquata",
+      "alert_eligible": false
+    },
+    {
+      "id": "spbant3",
+      "common": "Spot-backed Antshrike",
+      "scientific": "Hypoedaleus guttatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "spispi1",
+      "common": "Spix's Spinetail",
+      "scientific": "Synallaxis spixi",
+      "alert_eligible": false
+    },
+    {
+      "id": "sptnig1",
+      "common": "Spot-tailed Nightjar",
+      "scientific": "Antiurus maculicaudus",
+      "alert_eligible": false
+    },
+    {
+      "id": "squcuc1",
+      "common": "Common Squirrel-Cuckoo",
+      "scientific": "Piaya cayana",
+      "alert_eligible": false
+    },
+    {
+      "id": "stbwoo2",
+      "common": "Straight-billed Woodcreeper",
+      "scientific": "Dendroplex picus",
+      "alert_eligible": false
+    },
+    {
+      "id": "strcuc1",
+      "common": "Striped Cuckoo",
+      "scientific": "Tapera naevia",
+      "alert_eligible": false
+    },
+    {
+      "id": "strher2",
+      "common": "Striated Heron",
+      "scientific": "Butorides striata",
+      "alert_eligible": false
+    },
+    {
+      "id": "strowl1",
+      "common": "Striped Owl",
+      "scientific": "Asio clamator",
+      "alert_eligible": false
+    },
+    {
+      "id": "swthum1",
+      "common": "Swallow-tailed Hummingbird",
+      "scientific": "Eupetomena macroura",
+      "alert_eligible": false
+    },
+    {
+      "id": "swtman1",
+      "common": "Swallow-tailed Manakin",
+      "scientific": "Chiroxiphia caudata",
+      "alert_eligible": false
+    },
+    {
+      "id": "tattin1",
+      "common": "Tataupa Tinamou",
+      "scientific": "Crypturellus tataupa",
+      "alert_eligible": false
+    },
+    {
+      "id": "thlwre1",
+      "common": "Thrush-like Wren",
+      "scientific": "Campylorhynchus turdinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "toctou1",
+      "common": "Toco Toucan",
+      "scientific": "Ramphastos toco",
+      "alert_eligible": false
+    },
+    {
+      "id": "trokin",
+      "common": "Tropical Kingbird",
+      "scientific": "Tyrannus melancholicus",
+      "alert_eligible": false
+    },
+    {
+      "id": "trsowl",
+      "common": "Tropical Screech Owl",
+      "scientific": "Megascops choliba",
+      "alert_eligible": false
+    },
+    {
+      "id": "undtin1",
+      "common": "Undulated Tinamou",
+      "scientific": "Crypturellus undulatus",
+      "alert_eligible": true
+    },
+    {
+      "id": "varant1",
+      "common": "Variable Antshrike",
+      "scientific": "Thamnophilus caerulescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "watjac1",
+      "common": "Wattled Jacana",
+      "scientific": "Jacana jacana",
+      "alert_eligible": false
+    },
+    {
+      "id": "wesfie1",
+      "common": "Western Fire-eye",
+      "scientific": "Pyriglena maura",
+      "alert_eligible": false
+    },
+    {
+      "id": "wfwduc1",
+      "common": "White-faced Whistling Duck",
+      "scientific": "Dendrocygna viduata",
+      "alert_eligible": false
+    },
+    {
+      "id": "whbant2",
+      "common": "White-bearded Antshrike",
+      "scientific": "Biatas nigropectus",
+      "alert_eligible": false
+    },
+    {
+      "id": "whbwar2",
+      "common": "White-browed Warbler",
+      "scientific": "Myiothlypis leucoblephara",
+      "alert_eligible": false
+    },
+    {
+      "id": "whiwoo1",
+      "common": "White Woodpecker",
+      "scientific": "Melanerpes candidus",
+      "alert_eligible": false
+    },
+    {
+      "id": "whlspi1",
+      "common": "White-lored Spinetail",
+      "scientific": "Synallaxis albilora",
+      "alert_eligible": false
+    },
+    {
+      "id": "whnjay1",
+      "common": "White-naped Jay",
+      "scientific": "Cyanocorax cyanopogon",
+      "alert_eligible": false
+    },
+    {
+      "id": "whtdov",
+      "common": "White-tipped Dove",
+      "scientific": "Leptotila verreauxi",
+      "alert_eligible": true
+    },
+    {
+      "id": "whwpic1",
+      "common": "White-wedged Piculet",
+      "scientific": "Picumnus albosquamatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "y00678",
+      "common": "Crested Caracara",
+      "scientific": "Caracara plancus",
+      "alert_eligible": false
+    },
+    {
+      "id": "yebcar",
+      "common": "Yellow-billed Cardinal",
+      "scientific": "Paroaria capitata",
+      "alert_eligible": false
+    },
+    {
+      "id": "yebela1",
+      "common": "Yellow-bellied Elaenia",
+      "scientific": "Elaenia flavogaster",
+      "alert_eligible": false
+    },
+    {
+      "id": "yecmac",
+      "common": "Golden-collared Macaw",
+      "scientific": "Primolius auricollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "yecpar",
+      "common": "Yellow-chevroned Parakeet",
+      "scientific": "Brotogeris chiriri",
+      "alert_eligible": false
+    },
+    {
+      "id": "yehcar1",
+      "common": "Yellow-headed Caracara",
+      "scientific": "Daptrius chimachima",
+      "alert_eligible": false
+    },
+    {
+      "id": "yeofly1",
+      "common": "Yellow-olive Flatbill",
+      "scientific": "Tolmomyias sulphurescens",
+      "alert_eligible": false
+    }
+  ],
+  "score_types": {
+    "focal": "ensemble score",
+    "soundscape": "calibration reference percentile (0–1)"
+  }
+}

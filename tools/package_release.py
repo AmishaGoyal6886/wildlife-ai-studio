@@ -2,6 +2,8 @@
 import hashlib
 import json
 import zipfile
+import argparse
+import subprocess
 from datetime import date
 from pathlib import Path
 
@@ -17,6 +19,10 @@ def include(path: Path) -> bool:
     parts = set(rel.parts)
     if parts & {".git", "__pycache__", "node_modules", "dist", ".venv"}:
         return False
+    if path.name.startswith('.env') or path.name in {'viewer.json', 'htpasswd', 'kaggle.json', '.netrc'} or path.suffix.lower() in {'.pem', '.key'}:
+        return False
+    if rel.parts[0] == 'assets':
+        return rel.as_posix() == 'assets/model.zip'
     if rel.parts[:2] == ("assets", "model"):
         return False
     if rel.as_posix() == "assets/perch_v2.onnx" or rel.suffix in {".pyc", ".log"}:
@@ -25,6 +31,14 @@ def include(path: Path) -> bool:
 
 
 def main() -> None:
+    global OUT, SIDECAR, MANIFEST
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--final', action='store_true', help='Add a final edition without replacing the original rollback ZIP')
+    args = parser.parse_args()
+    if args.final:
+        OUT = ROOT.parent / f"WildlifeAI_Studio_v{VERSION}-final.zip"
+        SIDECAR = OUT.with_suffix(OUT.suffix + '.sha256')
+        MANIFEST = OUT.with_suffix('.manifest.json')
     files = sorted(p for p in ROOT.rglob("*") if include(p))
     with zipfile.ZipFile(OUT, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
         for path in files:
@@ -34,6 +48,8 @@ def main() -> None:
     SIDECAR.write_text(f"{digest}  {OUT.name}\n", encoding="ascii")
     data = {
         "version": VERSION,
+        "edition": "final" if args.final else "original",
+        "source_commit": subprocess.check_output(['git','rev-parse','HEAD'], cwd=ROOT, text=True).strip(),
         "built_on": date.today().isoformat(),
         "archive": OUT.name,
         "bytes": OUT.stat().st_size,

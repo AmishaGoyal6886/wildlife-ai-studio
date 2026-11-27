@@ -1,0 +1,83 @@
+{
+  "notebooks": [
+    {
+      "notebook": "BirdCLEF_2026_Audio_Preprocessing.ipynb",
+      "sha256": "9b9b4c5ad92d64e35e6654591e92be2dc5bd313715a833df8b1ba951eb34fecb",
+      "saved_output_cells": 0
+    },
+    {
+      "notebook": "BirdCLEF_2026_Preprocessing_Based_on_EDA (1).ipynb",
+      "sha256": "fafcfdd439e4e94b0efc8b002f774e362b38df8c1a6d98a04913eb4456e93e60",
+      "saved_output_cells": 21
+    },
+    {
+      "notebook": "BirdCLEF_Experiment_1_MFCC_Traditional_ML.ipynb",
+      "sha256": "e4849aadb0ab77ad83c88a43ff5989ff732e3f40099f4cd1cd245d42fe14499c",
+      "saved_output_cells": 0,
+      "relevant_outputs": []
+    },
+    {
+      "notebook": "BirdCLEF_LogMel_Extraction (1).ipynb",
+      "sha256": "f59dfc1d86cab397aeaed9cc311cce6da34b0ec4eb502859d3f2b85b4718dd04",
+      "saved_output_cells": 13
+    },
+    {
+      "notebook": "BirdCLEF_MFCC_Extraction (1).ipynb",
+      "sha256": "8ec44a2f98b91abe3933f8b229c1ba32778d863d64d9ba73fa196f5f9d6a44ce",
+      "saved_output_cells": 10,
+      "relevant_outputs": [
+        {
+          "cell_index": 11,
+          "text": "Prepared audio shape: (160000,)"
+        },
+        {
+          "cell_index": 13,
+          "text": "MFCC feature vector shape: (160,)"
+        },
+        {
+          "cell_index": 19,
+          "text": "X_mfcc shape: (35549, 160)"
+        },
+        {
+          "cell_index": 19,
+          "text": "Labels shape: (35549,)"
+        }
+      ]
+    },
+    {
+      "notebook": "ml_bird_eda.ipynb",
+      "sha256": "59a25b7606bce29b30675b0ef5c3087ebb3bada59cf6eefd8e235b0e458083a8",
+      "saved_output_cells": 28
+    }
+  ],
+  "160_feature_score": "Unavailable: classifier notebook has no saved execution outputs.",
+  "320_feature_score": "Unavailable: no 320-feature execution/result found in recovered Stage 1/2 notebooks.",
+  "no_notebooks_executed": true,
+  "stage2_320_check": [
+    {
+      "notebook": "birdclef-01-perchv2-embedding-extraction (2).ipynb",
+      "sha256": "11a3328069b9ff425355d01fd7873e25a490755bef685cc8d446f8c012af1096",
+      "standalone_320_source_occurrences": 0
+    },
+    {
+      "notebook": "birdclef-02-perchv2-teacher-training.ipynb",
+      "sha256": "5da7265fb11665e5cd858afee6b18d1c981e0df843e3705812c0ac14f4ad0abf",
+      "standalone_320_source_occurrences": 0
+    },
+    {
+      "notebook": "birdclef-2026-winner-approach-reproduction.ipynb",
+      "sha256": "fac8fe1c1e903c593c9269f960610581bedbe5f588c99bf56c00200a7fb6d50d",
+      "standalone_320_source_occurrences": 0
+    },
+    {
+      "notebook": "birdclef-experiment-02-resmlp-se.ipynb",
+      "sha256": "5bf2e3471ed946a786472e211a4d432b903205abbe37ac63174376e78fb29e7f",
+      "standalone_320_source_occurrences": 0
+    },
+    {
+      "notebook": "data-audit-and-validation-pipeline.ipynb",
+      "sha256": "343fb4bc3e96bde667407682a51d861aa28992573e0168b646a865676477cb4a",
+      "standalone_320_source_occurrences": 0
+    }
+  ]
+}

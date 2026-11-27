@@ -1,3 +1,11 @@
+# Final release assessment — v1.2.0
+
+Current documents: [technical report](docs/technical-report.md), [final stress test and failures](evaluation/final-stress-v1.2/REPORT.md), [release verification](evaluation/release-final/README.md), [startup and restart](docs/local-setup.md). Models, thresholds and the unified policy are frozen.
+
+The archival sections below describe older versions and are not the current format/hosting or licensing specification. The pinned Perch conversion has verified Apache-2.0 provenance as documented in the current README; historical “unknown license” text below records an earlier investigation state.
+
+---
+
 # Wildlife AI V3 product release report
 
 ## Version 1.0.3

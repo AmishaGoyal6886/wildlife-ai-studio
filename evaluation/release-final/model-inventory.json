@@ -1,0 +1,151 @@
+{
+  "regularized.jit": {
+    "parameters": 1000546,
+    "parameter_shapes": {
+      "0.weight": [
+        1738
+      ],
+      "0.bias": [
+        1738
+      ],
+      "2.weight": [
+        512,
+        1738
+      ],
+      "2.bias": [
+        512
+      ],
+      "3.weight": [
+        512
+      ],
+      "3.bias": [
+        512
+      ],
+      "6.weight": [
+        206,
+        512
+      ],
+      "6.bias": [
+        206
+      ]
+    },
+    "module_types": [
+      "BatchNorm1d",
+      "Dropout",
+      "GELU",
+      "LayerNorm",
+      "Linear",
+      "Sequential"
+    ]
+  },
+  "angular.jit": {
+    "parameters": 1557120,
+    "parameter_shapes": {
+      "weight": [
+        206,
+        384
+      ],
+      "encoder.0.weight": [
+        768,
+        1536
+      ],
+      "encoder.0.bias": [
+        768
+      ],
+      "encoder.1.weight": [
+        768
+      ],
+      "encoder.1.bias": [
+        768
+      ],
+      "encoder.4.weight": [
+        384,
+        768
+      ],
+      "encoder.4.bias": [
+        384
+      ],
+      "encoder.5.weight": [
+        384
+      ],
+      "encoder.5.bias": [
+        384
+      ]
+    },
+    "module_types": [
+      "AngularHead",
+      "BatchNorm1d",
+      "Dropout",
+      "GELU",
+      "Linear",
+      "Sequential"
+    ]
+  },
+  "probe_False.joblib": {
+    "type": "MLPClassifier",
+    "input_features": 1536,
+    "classes": 206,
+    "parameters": {
+      "alpha": 0.03,
+      "max_iter": 200,
+      "solver": "adam"
+    },
+    "training_configuration": {
+      "activation": "relu",
+      "alpha": 0.03,
+      "batch_size": 512,
+      "early_stopping": false,
+      "hidden_layer_sizes": [
+        384
+      ],
+      "learning_rate_init": 0.001,
+      "max_iter": 200,
+      "n_iter_no_change": 10,
+      "random_state": 473,
+      "solver": "adam",
+      "validation_fraction": 0.1
+    },
+    "saved_n_iter_": 1
+  },
+  "probe_True.joblib": {
+    "type": "MLPClassifier",
+    "input_features": 1738,
+    "classes": 206,
+    "parameters": {
+      "alpha": 0.03,
+      "max_iter": 200,
+      "solver": "adam"
+    },
+    "training_configuration": {
+      "activation": "relu",
+      "alpha": 0.03,
+      "batch_size": 512,
+      "early_stopping": false,
+      "hidden_layer_sizes": [
+        384
+      ],
+      "learning_rate_init": 0.001,
+      "max_iter": 200,
+      "n_iter_no_change": 10,
+      "random_state": 473,
+      "solver": "adam",
+      "validation_fraction": 0.1
+    },
+    "saved_n_iter_": 1
+  },
+  "soundscape": {
+    "type": "Ridge",
+    "coefficient_shape": [
+      234,
+      1536
+    ],
+    "alpha": 1000.0,
+    "pool": "max",
+    "native_weight": 0.5,
+    "smoothing": true,
+    "reference_shape": [
+      161,
+      234
+    ]
+  }
+}

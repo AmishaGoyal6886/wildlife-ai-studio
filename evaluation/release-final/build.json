@@ -1,0 +1,11 @@
+{
+  "image": "wildlife-ai-studio:1.2.0-final",
+  "image_id": "sha256:927a9c753b280241fb17f574e459082f63fdd7b50397fdbcbc2e553092f0197c",
+  "backend_tests_passed": 13,
+  "frontend_tests_passed": 3,
+  "typescript_vite_build": "passed",
+  "new_training": false,
+  "models_and_thresholds_unchanged": true,
+  "original_container_preserved": "wildlife-ai-studio-v120-before-final",
+  "release": "1.2.0"
+}

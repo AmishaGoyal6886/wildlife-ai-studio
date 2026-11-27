@@ -254,6 +254,7 @@ function App() {
     [selected, setSelected] = useState(0),
     [audioIssue, setAudioIssue] = useState("");
   const [country, setCountry] = useState("");
+  const [demoLoading, setDemoLoading] = useState(false);
   const player = useRef<HTMLAudioElement>(null),
     stop = useRef<number | null>(null);
   useEffect(() => {
@@ -303,8 +304,20 @@ function App() {
     setTime(0);
     stop.current = null;
   }
+  async function loadExample(filename: string) {
+    if (busy || demoLoading) return;
+    setDemoLoading(true);
+    setError("");
+    try {
+      const response = await fetch(`/demos/${filename}`);
+      if (!response.ok) throw Error("The example could not be loaded. Please upload a recording.");
+      const blob = await response.blob();
+      choose(new File([blob], filename, { type: blob.type }));
+    } catch (e) { setError(e instanceof Error ? e.message : "Example unavailable."); }
+    finally { setDemoLoading(false); }
+  }
   async function analyze() {
-    if (!file || busy) return;
+    if (!file || busy || demoLoading) return;
     setBusy(true);
     setError("");
     try {
@@ -405,6 +418,12 @@ function App() {
               <p className="muted">One analysis combines the full native taxonomy with our specialized models. The system withholds identification when evidence conflicts or is insufficient.</p>
               <details className="coverage"><summary>Optional recording context</summary><label>Recording country (optional)<select aria-label="Recording country (optional)" disabled={busy} value={country} onChange={e=>setCountry(e.target.value)}><option value="">No country context</option>{Object.entries(info.countries??{}).map(([id,label])=><option value={id} key={id}>{label}</option>)}</select></label><p className="muted">Adds GBIF occurrence evidence without excluding species or increasing confidence. Only candidate names and country are queried; audio is not sent to GBIF.</p></details>
               <Coverage mode="broad" info={info}/>
+              <details className="coverage"><summary>Quick guide &amp; shareable examples</summary>
+                <ol><li>Choose a recording, or load an example below, then select Analyze recording.</li><li>Read the primary suggestion and its reliability label. Exploratory candidates and historical threshold alerts are not confirmed sightings.</li><li>Select timeline windows to listen, inspect the spectrogram, and export CSV or JSON. Advanced Analysis keeps the original model scores.</li></ol>
+                <div className="demo-actions">{[["Indian Nightjar", "indian-nightjar.ogg"], ["Overlapping chorus", "overlapping-chorus.ogg"], ["Silence", "silence.wav"], ["Unsupported test tone", "unsupported-tone.wav"]].map(([label, filename]) => <button key={filename} type="button" disabled={busy || demoLoading} onClick={() => loadExample(filename)}>{label}</button>)}</div>
+                <p className="muted" role="status">{demoLoading ? "Loading example…" : "Examples demonstrate behavior, including missed calls and abstention; they are not an accuracy test."}</p>
+                <p className="muted">Nightjar: Gypsypkd, public domain. Chorus: Sueur, Pavoine, Hamerlynck &amp; Duvail (2008), CC BY 2.5; four-second source excerpt. <a href="/demos/ATTRIBUTION.html" target="_blank" rel="noreferrer">Sources, licenses &amp; downloads</a>.</p>
+              </details>
               {!file ? (
                 <div
                   className={"drop " + (drag ? "drag" : "")}
@@ -460,7 +479,7 @@ function App() {
                 <button
                   className="primary"
                   onClick={analyze}
-                  disabled={!file || busy}
+                  disabled={!file || busy || demoLoading}
                 >
                   {busy ? "Analyzing…" : "Analyze recording"}
                   <Icon id={busy ? "audio" : "arrow"} />

@@ -1,0 +1,11 @@
+{
+  "origin": "https://premises-elderly-registered-notebook.trycloudflare.com",
+  "status": 200,
+  "comparison": "Exact match on original and unified predictions, rankings, alerts and all windows after Docker restart",
+  "private_paths": {
+    "/model/thresholds.npy": 404,
+    "/perch/perch_v2.onnx": 404,
+    "/demos/../../model-manifest.json": 404
+  },
+  "anonymous_demo_status": 401
+}

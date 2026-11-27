@@ -12,7 +12,7 @@ app_port: 7860
 
 **One upload. One automatic analysis.** Wildlife AI combines specialized research models with the full native Perch taxonomy, then suggests a species or abstains. Explore potential simultaneous callers and their timeline without choosing a model. Model-specific diagnostics stay in Advanced Analysis.
 
-[**Watch the recorded demo**](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/dashboard.mp4) · [Temporary HTTPS dashboard](https://hunt-cabinet-roads-incomplete.trycloudflare.com) · [Download v1.2.0](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.2.0)
+[**Watch the recorded demo**](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/unified-v1.2.mp4) · [Temporary HTTPS dashboard](https://premises-elderly-registered-notebook.trycloudflare.com) · [Download v1.2.0](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.2.0)
 
 ![Python](https://img.shields.io/badge/Python-3.12-214a38) ![Perch](https://img.shields.io/badge/Perch-V2-49644c) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-CPU-334c44) ![FastAPI](https://img.shields.io/badge/FastAPI-inference-36715f) ![React](https://img.shields.io/badge/React-TypeScript-405a52) ![Docker](https://img.shields.io/badge/Docker-Linux-6a6247)
 
@@ -28,7 +28,13 @@ The final **43-case HTTPS browser stress test** passed its software checks, but 
 
 The taxonomy remains **14,597 named taxa + 198 sound events**, with verified output indices and searchable names. Historical specialist benchmarks below remain unchanged and do not measure the unified abstention policy. [Native taxonomy details](docs/broad-exploration-v1.1.md).
 
-## Recorded specialist demonstration (v1.0.3)
+## Current unified demonstration
+
+[![Actual v1.2.0 upload, automatic identification, simultaneous historical alerts and uncertainty](docs/showcase/unified-demo.webp)](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/unified-v1.2.mp4)
+
+The recording uses the actual dashboard. It includes a licensed Nightjar example, a known annotated frog interval, a difficult chorus, silence and an unsupported tone. The video is silent; private source audio is omitted. It demonstrates behavior, not new accuracy. [Shareable audio and credits](docs/demo-audio.md).
+
+## Archived specialist demonstration (v1.0.3)
 
 [![Real dashboard recording showing upload, species identification, overlapping alerts and timeline playback](docs/showcase/dashboard.webp)](docs/showcase/dashboard.mp4)
 
@@ -79,7 +85,7 @@ flowchart TD
 
 | Stage | Engineering decision |
 | --- | --- |
-| 160-feature baseline | Summarized 40 MFCCs and their first differences using mean and standard deviation. The extraction notebook records a 35,549 × 160 matrix. Traditional classifiers included linear SVM and random forest. |
+| 160-feature baseline | Summarized 40 MFCCs and their first differences using mean and standard deviation. The extraction notebook records a 35,549 × 160 matrix. The classifier notebook specifies linear SVM and random forest but has no saved execution scores. |
 | 320-feature experiments | The project also explored a wider handcrafted representation. The retained Stage 1 notebooks verify the 160-feature pipeline. No comparable preserved 320-feature score was available for this release. |
 | Perch V2 | Reused 1,039 cached feature shards to train lightweight heads. Native Perch predictions mapped to 202 of the 206 focal species. |
 | Neural ensembles | Compared angular-margin and ResMLP-SE heads with probe predictions and native scores. Window and whole-recording aggregation were evaluated separately. |
@@ -91,21 +97,24 @@ flowchart TD
 
 ## Quick start
 
-Extract the [private portable release](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.2.0). With Docker, Python 3.11+ and authenticated Kaggle CLI available, run these commands from the extracted directory:
+Extract the **v1.2.0-final** ZIP from the [private portable release](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.2.0). With Docker, Python 3.11+ and authenticated Kaggle CLI available, run these commands from the extracted directory:
 
 ```sh
 python tools/prepare.py
-docker compose up --build
+python tools/prepare.py --check-only
+docker compose up -d --build
 ```
 
 Open [localhost:7861](http://127.0.0.1:7861). Preparation verifies the Perch backbone, model heads, label order and thresholds. To reuse a downloaded backbone, pass `--onnx /path/to/perch_v2.onnx`. A source checkout requires access to the private project artifacts. [Windows setup and dependencies](docs/local-setup.md)
 
-**Inputs:** WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG and MPG. The first audio track is analyzed. Limits are 120 seconds and 64 MiB. [Format verification](demo/v1.0.2-local.json) · [v1.0.3 HTTPS checks](demo/v1.0.3-https.json)
+**Inputs:** WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG and MPG. The first audio track is analyzed. Limits are 120 seconds and 64 MiB. [Final 14-format verification](evaluation/release-final/browser-formats.json) · [Final HTTPS workflow and restart](evaluation/release-final/README.md)
 
 **Hosting:** The password-protected HTTPS demo uses a temporary Cloudflare Tunnel. It requires the owner’s PC, Docker and connector to stay online. Restarting the connector can change the address. The public recorded demo works independently of the tunnel.
 
 ## Attribution and privacy
 
 Tarang and Amisha’s research supplied the trained heads, private Perch features and calibration. Google Research developed Perch V2. The ONNX file matches the [Apache-2.0 conversion](https://huggingface.co/justinchuby/Perch-onnx/tree/da88bf8c37c0b3068fc706fe509f633b9fbd28c1) byte for byte. BirdCLEF+ 2026 supplied taxonomy and annotations. The release retrieves the backbone separately. Private training audio and feature shards stay outside the portable archive. The illustrated banner is original project artwork.
+
+[User guide](docs/usage.md) · [Technical report and metric equations](docs/technical-report.md) · [Viva preparation](docs/viva-guide.md) · [Final release verification](evaluation/release-final/README.md)
 
 [Model manifest](model-manifest.json) · [License notice](docs/Perch-LICENSE.txt) · [Résumé and portfolio copy](docs/portfolio.md)

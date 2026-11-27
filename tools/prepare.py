@@ -35,8 +35,11 @@ def prepare(onnx=None, check_only=False):
             data=bundle.read(name)
             if hashlib.sha256(data).hexdigest()!=expected: raise ValueError(f'Head mismatch: {name}')
             dest=ASSETS/'model'/name
-            dest.parent.mkdir(parents=True,exist_ok=True)
-            dest.write_bytes(data)
+            if check_only:
+                verify(dest, expected)
+            else:
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                dest.write_bytes(data)
     backbone=manifest['backbone']
     dest=ASSETS/backbone['file']
     if onnx and Path(onnx).resolve()!=dest.resolve():

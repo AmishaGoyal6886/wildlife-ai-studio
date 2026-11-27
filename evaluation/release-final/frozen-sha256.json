@@ -1,0 +1,23 @@
+{
+  "backend\\infer.py": "b309d8b504cd9722d48b1ba98e00bebc4391087e7a151c7f63b2d123543300bc",
+  "backend\\unified.py": "524872b39b001e0d4ce6167ce11b7526803fd9adebc9fb00456715ecf5546879",
+  "backend\\unified_policy.json": "31483c600d82cd9156f4247ed08b3b64d322ac3d85167b1d6e353c773bdd0d2c",
+  "backend\\exploration.py": "976f29f2817ad49225ee93bce19035227f401dea7edfafec48cc1e253bc97ae5",
+  "backend\\media.py": "dfccbc3e0d100b4bd9447de75414e67104ec634c3b802ee4199aad3c7b5f10cf",
+  "model-manifest.json": "6015a4cf69b8c583719459d300de94f113193baf69e8c1af16efc430a69b9754",
+  "assets/model/recognize.py": "283c21f5dd734a499ee8bc207a726dfe05251f825920842ab780a26a9dd22a7c",
+  "assets/model/soundscape_phase3_sed.joblib": "87a1b7a2ba2b9ad5df413d67816d00517ee5bc2ecec05ffbeae0a263d592cc7d",
+  "assets/model/taxonomy.csv": "431c3523214015b1f701d1ccaca2f01c6ff8a4726c19c1908e6070d15d0fb50c",
+  "assets/model/thresholds.npy": "a548de94ff9163038b09dc5460067e223caa984fe89094ec8380f8706154722b",
+  "assets/model/independent_five_second_champion/angular.jit": "781701176a887ba512f111c25723f845c45fe89298a9e367b9aea0ababc1cbd8",
+  "assets/model/independent_five_second_champion/checkpoint_heads.pt": "598a1e38a85cf3a81f14f4ab7a3c24a71ba8ec025a5ef9a6e8e41e1c1d16fc71",
+  "assets/model/independent_five_second_champion/checkpoint_native_metrics.json": "ff9901e6b959a3c29b88c97026ff666c8ce6a4d939be8113ffa343bd066d0b49",
+  "assets/model/independent_five_second_champion/focal_classes.npy": "54bd8e2cf67884ed0c4e8c1ed3e91f61c6b6b30337f92d281bbe127c0031f57b",
+  "assets/model/independent_five_second_champion/independent_champion.json": "c1e8a4f0ea789099cc2262bcaf494beaefd7aec657c52e25e15fad7efc8d8e08",
+  "assets/model/independent_five_second_champion/inference_audio.py": "eae9e5e90949cead4620f40e7f5df9dbacd9da0f9603e9517f1d3c72c1b5ea48",
+  "assets/model/independent_five_second_champion/mapped_indices.npy": "6e64763d515d96848a200f52a1b69fd48a1f4ac6e9aed45e684526704e5927de",
+  "assets/model/independent_five_second_champion/probe_False.joblib": "286cce2bec836bc9802c199b396a1856d3193c7a572d751d446ee15576f60f81",
+  "assets/model/independent_five_second_champion/probe_True.joblib": "358d9dd05483ce593dbfb263c29b5b414713cf8585ed393bf2f94061dfdbc104",
+  "assets/model/independent_five_second_champion/regularized.jit": "7ed8620ef4c4d125041659d1e275bc46b4d43b83d1116d676e37c4409de6c0b1",
+  "assets/model/independent_five_second_champion/transform.npz": "45bcb9bdbeb5df2bbdf6f0c674e71f6e6d0861cef4d498912ceec24714bbf5ed"
+}

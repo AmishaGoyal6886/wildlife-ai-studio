@@ -396,7 +396,7 @@ function App() {
         {page === "model" ? (
           <Information info={info} />
         ) : (
-          <div className="stack">
+          <div className={"stack lab-layout"+(file ? " has-file" : "")}>
             <section className="hero">
               <div>
                 <div className="eyebrow light">
@@ -410,20 +410,12 @@ function App() {
               </div>
               <Contours />
             </section>
-            <section className="card">
+            <section className="card input-card">
               <div className="sectionhead">
                 <Icon id="headphones" />
                 <h2>Audio input</h2>
               </div>
-              <p className="muted">One analysis combines the full native taxonomy with our specialized models. The system withholds identification when evidence conflicts or is insufficient.</p>
-              <details className="coverage"><summary>Optional recording context</summary><label>Recording country (optional)<select aria-label="Recording country (optional)" disabled={busy} value={country} onChange={e=>setCountry(e.target.value)}><option value="">No country context</option>{Object.entries(info.countries??{}).map(([id,label])=><option value={id} key={id}>{label}</option>)}</select></label><p className="muted">Adds GBIF occurrence evidence without excluding species or increasing confidence. Only candidate names and country are queried; audio is not sent to GBIF.</p></details>
-              <Coverage mode="broad" info={info}/>
-              <details className="coverage"><summary>Quick guide &amp; shareable examples</summary>
-                <ol><li>Choose a recording, or load an example below, then select Analyze recording.</li><li>Read the primary suggestion and its reliability label. Exploratory candidates and historical threshold alerts are not confirmed sightings.</li><li>Select timeline windows to listen, inspect the spectrogram, and export CSV or JSON. Advanced Analysis keeps the original model scores.</li></ol>
-                <div className="demo-actions">{[["Indian Nightjar", "indian-nightjar.ogg"], ["Overlapping chorus", "overlapping-chorus.ogg"], ["Silence", "silence.wav"], ["Unsupported test tone", "unsupported-tone.wav"]].map(([label, filename]) => <button key={filename} type="button" disabled={busy || demoLoading} onClick={() => loadExample(filename)}>{label}</button>)}</div>
-                <p className="muted" role="status">{demoLoading ? "Loading example…" : "Examples demonstrate behavior, including missed calls and abstention; they are not an accuracy test."}</p>
-                <p className="muted">Nightjar: Gypsypkd, public domain. Chorus: Sueur, Pavoine, Hamerlynck &amp; Duvail (2008), CC BY 2.5; four-second source excerpt. <a href="/demos/ATTRIBUTION.html" target="_blank" rel="noreferrer">Sources, licenses &amp; downloads</a>.</p>
-              </details>
+              <p className="muted input-caption">Upload audio or video. Explore matches and uncertainty.</p>
               {!file ? (
                 <div
                   className={"drop " + (drag ? "drag" : "")}
@@ -473,9 +465,7 @@ function App() {
                 </div>
               )}
               <div className="actions">
-                <small className="mono">
-                  WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG, MPG <span>·</span> 2 MIN / 64 MiB
-                </small>
+                <details className="format-help"><summary>14 formats · 2 min · 64 MiB</summary><p>WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG and MPG. Video uses its first audio track.</p></details>
                 <button
                   className="primary"
                   onClick={analyze}
@@ -485,11 +475,18 @@ function App() {
                   <Icon id={busy ? "audio" : "arrow"} />
                 </button>
               </div>
+              <details className="input-settings"><summary>Species search, country &amp; examples</summary>
+              <details className="coverage"><summary>Country context</summary><label>Recording country (optional)<select aria-label="Recording country (optional)" disabled={busy} value={country} onChange={e=>setCountry(e.target.value)}><option value="">No country context</option>{Object.entries(info.countries??{}).map(([id,label])=><option value={id} key={id}>{label}</option>)}</select></label><p className="muted">Adds GBIF occurrence evidence without excluding species or increasing confidence. Only candidate names and country are queried; audio is not sent to GBIF.</p></details>
+              <Coverage mode="broad" info={info}/>
+              <details className="coverage"><summary>Quick guide &amp; shareable examples</summary>
+                <ol><li>Choose a recording, or load an example below, then select Analyze recording.</li><li>Read the primary suggestion and its reliability label. Exploratory candidates and historical threshold alerts are not confirmed sightings.</li><li>Select timeline windows to listen, inspect the spectrogram, and export CSV or JSON. Advanced Analysis keeps the original model scores.</li></ol>
+                <div className="demo-actions">{[["Indian Nightjar", "indian-nightjar.ogg"], ["Overlapping chorus", "overlapping-chorus.ogg"], ["Silence", "silence.wav"], ["Unsupported test tone", "unsupported-tone.wav"]].map(([label, filename]) => <button key={filename} type="button" disabled={busy || demoLoading} onClick={() => loadExample(filename)}>{label}</button>)}</div>
+                <p className="muted" role="status">{demoLoading ? "Loading example…" : "Examples demonstrate behavior, including missed calls and abstention; they are not an accuracy test."}</p>
+                <p className="muted">Nightjar: Gypsypkd, public domain. Chorus: Sueur, Pavoine, Hamerlynck &amp; Duvail (2008), CC BY 2.5; four-second source excerpt. <a href="/demos/ATTRIBUTION.html" target="_blank" rel="noreferrer">Sources, licenses &amp; downloads</a>.</p>
+              </details>
+              </details>
               {busy && (
-                <p className="notice" role="status">
-                  <span className="pulse" />
-                  Analyzing the audio and matching species across windows…
-                </p>
+                <div className="processing" role="status"><span className="wave-bars" aria-hidden="true"><i/><i/><i/><i/><i/></span><span>Listening to your recording…<small>Finding matches across each window.</small></span></div>
               )}
               {error && (
                 <p role="alert" className="error">
@@ -498,7 +495,7 @@ function App() {
               )}
             </section>
             {file && url && (
-              <section className="card">
+              <section className="card player-card">
                 <div className="sectionhead">
                   <Icon id="audio" />
                   <h2>Audio player</h2>
@@ -559,15 +556,13 @@ function App() {
                   </div>
                 </div>
                 <UnifiedOverview result={result} onSelect={playWindow}/>
-                <section className="card">
+                <section className="card timeline-card">
                   <div className="sectionhead">
                     <Icon id="layers" />
                     <h2>Species activity timeline</h2>
                   </div>
                   <p className="muted">
-                    Select a window to hear the audio and inspect its
-                    predictions. Times describe predicted window activity, with
-                    five-second resolution.
+                    Select a five-second window to listen and explore.
                   </p>
                   <div className="timeline">
                     {result.windows.map((a, i) => (
@@ -591,9 +586,9 @@ function App() {
                   </div>
                   {result.unified?.windows[selected] && <UnifiedWindowDetail window={result.unified.windows[selected]} onSelect={playWindow}/>}
                 </section>
-                <details className="card advanced-analysis"><summary>Advanced Analysis · individual models and diagnostics</summary><p className="notice">Raw native logits, specialized ensemble scores and calibration percentiles use different scales. They are never directly compared or averaged in the automatic decision.</p><div className="twocol"><div><h3>Specialized recording rankings</h3><small>Ensemble score · not presence probability</small><SpeciesList items={result.recording_alternatives}/></div><div><h3>Native recording rankings</h3><small>Peak raw logit · uncalibrated</small><SpeciesList items={result.exploration?.candidates.slice(0,5)??[]}/></div></div>{w&&<><WindowDetail window={w}/><ExplorationWindow window={w}/></>}</details>
+
                 {result.spectrogram && (
-                  <section className="card">
+                  <section className="card spectrogram-card">
                     <div className="sectionhead">
                       <Icon id="audio" />
                       <h2>Spectrogram</h2>
@@ -609,6 +604,7 @@ function App() {
                     />
                   </section>
                 )}
+                <details className="card advanced-analysis"><summary>Advanced Analysis</summary><p className="notice">Raw native logits, specialized ensemble scores and calibration percentiles use different scales. They are never directly compared or averaged in the automatic decision.</p><div className="twocol"><div><h3>Specialized recording rankings</h3><small>Ensemble score · not presence probability</small><SpeciesList items={result.recording_alternatives}/></div><div><h3>Native recording rankings</h3><small>Peak raw logit · uncalibrated</small><SpeciesList items={result.exploration?.candidates.slice(0,5)??[]}/></div></div>{w&&<><WindowDetail window={w}/><ExplorationWindow window={w}/></>}</details>
                 <p className="footnote">
                   Model {result.model_version} · {result.windows.length} windows
                   · {clock(result.duration)} duration

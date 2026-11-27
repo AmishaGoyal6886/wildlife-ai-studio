@@ -1,33 +1,44 @@
 import React from "react";
 import { Result, UnifiedCandidate, UnifiedWindow, clock, name } from "./types";
 
-const labels:Record<string,string>={historical_alert:"Historical threshold alert",agreement:"Corroborated suggestion",tentative:"Tentative identification",exploratory:"Exploratory alternative"};
+const labels:Record<string,string>={historical_alert:"Research alert",agreement:"Models agree",tentative:"Tentative match",exploratory:"Possible match"};
 
 function Candidate({s,onSelect}:{s:UnifiedCandidate;onSelect:(i:number)=>void}) {
-  return <li className="unified-candidate"><div><b>{name(s)}</b>{s.scientific!==name(s)&&<i>{s.scientific}</i>}<small className={"reliability "+s.reliability}>{s.review_required ? "Review required · " : ""}{labels[s.reliability]}</small><small>{(s.reliability==="historical_alert" ? s.alert_intervals??s.intervals : s.intervals).map(x=>`${clock(x.start)}–${clock(x.end)}`).join(" · ")}</small></div><button className="outline" aria-label={`Play evidence for ${name(s)}`} onClick={()=>onSelect(s.first_window)}>▷ Listen</button></li>;
+  const intervals=s.reliability==="historical_alert" ? s.alert_intervals??s.intervals : s.intervals;
+  const times=intervals.map(x=>`${clock(x.start)}–${clock(x.end)}`);
+  return <li className="unified-candidate"><div><b>{name(s)}</b>{s.scientific!==name(s)&&<i>{s.scientific}</i>}
+    <small className={"reliability "+s.reliability}>{labels[s.reliability]}{s.review_required ? " · review needed" : ""}</small>
+    {times.length>2 ? <details className="interval-details"><summary>{times[0]} · +{times.length-1} intervals</summary><small>{times.join(" · ")}</small></details> : <small className="candidate-time">{times.join(" · ")}</small>}
+  </div><button className="candidate-play" aria-label={`Play evidence for ${name(s)}`} title={`Listen to ${name(s)}`} onClick={()=>onSelect(s.first_window)}>▷</button></li>;
 }
 
 export function UnifiedOverview({result,onSelect}:{result:Result;onSelect:(i:number)=>void}) {
   const u=result.unified;if(!u)return null;
-  const primary=u.primary;
-  const others=u.candidates.filter(s=>s.scientific!==primary?.scientific);
-  const alerts=u.historically_supported_alerts;
+  const primary=u.primary,alerts=u.historically_supported_alerts;
+  // Presentation only: alerts already shown at left need not repeat as alternatives.
+  const alertNames=new Set(alerts.map(s=>s.scientific));
+  const others=u.candidates.filter(s=>s.scientific!==primary?.scientific&&!alertNames.has(s.scientific));
   return <section className="card unified-overview">
-    <div className="eyebrow">AUTOMATIC RECOGNITION · EVIDENCE BEFORE CERTAINTY</div>
-    <div className="unified-primary"><div><h2 className="species">{primary ? name(primary) : "No reliable identification"}</h2>{primary?.scientific!==name(primary??{id:""})&&<p className="latin">{primary?.scientific}</p>}<span className={"reliability "+(primary?.reliability??"uncertain")}>{primary ? (primary.reliability==="historical_alert" ? "Historical alert support · review context" : labels[primary.reliability]) : "Uncertain · identification withheld"}</span></div>{primary&&<button className="outline" onClick={()=>onSelect(primary.first_window)}>Listen to evidence ▷</button>}</div>
-    <p className="decision-reason">{u.reason}</p>
-    {primary&&<p className="muted">Suggestion supported in {primary.support_windows} of {primary.total_windows} five-second windows. This fraction describes consistency, not confidence.</p>}
-    <div className="unified-grid"><div><h3>Multiple-species signals</h3><p className="muted">Historical thresholds are preserved. These alerts have research support, but are not validated for every habitat or country.</p>
-      {alerts.length ? <ul className="unified-list">{alerts.map(s=><Candidate key={s.id} s={s} onSelect={onSelect}/>)}</ul> : <p className="notice">No historical species alerts. This does not establish that wildlife is absent.</p>}
-    </div><div><h3>Ranked alternatives &amp; potential callers</h3><p className="muted">Automatically ordered by evidence. Several candidates may reflect overlap or confusion; they are not confirmed detections.</p>
-      <ol className="unified-list">{others.slice(0,5).map(s=><Candidate key={s.id} s={s} onSelect={onSelect}/>)}</ol>
-      {!others.length&&<p className="muted">No additional candidates.</p>}
-      {others.length>5&&<details><summary>More exploratory alternatives</summary><ol className="unified-list">{others.slice(5).map(s=><Candidate key={s.id} s={s} onSelect={onSelect}/>)}</ol></details>}
+    <div className="eyebrow">PRIMARY IDENTIFICATION</div>
+    <div className="unified-primary"><div><h2 className="species">{primary ? name(primary) : "No reliable identification"}</h2>{primary&&primary.scientific!==name(primary)&&<p className="latin">{primary.scientific}</p>}
+      <div className="primary-meta"><span className={"reliability "+(primary?.reliability??"uncertain")}>{primary ? labels[primary.reliability]+(primary.review_required?" · review needed":"") : "Uncertain · no species confirmed"}</span>{primary&&<small>Suggested in {primary.support_windows}/{primary.total_windows} windows</small>}</div>
+    </div>{primary&&<button className="outline" onClick={()=>onSelect(primary.first_window)}>▷ Listen</button>}</div>
+    <details className="decision-details"><summary>About this result</summary><p>{u.reason}</p><p>Window counts describe consistency, not confidence. Research alerts use existing class thresholds; they are not verified sightings. Possible matches may reflect overlap or confusion.</p></details>
+    <div className="unified-grid"><div className="alerts-panel"><div className="panel-title"><h3>Multiple-species alerts</h3><span className="count-badge">{alerts.length}</span></div><p className="muted panel-note">Research signals · review by listening.</p>
+      {alerts.length ? <ul className="unified-list">{alerts.map(s=><Candidate key={s.id} s={s} onSelect={onSelect}/>)}</ul> : <div className="quiet-state">No alerts.<small>Wildlife may still be present.</small></div>}
+    </div><div className="alternatives-panel"><div className="panel-title"><h3>Other possible matches</h3><span className="count-badge">{Math.min(3,others.length)}</span></div><p className="muted panel-note">Ranked suggestions · not confirmed detections.</p>
+      <ol className="unified-list top-alternatives">{others.slice(0,3).map(s=><Candidate key={s.id} s={s} onSelect={onSelect}/>)}</ol>
+      {!others.length&&<div className="quiet-state">No additional matches.</div>}
+      {others.length>3&&<details className="more-alternatives"><summary>Show {others.length-3} more alternatives</summary><ol className="unified-list">{others.slice(3).map(s=><Candidate key={s.id} s={s} onSelect={onSelect}/>)}</ol></details>}
     </div></div>
-    {u.geography&&<div className="notice"><b>Country context: {u.geography.country_name}</b><p>Recorded occurrences were found for {u.geography.results.filter(x=>x.status==="recorded").length} of {u.geography.results.length} queried candidates. This does not increase identification confidence or restrict the result to that country.</p><details><summary>Occurrence evidence and limits</summary><p>{u.geography.disclosure}</p><ul>{u.geography.results.map(x=><li key={x.id}>{name(u.candidates.find(s=>`native:${s.native_index}`===x.id)??{id:x.id})}: {x.status.replaceAll("_"," ")} {x.source&&<a href={x.source} target="_blank" rel="noreferrer">GBIF source</a>}</li>)}</ul></details></div>}
+    {u.geography&&<details className="decision-details"><summary>Country context · {u.geography.country_name}</summary><p>Recorded occurrences were found for {u.geography.results.filter(x=>x.status==="recorded").length} of {u.geography.results.length} queried candidates. This does not increase confidence or exclude species.</p><p>{u.geography.disclosure}</p><ul>{u.geography.results.map(x=><li key={x.id}>{name(u.candidates.find(s=>`native:${s.native_index}`===x.id)??{id:x.id})}: {x.status.replaceAll("_"," ")} {x.source&&<a href={x.source} target="_blank" rel="noreferrer">GBIF source</a>}</li>)}</ul></details>}
   </section>;
 }
 
 export function UnifiedWindowDetail({window:w,onSelect}:{window:UnifiedWindow;onSelect:(i:number)=>void}) {
-  return <div className="windowdetail"><div className="eyebrow">SELECTED WINDOW · AUTOMATIC DECISION</div><h3>{w.primary ? name(w.primary) : "Identification withheld"}</h3><p>{w.reason}</p>{w.sound_context&&<p className="muted">Sound context: {w.sound_context}. Context is a model suggestion, not a verified annotation.</p>}<ul className="unified-list">{w.candidates.slice(0,5).map(s=><Candidate key={s.id} s={s} onSelect={onSelect}/>)}</ul></div>;
+  return <div className="windowdetail compact-window"><div className="eyebrow">SELECTED WINDOW</div><h3>{w.primary ? name(w.primary) : "No reliable identification"}</h3>
+    <span className={"reliability "+(w.primary?.reliability??"uncertain")}>{w.primary?labels[w.primary.reliability]:"Uncertain"}</span>
+    {!!w.historically_supported_alerts.length&&<p className="window-alerts">Alerts: {w.historically_supported_alerts.map(s=>name(s)).join(" · ")}</p>}
+    <details><summary>Window details &amp; candidates</summary><p>{w.reason}</p>{w.sound_context&&<p className="muted">Suggested sound context: {w.sound_context}. Not a verified annotation.</p>}<ul className="unified-list">{w.candidates.slice(0,3).map(s=><Candidate key={s.id} s={s} onSelect={onSelect}/>)}</ul>{w.candidates.length>3&&<details><summary>More window candidates</summary><ul className="unified-list">{w.candidates.slice(3).map(s=><Candidate key={s.id} s={s} onSelect={onSelect}/>)}</ul></details>}</details>
+  </div>;
 }

@@ -655,3 +655,100 @@ footer a {
 .demo-actions button { background:#edf1e4; color:#214a38; border:1px solid #c9d7bf; border-radius:8px; padding:.65rem .9rem; font:inherit; cursor:pointer; }
 .demo-actions button:hover { background:#dce7cf; }
 .demo-actions button:disabled { opacity:.55; cursor:wait; }
+
+/* Compact listening workspace. Inference and all source scores stay unchanged. */
+.lab-layout { gap:16px; padding:22px 0 32px; align-items:start; }
+.lab-layout .hero { min-height:126px; padding:24px 30px; border-radius:18px; }
+.lab-layout .hero h1 { font-size:36px; margin:8px 0; letter-spacing:-1px; }
+.lab-layout .hero p { font-size:15px; margin:0; }
+.lab-layout .card { padding:22px; border-radius:16px; box-shadow:0 4px 22px #173a2410; min-width:0; }
+.lab-layout .sectionhead h2 { font-size:20px; }
+.lab-layout .sectionhead { margin-bottom:10px; }
+.lab-layout .drop { min-height:130px; gap:10px; padding:18px; border-radius:12px; }
+.lab-layout .drop .iconbox { width:38px; height:38px; }
+.lab-layout .drop b { font-size:17px; }
+.lab-layout .file { padding:12px; margin-top:12px; }
+.lab-layout .file b { overflow-wrap:anywhere; }
+.lab-layout .actions { gap:12px; margin-top:16px; align-items:center; }
+.lab-layout .primary { min-height:44px; border-radius:10px; white-space:nowrap; box-shadow:0 3px 8px #23453617; }
+.lab-layout .input-caption { margin:0 0 12px; font-size:13px; }
+.input-settings { border-top:1px solid #e2e7dc; padding-top:12px; margin-top:16px; }
+.input-settings>summary,.format-help>summary { font-size:12px; font-weight:500; color:#536852; }
+.input-settings .coverage { margin:10px 0; padding:10px 0; }
+.format-help { margin:0; flex:1; min-width:0; }
+.format-help p { font-size:12px; line-height:1.6; margin:8px 0 0; }
+.lab-layout .resultshead { padding:4px 2px 0; }
+.lab-layout .resultshead h2 { font-size:25px; margin:4px 0 0; }
+.lab-layout .exports { gap:8px; }
+.lab-layout .outline { border-width:1px; border-radius:9px; min-height:40px; }
+.lab-layout>.hero,.lab-layout>.resultshead,.lab-layout>.unified-overview,.lab-layout>.advanced-analysis,.lab-layout>.footnote { grid-column:1/-1; }
+.unified-primary { margin:12px 0 14px; gap:14px; }
+.unified-primary h2.species { font-size:30px; margin:0 0 6px; line-height:1.14; }
+.unified-primary .latin { margin:4px 0 8px; font-size:14px; }
+.primary-meta { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; }
+.primary-meta small { font-size:12px; }
+.reliability { padding:4px 7px; font-size:11px; border-radius:6px; line-height:1.45; }
+.decision-details { margin:0; padding:10px 0; border-top:1px solid #e3e8dc; }
+.decision-details summary { font-size:12px; font-weight:500; }
+.decision-details p,.compact-window details p { font-size:13px; line-height:1.6; color:#536852; }
+.unified-grid { gap:22px; margin-top:12px; }
+.panel-title { display:flex; align-items:center; gap:8px; }
+.panel-title h3 { margin:0; font-size:15px; font-weight:650; }
+.count-badge { display:inline-grid; place-items:center; min-width:23px; height:23px; border-radius:50%; background:#e8eddf; font-size:11px; color:#3f5c40; }
+.panel-note { font-size:12px!important; margin:6px 0 10px!important; }
+.unified-list { margin:0; display:grid; gap:8px; }
+.unified-candidate { margin:0; padding:10px 12px; border:1px solid #e0e6d8; background:linear-gradient(135deg,#fafbf5,#f3f6ec); border-radius:12px; gap:8px; }
+.unified-candidate b { font-size:14px; line-height:1.35; overflow-wrap:anywhere; }
+.unified-candidate i { font-size:12px; margin:2px 0 5px; }
+.unified-candidate small { margin:4px 0 0; }
+.unified-candidate .reliability { display:table; }
+.unified-candidate .candidate-time,.interval-details summary { font-size:11px; color:#60725e; font-weight:400; }
+.interval-details { margin:4px 0 0; }
+.candidate-play { display:grid; place-items:center; width:40px; height:40px; flex:0 0 40px; border-radius:50%; border:1px solid #cbd9c0; background:#fffef9; color:#214a38; font-size:22px; line-height:1; }
+.candidate-play:hover { background:#e3ecd9; border-color:#72966a; }
+.quiet-state { padding:18px 14px; border:1px dashed #d5dfcb; border-radius:12px; background:#f7f8f1; font-size:14px; color:#52684d; }
+.quiet-state small { display:block; font-size:12px; margin-top:5px; }
+.more-alternatives { margin-top:10px; }
+.more-alternatives>summary { font-size:12px; }
+.more-alternatives[open]>.unified-list { margin-top:10px; }
+.compact-window { padding-top:12px; }
+.compact-window>.eyebrow { margin-bottom:7px; font-size:10px; }
+.compact-window h3 { font-size:15px; margin:4px 0 6px; }
+.compact-window>details { margin-top:10px; }
+.compact-window summary { font-size:12px; }
+.window-alerts { font-size:12px; line-height:1.6; color:#52684d; margin:10px 0; }
+.timeline-card>.muted { font-size:12px; }
+.lab-layout .timeline { margin:8px 0; }
+.spectrogram-card .spectrogram { border-radius:10px; min-height:155px; object-fit:fill; }
+.lab-layout>.advanced-analysis { padding:15px 22px; }
+.advanced-analysis>summary { font-size:14px; }
+.processing { display:flex; align-items:center; gap:12px; padding:12px 14px; margin-top:14px; background:#edf3e5; border-radius:10px; font-size:13px; color:#2e5138; }
+.processing small { display:block; font-size:11px; margin-top:3px; }
+.wave-bars { display:flex; align-items:center; gap:3px; height:24px; }
+.wave-bars i { width:3px; height:18px; border-radius:3px; background:#588459; transform:scaleY(.5); }
+@media (min-width:850px) {
+  .lab-layout.has-file { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+  .lab-layout.has-file .player-card { align-self:stretch; }
+}
+@media (max-width:700px) {
+  .lab-layout { gap:12px; padding:14px 0 24px; }
+  .lab-layout .hero { min-height:112px; padding:20px; }
+  .lab-layout .hero h1 { font-size:30px; }
+  .lab-layout .hero p { font-size:13px; }
+  .lab-layout .card { padding:17px; border-radius:14px; }
+  .unified-primary { flex-direction:row; align-items:center; }
+  .unified-primary h2.species { font-size:25px; }
+  .unified-primary>.outline { padding:8px; }
+  .unified-grid { gap:18px; }
+  .lab-layout .actions { flex-wrap:wrap; }
+  .lab-layout .primary { font-size:14px; }
+  .candidate-play { width:44px; height:44px; flex-basis:44px; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .unified-overview,.player-card,.spectrogram-card { animation:surface-in .32s ease-out both; }
+  .unified-candidate { transition:background .18s,border-color .18s,transform .18s; }
+  .unified-candidate:hover { transform:translateY(-1px); border-color:#b9cbb0; }
+  .wave-bars i { animation:listen-wave .9s ease-in-out infinite alternate; }
+  .wave-bars i:nth-child(2) { animation-delay:.2s; }.wave-bars i:nth-child(3) { animation-delay:.4s; }.wave-bars i:nth-child(4) { animation-delay:.1s; }.wave-bars i:nth-child(5) { animation-delay:.3s; }
+  @keyframes listen-wave { to { transform:scaleY(1.2); } }
+}

@@ -1,0 +1,111 @@
+{
+  "origin": "http://127.0.0.1:7860",
+  "model_backed": true,
+  "cases": {
+    "single": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 5,
+        "windows": 1,
+        "primary": {
+          "id": "1161364",
+          "common": "Guyalna cuta",
+          "scientific": "Guyalna cuta",
+          "score": 0.5574476718902588
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "1161364",
+          "whtdov",
+          "houspa",
+          "trokin",
+          "roahaw"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0–1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "overlap": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 5,
+        "windows": 1,
+        "primary": null,
+        "alert_ids": [
+          "24279",
+          "555146",
+          "65380",
+          "66971"
+        ],
+        "ranked_focal_top5": [
+          "24279",
+          "65380",
+          "24285",
+          "66971",
+          "555146"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0–1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true,
+        "annotation_match_count": 4,
+        "annotation_species_count": 5
+      }
+    },
+    "silence": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 5,
+        "windows": 1,
+        "primary": null,
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "trokin",
+          "houspa",
+          "brnowl",
+          "coffal1",
+          "trsowl"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0–1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true,
+        "uncertain_no_alerts": true
+      }
+    },
+    "invalid": {
+      "status": 422,
+      "alert_classes": 15,
+      "page_errors": [],
+      "error": "The audio file could not be decoded."
+    }
+  },
+  "passed": true,
+  "tested_at": "2026-11-27T13:34:17.441Z"
+}

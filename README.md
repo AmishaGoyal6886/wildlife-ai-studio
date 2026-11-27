@@ -12,14 +12,31 @@ Upload one WAV, OGG or FLAC recording (up to two minutes). The dominant-species 
 
 ## Launch locally
 
-From the extracted v1.0.0 release, with Docker, Python 3.11+ and authenticated Kaggle CLI 2.2.5:
+From the extracted v1.0.1 release, with Docker, Python 3.11+ and authenticated Kaggle CLI 2.2.5:
 
     python tools/prepare.py
     docker compose up --build
 
 Open http://localhost:7860. Preparation records the version 1 Perch conversion and verifies its SHA-256 digest from model-manifest.json. Kaggle CLI does not select a historical dataset version when downloading a file; the digest check rejects any changed file. If you already have the ONNX file, use python tools/prepare.py --onnx /path/to/perch_v2.onnx. The source checkout also needs assets/model.zip from the private GitHub release. The portable ZIP includes it.
 
-For a Python-only launch after preparation, install CPU Torch 2.8.0 and backend/requirements.txt, run npm ci and npm run build in frontend/, set MODEL_DIR to assets/model, PERCH_ONNX to assets/perch_v2.onnx and STATIC_DIR to frontend/dist (absolute paths), then run python -m uvicorn backend.api:app --port 7860 --workers 1.
+For a Python-only Windows launch after preparation, install the tested CPU Torch version and backend dependencies:
+
+    python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+    python -m pip install -r backend/requirements.txt
+    cd frontend
+    npm ci
+    npm run build
+    cd ..
+    $env:MODEL_DIR = (Resolve-Path assets/model).Path
+    $env:PERCH_ONNX = (Resolve-Path assets/perch_v2.onnx).Path
+    $env:STATIC_DIR = (Resolve-Path frontend/dist).Path
+    python -m uvicorn backend.api:app --port 7860 --workers 1
+
+The Docker image pins the same Torch 2.11.0 CPU runtime used by the successful Kaggle model and API parity checks.
+
+Watch the [live dashboard demo](demo/live-dashboard.mp4) to see a synthetic audio upload, model output and timeline playback. The [results walkthrough](demo/demo-walkthrough.mp4) shows how the app handled the labeled development recordings.
+
+On the prepared Windows PC, open http://127.0.0.1:7861 for the verified Docker container. To start it again after shutdown, run `wsl -d Ubuntu -u root -- docker start wildlife-ai-studio-v101` and allow the models to load.
 
 ## Architecture
 
@@ -60,6 +77,6 @@ Google Perch V2 is the frozen third-party backbone. The ONNX conversion is nikit
 
 The final inference notebook is [WildlifeAI.ipynb](notebooks/WildlifeAI.ipynb), also saved on Kaggle as [WildlifeAI College Audio Recognition](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-college-audio-recognition). The API parity and runtime check is [WildlifeAI Dashboard Verification](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-dashboard-verification). The reusable product CLI is python -m backend.infer --help. API tests are in backend/test_api.py, frontend tests run with npm test. Threshold evidence is in evaluation/. See [FINAL_REPORT.md](FINAL_REPORT.md) for measured results and limits.
 
-To deploy a private Docker Space, first prepare the Perch ONNX file and model heads. Install the pinned Hub client with `python -m pip install -r tools/requirements-deploy.txt`, authenticate locally with `hf auth login` using a token that has Space write access, then run `python tools/deploy_space.py`. Keep the token in the local Hugging Face credential store; do not commit or paste it into chat. Deployment uses CPU-basic only. A live HTTPS upload must still be tested after the Space build completes.
+To deploy a private Docker Space, first prepare the Perch ONNX file and model heads. Install the pinned Hub client with `python -m pip install -r tools/requirements-deploy.txt`, authenticate locally with `hf auth login` using a token that has Space write access, then run `python tools/deploy_space.py`. Keep the token in the local Hugging Face credential store; do not commit or paste it into chat. Deployment uses CPU-basic only, which requires an eligible Hugging Face subscription for Docker Spaces.
 
 Source: https://github.com/Tarang06go/wildlife-ai-studio

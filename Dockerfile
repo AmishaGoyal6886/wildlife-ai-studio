@@ -9,7 +9,8 @@ FROM python:3.12.10-slim-bookworm
 RUN apt-get update && apt-get install -y --no-install-recommends libsndfile1 libgomp1 && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 COPY backend/requirements.txt .
-RUN pip install --no-cache-dir torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu && pip install --no-cache-dir -r requirements.txt
+# Match the CPU runtime used to verify the recovered TorchScript heads on Kaggle.
+RUN pip install --no-cache-dir torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu && pip install --no-cache-dir -r requirements.txt
 COPY backend/ backend/
 COPY --from=ui /ui/dist/ static/
 COPY assets/model/ model/

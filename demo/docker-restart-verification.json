@@ -1,0 +1,15 @@
+{
+  "origin": "http://127.0.0.1:7861",
+  "after_clean_restart": true,
+  "model_version": "wildlife-v3.1",
+  "upload_status": 200,
+  "primary": {
+    "id": "1161364",
+    "common": "Guyalna cuta",
+    "scientific": "Guyalna cuta",
+    "score": 0.5574475526809692
+  },
+  "result_matches_before_restart": true,
+  "tested_at": "2026-11-27T14:04:53.577Z",
+  "passed": true
+}

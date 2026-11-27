@@ -6,7 +6,8 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT.parent / "WildlifeAI_Studio_v1.0.0.zip"
+VERSION = "1.0.1"
+OUT = ROOT.parent / f"WildlifeAI_Studio_v{VERSION}.zip"
 SIDECAR = OUT.with_suffix(OUT.suffix + ".sha256")
 MANIFEST = OUT.with_suffix(".manifest.json")
 
@@ -27,12 +28,12 @@ def main() -> None:
     files = sorted(p for p in ROOT.rglob("*") if include(p))
     with zipfile.ZipFile(OUT, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
         for path in files:
-            zf.write(path, (Path("wildlife-ai-studio-v1.0.0") / path.relative_to(ROOT)).as_posix())
+            zf.write(path, (Path(f"wildlife-ai-studio-v{VERSION}") / path.relative_to(ROOT)).as_posix())
     with OUT.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
     SIDECAR.write_text(f"{digest}  {OUT.name}\n", encoding="ascii")
     data = {
-        "version": "1.0.0",
+        "version": VERSION,
         "built_on": date.today().isoformat(),
         "archive": OUT.name,
         "bytes": OUT.stat().st_size,

@@ -1,6 +1,6 @@
 # Wildlife AI V3 product release report
 
-Version: 1.0.0
+Version: 1.0.1
 
 ## Preserved research benchmarks
 
@@ -36,6 +36,10 @@ The private Kaggle CPU verification notebook, version 3, completed with all 4 ba
 
 Measured on Kaggle CPU (Xeon 2.20 GHz): model load 8.69 seconds, first five-second request 0.96 seconds, warm five-second request 0.74 seconds, warm 60-second soundscape request 6.90 seconds, and peak process RSS 1,251.3 MiB. The verification used CPU only. Detailed versions, timings, input scopes and result summaries are in [demo/verification.json](demo/verification.json). Full predictions are saved in [demo/focal-five-second.json](demo/focal-five-second.json), [demo/overlapping-five-second.json](demo/overlapping-five-second.json) and [demo/soundscape-60s.json](demo/soundscape-60s.json). The examples are project development recordings with prior research exposure; these are software and parity checks, not independent accuracy estimates.
 
+The Windows CPU-only Python runtime was verified with the recovered production bundle and the exact Torch 2.11.0 CPU pin. The live local browser UI was exercised with a labeled single-species recording, a real overlapping soundscape, silence and malformed audio. The single-species primary prediction matched the recording label (Guyalna cuta, class 1161364); four of five annotated overlapping-soundscape labels appeared among alerts; silence produced no primary or alert; malformed audio returned HTTP 422 with a decode message. Playback, timeline navigation, spectrogram/waveform, and CSV/JSON exports were checked. After restarting the API process, the single-species result was identical. The 20-second demo walkthrough is rendered from these verified UI outputs; it is a designed results walkthrough, not a raw screen capture. Evidence and exports are in `demo/local-browser-verification.json`, `demo/local-restart-verification.json` and `demo/browser-*`.
+
 ## Release status
 
-This package includes the application source, final inference notebook, reusable inference entry point, threshold audit, model manifest, reproducible local setup, and permitted synthetic demo audio. A live HTTPS deployment requires a Hugging Face account token with Space write permission and account access to CPU-basic Spaces. The deployment is intended to be private because the source heads and project artifacts are private; the unknown-license Perch conversion is not included in the portable release archive. Live hosting and a real upload through that live UI remain unverified.
+The authenticated deployment attempt was rejected by Hugging Face with HTTP 402: “Static Spaces are free for everyone, but hosting Gradio and Docker Spaces on free cpu-basic requires a PRO subscription.” No Space was created and no model files were uploaded. No paid compute or subscription was purchased.
+
+The local Dockerfile now pins Torch 2.11.0 CPU, matching the verified Kaggle inference runtime. Docker Engine in Ubuntu on WSL 2 built image `wildlife-ai-studio:1.0.1` (`sha256:0ee077053295f8cd6e1afd5fc489b216c63c6db4e51e1b7c15b91764464ac358`). All four upload cases passed on the running container. After a Docker restart, the single-species prediction and all five-second outputs matched the pre-restart Docker result. See [container browser checks](demo/docker-browser-verification.json) and [restart evidence](demo/docker-restart-verification.json). The [live dashboard recording](demo/live-dashboard.mp4) shows the Windows browser workflow using permitted synthetic audio. The CPU-only Python launch path is documented and was verified against live uploads. The package includes the application source, final inference notebook, reusable inference entry point, threshold audit, model manifest, private model heads, saved API outputs and permitted synthetic audio. The unknown-license Perch conversion is retrieved by checksum and omitted from the portable archive.

@@ -240,13 +240,19 @@ h3 {
   font-weight: 650;
   letter-spacing: -0.4px;
 }
-.drop > span:last-child {
-  font-size: 14px;
+.recording-picker {
+  max-width: 100%;
+  margin-top: 6px;
+  font: inherit;
   color: var(--muted);
 }
-.drop u {
-  text-underline-offset: 3px;
-  color: #315a39;
+.recording-picker::file-selector-button {
+  background: var(--green);
+  color: white;
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
 }
 .actions {
   margin-top: 17px;

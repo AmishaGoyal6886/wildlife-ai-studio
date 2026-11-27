@@ -249,8 +249,7 @@ function App() {
     [time, setTime] = useState(0),
     [selected, setSelected] = useState(0),
     [audioIssue, setAudioIssue] = useState("");
-  const picker = useRef<HTMLInputElement>(null),
-    player = useRef<HTMLAudioElement>(null),
+  const player = useRef<HTMLAudioElement>(null),
     stop = useRef<number | null>(null);
   useEffect(() => {
     fetch("/api/info")
@@ -298,7 +297,6 @@ function App() {
     setAudioIssue("");
     setTime(0);
     stop.current = null;
-    if (picker.current) picker.current.value = "";
   }
   async function analyze() {
     if (!file || busy) return;
@@ -399,23 +397,9 @@ function App() {
                 <Icon id="headphones" />
                 <h2>Audio input</h2>
               </div>
-              <input
-                type="file"
-                ref={picker}
-                className="sr-only"
-                tabIndex={-1}
-                aria-label="Audio recording"
-                accept=".wav,.ogg,.flac,.mp3,.m4a,.aac,.opus,.wma,.aiff,.amr,.mp4,.webm"
-                disabled={busy}
-                onChange={(e) => {
-                  choose(e.target.files?.[0]);
-                  e.target.value = "";
-                }}
-              />
               {!file ? (
-                <button
+                <div
                   className={"drop " + (drag ? "drag" : "")}
-                  onClick={() => picker.current?.click()}
                   onDragOver={(e) => {
                     e.preventDefault();
                     setDrag(true);
@@ -431,10 +415,17 @@ function App() {
                     <Icon id="upload" size={24} />
                   </span>
                   <b>Drop your recording here</b>
-                  <span>
-                    or <u>browse files</u>
-                  </span>
-                </button>
+                  <input
+                    className="recording-picker"
+                    type="file"
+                    aria-label="Choose a recording file"
+                    disabled={busy}
+                    onChange={(event) => {
+                      choose(event.currentTarget.files?.[0]);
+                      event.currentTarget.value = "";
+                    }}
+                  />
+                </div>
               ) : (
                 <div className="file">
                   <span className="iconbox">

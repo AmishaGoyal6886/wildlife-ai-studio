@@ -1,0 +1,227 @@
+[
+  {
+    "id": "01",
+    "scientific": "Pavo cristatus",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "05",
+    "scientific": "Passer domesticus",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "06",
+    "scientific": "Scinax nasicus",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": true,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "07",
+    "scientific": "Conopophaga lineata",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "08",
+    "scientific": "Orthotomus sutorius",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "09",
+    "scientific": "Turdus merula",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "10",
+    "scientific": "Guyalna cuta",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "11",
+    "scientific": "Scinax nasicus",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": true,
+    "historical_alert_returned": true
+  },
+  {
+    "id": "11",
+    "scientific": "Scinax acuminatus",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": true,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "11",
+    "scientific": "Boana raniceps",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": true,
+    "historical_alert_returned": true
+  },
+  {
+    "id": "11",
+    "scientific": "Dendropsophus nanus",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": true,
+    "historical_alert_returned": true
+  },
+  {
+    "id": "11",
+    "scientific": "Pseudis platensis",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": true,
+    "historical_alert_returned": true
+  },
+  {
+    "id": "12",
+    "scientific": "Caprimulgus asiaticus",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "13",
+    "scientific": "Acridotheres tristis",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "14",
+    "scientific": "Rana temporaria",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "15",
+    "scientific": "Corvus corax",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "16",
+    "scientific": "Parus major",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "17",
+    "scientific": "Eudynamys scolopaceus",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "20",
+    "scientific": "Gryllus campestris",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "21",
+    "scientific": "Passer domesticus",
+    "in_focal": true,
+    "in_native": true,
+    "in_soundscape": true,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "36",
+    "scientific": "Acridotheres tristis",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "36",
+    "scientific": "Rana temporaria",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "36",
+    "scientific": "Gryllus campestris",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "37",
+    "scientific": "Acridotheres tristis",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  },
+  {
+    "id": "38",
+    "scientific": "Acridotheres tristis",
+    "in_focal": false,
+    "in_native": true,
+    "in_soundscape": false,
+    "enabled_historical_alert": false,
+    "historical_alert_returned": false
+  }
+]

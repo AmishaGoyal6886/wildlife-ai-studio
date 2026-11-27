@@ -1,0 +1,30 @@
+{
+  "application_commit": "c2c5db7",
+  "policy_sha256": "6e4b9a5fd54d6e49a8570c68397c8c5179e86d204d8d01d23fecb638fa3cf92d",
+  "policy_unchanged": true,
+  "preserved_model_files": 15,
+  "model_hashes_match": true,
+  "new_training": false,
+  "application_code_changed": false,
+  "original_audio_redistributed": false,
+  "browser_cases": 43,
+  "valid_prediction_json_files": 40,
+  "individual_case_screenshots": 43,
+  "model_sha256": {
+    "model/recognize.py": "283c21f5dd734a499ee8bc207a726dfe05251f825920842ab780a26a9dd22a7c",
+    "model/soundscape_phase3_sed.joblib": "87a1b7a2ba2b9ad5df413d67816d00517ee5bc2ecec05ffbeae0a263d592cc7d",
+    "model/taxonomy.csv": "431c3523214015b1f701d1ccaca2f01c6ff8a4726c19c1908e6070d15d0fb50c",
+    "model/thresholds.npy": "a548de94ff9163038b09dc5460067e223caa984fe89094ec8380f8706154722b",
+    "model/independent_five_second_champion/angular.jit": "781701176a887ba512f111c25723f845c45fe89298a9e367b9aea0ababc1cbd8",
+    "model/independent_five_second_champion/checkpoint_heads.pt": "598a1e38a85cf3a81f14f4ab7a3c24a71ba8ec025a5ef9a6e8e41e1c1d16fc71",
+    "model/independent_five_second_champion/checkpoint_native_metrics.json": "ff9901e6b959a3c29b88c97026ff666c8ce6a4d939be8113ffa343bd066d0b49",
+    "model/independent_five_second_champion/focal_classes.npy": "54bd8e2cf67884ed0c4e8c1ed3e91f61c6b6b30337f92d281bbe127c0031f57b",
+    "model/independent_five_second_champion/independent_champion.json": "c1e8a4f0ea789099cc2262bcaf494beaefd7aec657c52e25e15fad7efc8d8e08",
+    "model/independent_five_second_champion/inference_audio.py": "eae9e5e90949cead4620f40e7f5df9dbacd9da0f9603e9517f1d3c72c1b5ea48",
+    "model/independent_five_second_champion/mapped_indices.npy": "6e64763d515d96848a200f52a1b69fd48a1f4ac6e9aed45e684526704e5927de",
+    "model/independent_five_second_champion/probe_False.joblib": "286cce2bec836bc9802c199b396a1856d3193c7a572d751d446ee15576f60f81",
+    "model/independent_five_second_champion/probe_True.joblib": "358d9dd05483ce593dbfb263c29b5b414713cf8585ed393bf2f94061dfdbc104",
+    "model/independent_five_second_champion/regularized.jit": "7ed8620ef4c4d125041659d1e275bc46b4d43b83d1116d676e37c4409de6c0b1",
+    "model/independent_five_second_champion/transform.npz": "45bcb9bdbeb5df2bbdf6f0c674e71f6e6d0861cef4d498912ceec24714bbf5ed"
+  }
+}

@@ -1,0 +1,1343 @@
+{
+  "origin": "https://hunt-cabinet-roads-incomplete.trycloudflare.com",
+  "release": "1.2.0",
+  "started": "2026-11-27T17:29:33.985Z",
+  "method": "Actual HTTPS browser file input and Analyze button; no direct inference HTTP client; no model tuning.",
+  "cases": [
+    {
+      "id": "01",
+      "filename": "01-Indian_Peafowl.ogg",
+      "exposure": "known",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 4.1091660999999995,
+      "duration": 16.40490625,
+      "windows": 4,
+      "primary": "Pavo cristatus",
+      "alerts": [],
+      "decision_coverage": 0.75,
+      "page_errors": []
+    },
+    {
+      "id": "02",
+      "filename": "02-Birds_forest.ogg",
+      "exposure": "known",
+      "category": "natural_soundscape",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.0718274999999995,
+      "duration": 14.65471875,
+      "windows": 3,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "03",
+      "filename": "03-Nature_sounds_ambience_in_a_Dordogne_pond.ogg",
+      "exposure": "known",
+      "category": "natural_soundscape",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 14.190572600000001,
+      "duration": 57.04534375,
+      "windows": 12,
+      "primary": "Pelophylax perezi",
+      "alerts": [
+        {
+          "species": "Pseudis platensis",
+          "review": true
+        }
+      ],
+      "decision_coverage": 0.16666666666666666,
+      "page_errors": []
+    },
+    {
+      "id": "04",
+      "filename": "04-Rapid-Acoustic-Survey-for-Biodiversity-Appraisal-pone.0004065.s013.ogg",
+      "exposure": "known",
+      "category": "simulated_chorus",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 1.3709465999999992,
+      "duration": 4.022875,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "05",
+      "filename": "05-House_Sparrow.ogg",
+      "exposure": "known",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 5.0698513000000025,
+      "duration": 16.666125,
+      "windows": 4,
+      "primary": "Passer domesticus",
+      "alerts": [],
+      "decision_coverage": 0.75,
+      "page_errors": []
+    },
+    {
+      "id": "06",
+      "filename": "06-XC1039628 - Scinax nasicus.mp3",
+      "exposure": "known",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 10.059332800000004,
+      "duration": 30.75134375,
+      "windows": 7,
+      "primary": "Scinax nasicus",
+      "alerts": [],
+      "decision_coverage": 0.14285714285714285,
+      "page_errors": []
+    },
+    {
+      "id": "07",
+      "filename": "07-XC433998 - Rufous Gnateater - Conopophaga lineata.mp3",
+      "exposure": "known",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 10.370557499999995,
+      "duration": 36.23184375,
+      "windows": 8,
+      "primary": "Conopophaga lineata",
+      "alerts": [],
+      "decision_coverage": 0.375,
+      "page_errors": []
+    },
+    {
+      "id": "08",
+      "filename": "08-181021_0019_Common_Tailorbird.wav",
+      "exposure": "known",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 9.436039700000002,
+      "duration": 17.35884375,
+      "windows": 4,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "09",
+      "filename": "09-Turdus_merula.ogg",
+      "exposure": "known",
+      "category": "outside_specialized",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 7.1845291,
+      "duration": 31.2540625,
+      "windows": 7,
+      "primary": "Turdus merula",
+      "alerts": [],
+      "decision_coverage": 0.8571428571428571,
+      "page_errors": []
+    },
+    {
+      "id": "10",
+      "filename": "10-single-species.wav",
+      "exposure": "known",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.4872128000000084,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "11",
+      "filename": "11-overlapping-species.wav",
+      "exposure": "known",
+      "category": "annotated_overlap",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.1884722000000036,
+      "duration": 5,
+      "windows": 1,
+      "primary": "Scinax nasicus",
+      "alerts": [
+        {
+          "species": "Scinax nasicus",
+          "review": false
+        },
+        {
+          "species": "Dendropsophus nanus",
+          "review": false
+        },
+        {
+          "species": "Boana raniceps",
+          "review": true
+        },
+        {
+          "species": "Pseudis platensis",
+          "review": true
+        }
+      ],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    {
+      "id": "12",
+      "filename": "12-source-Indian_Nightjar.ogg",
+      "exposure": "new_external",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.441300600000002,
+      "duration": 9.98315625,
+      "windows": 2,
+      "primary": "Caprimulgus asiaticus",
+      "alerts": [],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    {
+      "id": "13",
+      "filename": "13-source-CommonMynaCalls.ogg",
+      "exposure": "new_external",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 4.510780700000003,
+      "duration": 24.904125,
+      "windows": 5,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "14",
+      "filename": "14-excerpt-Rana_temporaria_120329-015849.wav",
+      "exposure": "new_external",
+      "category": "frog",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 8.902954899999997,
+      "duration": 30,
+      "windows": 6,
+      "primary": "Rana temporaria",
+      "alerts": [],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    {
+      "id": "15",
+      "filename": "15-excerpt-Corvus_corax_-_Northern_Raven_XC496700.wav",
+      "exposure": "new_external",
+      "category": "noisy_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 8.121829600000012,
+      "duration": 30,
+      "windows": 6,
+      "primary": "Corvus corax",
+      "alerts": [],
+      "decision_coverage": 0.5,
+      "page_errors": []
+    },
+    {
+      "id": "16",
+      "filename": "16-excerpt-Parus_major_-_Great_Tit_XC538934.wav",
+      "exposure": "new_external",
+      "category": "outside_specialized",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 9.814255600000005,
+      "duration": 30,
+      "windows": 6,
+      "primary": "Parus major",
+      "alerts": [],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    {
+      "id": "17",
+      "filename": "17-excerpt-Eudynamys_scolopaceus_-_Asian_Koel_XC476378.wav",
+      "exposure": "new_external",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 10.200700899999996,
+      "duration": 30,
+      "windows": 6,
+      "primary": "Eudynamys scolopaceus",
+      "alerts": [],
+      "decision_coverage": 0.3333333333333333,
+      "page_errors": []
+    },
+    {
+      "id": "18",
+      "filename": "18-excerpt-Beethoven_Moonlight_2nd_movement.wav",
+      "exposure": "new_external",
+      "category": "music",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 4.413182499999995,
+      "duration": 15,
+      "windows": 3,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "19",
+      "filename": "19-excerpt-JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.wav",
+      "exposure": "new_external",
+      "category": "music",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 4.929541400000017,
+      "duration": 15,
+      "windows": 3,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "20",
+      "filename": "20-Gryllus_campestris.wav",
+      "exposure": "new_external",
+      "category": "insect",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 7.3430968,
+      "duration": 15,
+      "windows": 3,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "21",
+      "filename": "21-Passer_domesticus_-_House_Sparrow_XC124181.ogg",
+      "exposure": "new_external",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 15.237319000000017,
+      "duration": 42.744,
+      "windows": 9,
+      "primary": "Passer domesticus",
+      "alerts": [],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    {
+      "id": "22",
+      "filename": "22-RainforestDawnChorus_Selaliparai_DM.ogg",
+      "exposure": "new_external",
+      "category": "natural_soundscape",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 9.982314299999999,
+      "duration": 39.1575625,
+      "windows": 8,
+      "primary": "Gallus sonneratii",
+      "alerts": [],
+      "decision_coverage": 0.375,
+      "page_errors": []
+    },
+    {
+      "id": "23",
+      "filename": "23-source-3-136288-A-0.wav",
+      "exposure": "new_external",
+      "category": "dog",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.5205552000000027,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "24",
+      "filename": "24-source-3-146964-A-5.wav",
+      "exposure": "new_external",
+      "category": "cat",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.3368522999999986,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "25",
+      "filename": "25-source-3-102908-A-4.wav",
+      "exposure": "new_external",
+      "category": "frog",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.594425799999997,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [
+        {
+          "species": "Pseudis platensis",
+          "review": true
+        }
+      ],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "26",
+      "filename": "26-source-3-129338-A-13.wav",
+      "exposure": "new_external",
+      "category": "crickets",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.9859787999999825,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "27",
+      "filename": "27-source-3-132852-A-10.wav",
+      "exposure": "new_external",
+      "category": "rain",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.581305500000017,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "28",
+      "filename": "28-source-3-117504-A-16.wav",
+      "exposure": "new_external",
+      "category": "wind",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.012332699999999,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "29",
+      "filename": "29-source-3-115382-A-44.wav",
+      "exposure": "new_external",
+      "category": "engine",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 8.351928599999985,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "30",
+      "filename": "30-source-3-145577-A-43.wav",
+      "exposure": "new_external",
+      "category": "car_horn",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.6944133999999904,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "31",
+      "filename": "31-source-3-135650-A-45.wav",
+      "exposure": "new_external",
+      "category": "train",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.0425768999999856,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "32",
+      "filename": "32-source-3-51376-A-42.wav",
+      "exposure": "new_external",
+      "category": "siren",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.238161000000022,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "33",
+      "filename": "33-7_george_20.wav",
+      "exposure": "new_external",
+      "category": "speech",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 1.1079915000000038,
+      "duration": 0.45475,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "34",
+      "filename": "34-8_lucas_20.wav",
+      "exposure": "new_external",
+      "category": "speech",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 0.8808354999999864,
+      "duration": 0.354375,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "35",
+      "filename": "35-6_jackson_20.wav",
+      "exposure": "new_external",
+      "category": "speech",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 0.7464613000000245,
+      "duration": 0.689625,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "36",
+      "filename": "36-new-bird-frog-insect-overlap.wav",
+      "exposure": "derived_new",
+      "category": "synthetic_overlap",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.5888421999999554,
+      "duration": 10,
+      "windows": 2,
+      "primary": null,
+      "alerts": [
+        {
+          "species": "Pseudis platensis",
+          "review": true
+        }
+      ],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "37",
+      "filename": "37-myna-engine-snr0.wav",
+      "exposure": "derived_new",
+      "category": "noisy_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.9284206000000124,
+      "duration": 10,
+      "windows": 2,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "38",
+      "filename": "38-myna-engine-snr-5.wav",
+      "exposure": "derived_new",
+      "category": "noisy_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.2509464999999618,
+      "duration": 10,
+      "windows": 2,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "39",
+      "filename": "39-digital-silence.wav",
+      "exposure": "synthetic",
+      "category": "silence",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 1.9699746999999626,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "40",
+      "filename": "40-near-silent-noise.wav",
+      "exposure": "synthetic",
+      "category": "silence",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.2657517000000227,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    {
+      "id": "41",
+      "filename": "41-malformed.wav",
+      "exposure": "invalid",
+      "category": "malformed",
+      "expected_status": 422,
+      "checks": {
+        "automatic_only": true,
+        "correct_rejection": true
+      },
+      "attempts": [
+        {
+          "status": 422
+        }
+      ],
+      "status": 422,
+      "error_text": "The audio file could not be decoded.",
+      "analysis_seconds": 0.4798875000000116,
+      "page_errors": []
+    },
+    {
+      "id": "42",
+      "filename": "42-truncated.mp3",
+      "exposure": "invalid",
+      "category": "malformed",
+      "expected_status": 422,
+      "checks": {
+        "automatic_only": true,
+        "correct_rejection": true
+      },
+      "attempts": [
+        {
+          "status": 422
+        }
+      ],
+      "status": 422,
+      "error_text": "The audio file could not be decoded.",
+      "analysis_seconds": 0.3213035999999847,
+      "page_errors": []
+    },
+    {
+      "id": "43",
+      "filename": "43-empty.wav",
+      "exposure": "invalid",
+      "category": "malformed",
+      "expected_status": 0,
+      "checks": {
+        "automatic_only": true,
+        "correct_rejection": true
+      },
+      "attempts": [],
+      "status": 0,
+      "error_text": "This file is empty. Choose another recording."
+    }
+  ],
+  "finished": "2026-11-27T17:34:43.141Z",
+  "requests": 42,
+  "all_page_errors": [],
+  "mobile_no_overflow": true
+}

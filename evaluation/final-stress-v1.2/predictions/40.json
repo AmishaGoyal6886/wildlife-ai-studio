@@ -1,0 +1,2325 @@
+{
+  "model_version": "wildlife-v3.1",
+  "duration": 5,
+  "primary": null,
+  "recording_alternatives": [
+    {
+      "id": "roahaw",
+      "common": "Roadside Hawk",
+      "scientific": "Rupornis magnirostris",
+      "score": 0.11420408636331558
+    },
+    {
+      "id": "wfwduc1",
+      "common": "White-faced Whistling Duck",
+      "scientific": "Dendrocygna viduata",
+      "score": 0.058536700904369354
+    },
+    {
+      "id": "whtdov",
+      "common": "White-tipped Dove",
+      "scientific": "Leptotila verreauxi",
+      "score": 0.043350689113140106
+    },
+    {
+      "id": "crebec1",
+      "common": "Crested Becard",
+      "scientific": "Pachyramphus validus",
+      "score": 0.03294965997338295
+    },
+    {
+      "id": "houspa",
+      "common": "House Sparrow",
+      "scientific": "Passer domesticus",
+      "score": 0.028648467734456062
+    }
+  ],
+  "unified": {
+    "policy_version": "unified-v1.2",
+    "primary": null,
+    "abstained": true,
+    "reason": "No reliable recording-level primary. Inspect potential callers and the timeline; no species is asserted.",
+    "historically_supported_alerts": [],
+    "candidates": [],
+    "windows": [
+      {
+        "primary": null,
+        "abstained": true,
+        "reason": "No audible signal.",
+        "sound_context": null,
+        "historically_supported_alerts": [],
+        "candidates": []
+      }
+    ],
+    "decision_coverage": 0,
+    "interpretation": "Automatic suggestions, not certainty. Historical alerts keep their original thresholds. Exploratory ranks are not detections; abstention is not proof of absence."
+  },
+  "exploration": {
+    "candidates": [],
+    "status": "exploratory_not_validated_alerts",
+    "score_type": "raw native Perch logit; uncalibrated ranking score, not a presence probability",
+    "aggregation": "maximum over five-second windows; not recording-average softmax",
+    "uncertainty_policy": "No OOD rejection threshold validated. Disagreement, margins and distance are advisory, not probabilities.",
+    "taxonomy": {
+      "output_count": 14795,
+      "taxon_count": 14597,
+      "species_name_count": 14593,
+      "complex_count": 4,
+      "sound_event_count": 198,
+      "accepted_taxonomy_status": "Native species labels; not an independent audit of current accepted taxonomic status.",
+      "source": "https://huggingface.co/cgeorgiaw/Perch/resolve/c3c3c816976a6c1bb75140b8fbaef7397a6f708f/assets/labels.csv",
+      "independent_source": "https://huggingface.co/tphakala/Perch-v2/resolve/d1eca4ca7e1fd0f65f50eba85fd58ce91b75219c/labels.txt",
+      "ordered_names_sha256": "e5e044ce013d9eb04d36f4bfbca3ea8df9c0b8409913c7688fdacfe944d63279"
+    }
+  },
+  "species_present": [],
+  "windows": [
+    {
+      "start": 0,
+      "end": 5,
+      "focal": [
+        {
+          "id": "roahaw",
+          "common": "Roadside Hawk",
+          "scientific": "Rupornis magnirostris",
+          "score": 0.11420408636331558
+        },
+        {
+          "id": "wfwduc1",
+          "common": "White-faced Whistling Duck",
+          "scientific": "Dendrocygna viduata",
+          "score": 0.058536700904369354
+        },
+        {
+          "id": "whtdov",
+          "common": "White-tipped Dove",
+          "scientific": "Leptotila verreauxi",
+          "score": 0.043350689113140106
+        },
+        {
+          "id": "crebec1",
+          "common": "Crested Becard",
+          "scientific": "Pachyramphus validus",
+          "score": 0.03294965997338295
+        },
+        {
+          "id": "houspa",
+          "common": "House Sparrow",
+          "scientific": "Passer domesticus",
+          "score": 0.028648467734456062
+        }
+      ],
+      "detections": [],
+      "soundscape_alternatives": [
+        {
+          "id": "1595929",
+          "common": "Uruguay Harlequin Frog",
+          "scientific": "Lysapsus limellum",
+          "alert_eligible": false,
+          "percentile": 1
+        },
+        {
+          "id": "47158son02",
+          "common": "Insect sonotype02",
+          "scientific": "Insect son02",
+          "alert_eligible": false,
+          "percentile": 1
+        },
+        {
+          "id": "47158son15",
+          "common": "Insect sonotype15",
+          "scientific": "Insect son15",
+          "alert_eligible": false,
+          "percentile": 1
+        },
+        {
+          "id": "47158son16",
+          "common": "Insect sonotype16",
+          "scientific": "Insect son16",
+          "alert_eligible": false,
+          "percentile": 1
+        },
+        {
+          "id": "74580",
+          "common": "Black-tailed Marmoset",
+          "scientific": "Mico melanurus",
+          "alert_eligible": false,
+          "percentile": 1
+        }
+      ],
+      "soundscape_scores": [
+        0.08074534161490683,
+        0.14906832298136646,
+        0.006211180124223602,
+        0.018633540372670808,
+        1,
+        0.012422360248447204,
+        0.037267080745341616,
+        0.8571428571428571,
+        0.6956521739130435,
+        0.13043478260869565,
+        0.32298136645962733,
+        0.024844720496894408,
+        0.09316770186335403,
+        0.14285714285714285,
+        0.10559006211180125,
+        0,
+        0,
+        0.14285714285714285,
+        0.037267080745341616,
+        0,
+        0,
+        0,
+        0.018633540372670808,
+        0.7453416149068323,
+        0,
+        0,
+        0.13043478260869565,
+        0,
+        0.024844720496894408,
+        0.21739130434782608,
+        0.037267080745341616,
+        1,
+        0.09937888198757763,
+        0.7888198757763976,
+        0,
+        0.09937888198757763,
+        0.6832298136645962,
+        0.024844720496894408,
+        0.10559006211180125,
+        0.9316770186335404,
+        0,
+        0.14285714285714285,
+        0.6273291925465838,
+        0.546583850931677,
+        1,
+        1,
+        0.906832298136646,
+        0.4782608695652174,
+        0.4720496894409938,
+        0.024844720496894408,
+        0.2981366459627329,
+        0.4658385093167702,
+        0.4658385093167702,
+        0.018633540372670808,
+        0.9192546583850931,
+        0,
+        0.19875776397515527,
+        0.33540372670807456,
+        0,
+        0.006211180124223602,
+        0,
+        0.049689440993788817,
+        0.006211180124223602,
+        0,
+        0.055900621118012424,
+        0.062111801242236024,
+        0.024844720496894408,
+        0,
+        0,
+        0.024844720496894408,
+        1,
+        0.10559006211180125,
+        0.012422360248447204,
+        0,
+        0.09937888198757763,
+        0.06832298136645963,
+        0.8633540372670807,
+        0,
+        0.2236024844720497,
+        0.12422360248447205,
+        0.031055900621118012,
+        0.062111801242236024,
+        0.031055900621118012,
+        0.024844720496894408,
+        0,
+        0.4472049689440994,
+        0,
+        0.2795031055900621,
+        0.006211180124223602,
+        0,
+        0.7329192546583851,
+        0,
+        0.08695652173913043,
+        0.037267080745341616,
+        0,
+        0,
+        0,
+        0.4161490683229814,
+        0.10559006211180125,
+        0.08074534161490683,
+        0.4409937888198758,
+        0.055900621118012424,
+        0,
+        0.043478260869565216,
+        0,
+        0.049689440993788817,
+        0.4968944099378882,
+        0,
+        0.19875776397515527,
+        0.2111801242236025,
+        0.031055900621118012,
+        0,
+        0.043478260869565216,
+        0,
+        0,
+        0.037267080745341616,
+        0.10559006211180125,
+        0.024844720496894408,
+        0,
+        0.049689440993788817,
+        0.012422360248447204,
+        0,
+        0,
+        0.8571428571428571,
+        0,
+        0.055900621118012424,
+        0.5900621118012422,
+        0,
+        0.11180124223602485,
+        0,
+        0.13664596273291926,
+        0.9937888198757764,
+        0.006211180124223602,
+        0.11180124223602485,
+        0.4968944099378882,
+        0,
+        0.062111801242236024,
+        0.055900621118012424,
+        0,
+        0.2546583850931677,
+        0.09316770186335403,
+        0.006211180124223602,
+        0.40372670807453415,
+        0.32919254658385094,
+        0,
+        0,
+        0.037267080745341616,
+        0.5527950310559007,
+        0.06832298136645963,
+        0.6832298136645962,
+        0.2670807453416149,
+        0.21739130434782608,
+        0.16149068322981366,
+        0.006211180124223602,
+        0,
+        0.20496894409937888,
+        0,
+        0.043478260869565216,
+        0.515527950310559,
+        0,
+        0,
+        0,
+        0.006211180124223602,
+        0.6521739130434783,
+        0,
+        0.09937888198757763,
+        0,
+        0.09316770186335403,
+        0.2484472049689441,
+        0,
+        0.2546583850931677,
+        0.043478260869565216,
+        0.17391304347826086,
+        0.42857142857142855,
+        0.5403726708074534,
+        0,
+        0,
+        0,
+        0.10559006211180125,
+        0,
+        0.09937888198757763,
+        0.2111801242236025,
+        0,
+        0.36645962732919257,
+        0.018633540372670808,
+        0.062111801242236024,
+        0.14285714285714285,
+        0.20496894409937888,
+        0.4906832298136646,
+        0.043478260869565216,
+        0.7018633540372671,
+        0.031055900621118012,
+        0,
+        0.018633540372670808,
+        0.2608695652173913,
+        0.43478260869565216,
+        0.14285714285714285,
+        0.5838509316770186,
+        0,
+        0.19254658385093168,
+        0.5590062111801242,
+        0.11801242236024845,
+        0,
+        0,
+        0.09316770186335403,
+        0,
+        0.037267080745341616,
+        0.018633540372670808,
+        0.10559006211180125,
+        0.043478260869565216,
+        0,
+        0.031055900621118012,
+        0.006211180124223602,
+        0.2981366459627329,
+        0.055900621118012424,
+        0,
+        0.06832298136645963,
+        0,
+        0.5031055900621118,
+        0.006211180124223602,
+        0.782608695652174,
+        0.037267080745341616,
+        0,
+        0.6211180124223602,
+        0.031055900621118012,
+        0.5590062111801242,
+        0,
+        0,
+        0.12422360248447205,
+        0.11801242236024845,
+        0.2795031055900621,
+        0.8260869565217391,
+        0.037267080745341616,
+        0
+      ],
+      "exploration": {
+        "candidates": [],
+        "sound_events": [],
+        "uncertainty": {
+          "audible": false,
+          "focal_margin": 0.05566738545894623,
+          "standardized_embedding_rms": 0.9826735258102417,
+          "native_focal_disagreement": false,
+          "native_margin": null,
+          "rejection_applied": false
+        }
+      }
+    }
+  ],
+  "waveform": [
+    2.888828021241352e-7,
+    -2.68487497123715e-7,
+    2.8860102929684217e-7,
+    3.46554088537232e-7,
+    -3.208138537047489e-7,
+    -3.5263772701910057e-7,
+    -2.842092499122373e-7,
+    -2.7411860514803266e-7,
+    2.6673981778913003e-7,
+    -2.619233328005066e-7,
+    3.1565284075441014e-7,
+    3.549200755514903e-7,
+    -3.029981030522322e-7,
+    2.758485777576425e-7,
+    2.878443581266765e-7,
+    -2.6210958026240405e-7,
+    2.669673904165393e-7,
+    -3.056377977372904e-7,
+    3.8959930748205807e-7,
+    2.879369560560008e-7,
+    -3.115021911526128e-7,
+    -2.532236749175354e-7,
+    3.1084667284630996e-7,
+    -2.541554806612112e-7,
+    3.433443396261282e-7,
+    -3.0526524597007665e-7,
+    2.641099001721159e-7,
+    -3.095785814366536e-7,
+    -3.4072451171596185e-7,
+    -3.9139194996096194e-7,
+    -2.812192860801588e-7,
+    -3.0693985308971605e-7,
+    -2.7787939416157315e-7,
+    3.391729705981561e-7,
+    3.19464106723899e-7,
+    -3.142532989386382e-7,
+    -3.111319983872818e-7,
+    -2.8757546033375547e-7,
+    2.912297247803508e-7,
+    -3.299393824818253e-7,
+    -3.3834160717560735e-7,
+    -2.9373268262133934e-7,
+    3.6126817803960876e-7,
+    -3.4546238225630077e-7,
+    -2.7431633498054e-7,
+    -3.1357487273453444e-7,
+    -2.6485815851629013e-7,
+    -2.8171777444185864e-7,
+    3.154793830617564e-7,
+    -3.1520781362814887e-7,
+    -5.068295649834909e-7,
+    2.77757749245211e-7,
+    3.1506689879279293e-7,
+    -3.020521148755506e-7,
+    3.7179199807724217e-7,
+    -3.042959235699527e-7,
+    3.2328773613699013e-7,
+    2.8235939453225e-7,
+    3.149981750993902e-7,
+    -2.7450971629150445e-7,
+    3.011016076470696e-7,
+    2.976074995331146e-7,
+    -3.2495776736141124e-7,
+    3.2931069426922477e-7,
+    -3.3373208907505614e-7,
+    3.595291104829812e-7,
+    -3.2386631687586487e-7,
+    3.285337868419447e-7,
+    -3.132390418159048e-7,
+    3.1962500202098454e-7,
+    -2.5543451442899823e-7,
+    2.786099173590628e-7,
+    3.150837244447757e-7,
+    -2.4973203949230083e-7,
+    3.0484821422760433e-7,
+    -3.2971303198792157e-7,
+    3.6814859072364925e-7,
+    -3.2048447451415996e-7,
+    -3.240631372136704e-7,
+    3.1039982673064515e-7,
+    2.717534073326533e-7,
+    -2.848847771019791e-7,
+    3.322973327612999e-7,
+    -2.90576650741059e-7,
+    -3.049822510092781e-7,
+    3.272283777278062e-7,
+    -2.987086702432862e-7,
+    3.1599668659509916e-7,
+    -2.65132854337935e-7,
+    -3.0405328743654536e-7,
+    -3.658725802324625e-7,
+    -2.9585302740997577e-7,
+    -3.074076744269405e-7,
+    -3.541326236700115e-7,
+    2.7806740376945527e-7,
+    2.952247655230167e-7,
+    -3.3688144185362034e-7,
+    -3.227543174944003e-7,
+    2.863530426111538e-7,
+    -2.5161841676890617e-7,
+    -3.23978781580081e-7,
+    3.034614906027855e-7,
+    -2.907583223077381e-7,
+    -3.7762450233458367e-7,
+    -3.059176094666327e-7,
+    -3.483895341105381e-7,
+    3.188540347309754e-7,
+    -2.669750074346666e-7,
+    -3.441362252942781e-7,
+    -3.3657457265690027e-7,
+    2.693441274459474e-7,
+    3.415570120068878e-7,
+    -3.465954705461627e-7,
+    2.9385842026385944e-7,
+    3.111565831659391e-7,
+    3.373904178261e-7,
+    -3.2352835432902793e-7,
+    2.9703366521971475e-7,
+    -3.007101838647941e-7,
+    -2.698473622331221e-7,
+    -3.260491894252482e-7,
+    -2.7548395564735983e-7,
+    -3.089717779403145e-7,
+    -2.9518454880417266e-7,
+    3.05206299344718e-7,
+    3.080433259583515e-7,
+    -3.3530986343066616e-7,
+    -2.848620397344348e-7,
+    -2.9020421266068297e-7,
+    3.6370548173181305e-7,
+    -3.0491253255604533e-7,
+    2.804681002999132e-7,
+    2.85523128695786e-7,
+    3.393651581973245e-7,
+    3.31385592744482e-7,
+    -3.124075362848089e-7,
+    -2.48688763804239e-7,
+    2.6651687790035794e-7,
+    3.316785637252906e-7,
+    3.0830520358904323e-7,
+    3.0709503562320606e-7,
+    -2.6265709607287135e-7,
+    2.622237786908954e-7,
+    -3.237960299884435e-7,
+    2.7865797846970963e-7,
+    -3.4397547210573975e-7,
+    -3.136704833650583e-7,
+    -3.139573721000488e-7,
+    3.1979101322576753e-7,
+    -3.097137550867046e-7,
+    3.450802807947184e-7,
+    3.8752750697312877e-7,
+    3.2739376365498174e-7,
+    -2.865275803287659e-7,
+    2.576806537035736e-7,
+    2.75468579502558e-7,
+    3.2416159001513734e-7,
+    3.4226835055051197e-7,
+    3.242654145196866e-7,
+    -3.338994929436012e-7,
+    2.717791289796878e-7,
+    2.876815869967686e-7,
+    -3.218104325242166e-7,
+    -2.635212581481028e-7,
+    2.9876792950744857e-7,
+    -2.7610383313003695e-7,
+    3.526327816416597e-7,
+    3.9204780932777794e-7,
+    -2.716580809192237e-7,
+    3.050673740290222e-7,
+    -3.408348732136801e-7,
+    3.0502698677992157e-7,
+    -3.4270740911779285e-7,
+    -3.7402568864308705e-7,
+    -3.224540705559775e-7,
+    -2.9760380471088865e-7,
+    3.10267154191024e-7,
+    3.0812330464868865e-7,
+    2.9542823654082895e-7,
+    2.6294668487025774e-7,
+    4.292745359180117e-7,
+    2.737926934059942e-7,
+    -3.319965742321074e-7,
+    -3.9436295651285036e-7,
+    2.6111317197319295e-7,
+    3.1299896363634616e-7,
+    -2.6544131515038316e-7,
+    3.2123270443662477e-7,
+    -4.033389586766134e-7,
+    2.9978011184539355e-7,
+    -3.2294616403305554e-7,
+    3.3305809665762354e-7,
+    -2.9572399284916173e-7,
+    3.4954061334246944e-7,
+    2.8712346988868376e-7,
+    2.7055094165007176e-7,
+    -3.0682187457387045e-7,
+    2.701556240936043e-7,
+    3.267123531713878e-7,
+    -3.3523301112836634e-7,
+    -3.1289249591281987e-7,
+    3.121816973816749e-7,
+    3.630332230386557e-7,
+    -3.0332225264828594e-7,
+    2.9992304462211905e-7,
+    -2.81364378906801e-7,
+    -3.0159586117406434e-7,
+    -3.253489637700113e-7,
+    -3.3879098282341147e-7,
+    3.178537042458629e-7,
+    -3.138854651751899e-7,
+    -2.920023121077975e-7,
+    -3.2223647394857835e-7,
+    -3.204680751878186e-7,
+    3.6260533420318097e-7,
+    -2.901458344695129e-7,
+    -2.789160475913377e-7,
+    -3.163423230034823e-7,
+    -2.920900215030997e-7,
+    3.0780770998717344e-7,
+    -2.97578537811205e-7,
+    2.815575896875089e-7,
+    -2.9333438078538165e-7,
+    2.705609745135007e-7,
+    -2.814531114836427e-7,
+    3.112517674708215e-7,
+    -2.76764779982841e-7,
+    -2.988336689213611e-7,
+    3.412791045320773e-7,
+    -3.1044461934470746e-7,
+    2.440917228341277e-7,
+    3.4913938407044043e-7,
+    2.990585983297933e-7,
+    -2.740424633884686e-7,
+    -3.5099506590086094e-7,
+    2.8350615366434795e-7,
+    -2.923983117852913e-7,
+    -2.9243676635815063e-7,
+    -3.355835360707715e-7,
+    -3.5252580232736364e-7,
+    -3.3003581734192267e-7,
+    2.9158462666600826e-7,
+    -3.5835606126966013e-7,
+    -2.5341236664644384e-7,
+    -3.378597455139243e-7,
+    2.740461013672757e-7,
+    -2.716816140946321e-7,
+    2.874963058729918e-7,
+    -3.132225003810163e-7,
+    -2.791142037494865e-7,
+    -3.746880281596532e-7,
+    3.1100267960937344e-7,
+    -2.6871816771745216e-7,
+    2.773534504285635e-7,
+    3.432352286836249e-7,
+    3.560597008345212e-7,
+    -2.750626890701824e-7,
+    3.3349616046507435e-7,
+    -3.298062551948533e-7,
+    2.934535245913139e-7,
+    -3.0165531939019274e-7,
+    2.9230358222775976e-7,
+    -2.635432281294925e-7,
+    -2.67698908373859e-7,
+    -2.8816546659982123e-7,
+    -2.661441271811782e-7,
+    2.5831138827925315e-7,
+    -3.1630048624720075e-7,
+    -2.9539376100728987e-7,
+    -3.0481859880637785e-7,
+    -3.0001598361195647e-7,
+    3.5434754863672424e-7,
+    -4.0092254494084045e-7,
+    2.82704888832086e-7,
+    3.204692688996147e-7,
+    -3.192124609086022e-7,
+    3.137978978884348e-7,
+    -3.1709816994407447e-7,
+    -2.9948958513159596e-7,
+    -2.3176211527697888e-7,
+    -3.550334497504082e-7,
+    -3.0519652227667393e-7,
+    3.0627546721007093e-7,
+    2.557945038006437e-7,
+    -3.329024309550732e-7,
+    3.156327181841334e-7,
+    -4.222689824473491e-7,
+    3.797541126004944e-7,
+    2.827496530244389e-7,
+    -2.950454813799297e-7,
+    -2.695991838663758e-7,
+    3.1986786552806734e-7,
+    -2.854143303920864e-7,
+    2.857834715541685e-7,
+    -3.8062034946051426e-7,
+    -3.0620108759649156e-7,
+    -3.1773288355907425e-7,
+    -2.8007460173284926e-7,
+    2.866694615022425e-7,
+    -4.090807976808719e-7,
+    -3.26511553794262e-7,
+    -3.042124490093556e-7,
+    3.0616678259320906e-7,
+    3.368874672560196e-7,
+    -3.271873083576793e-7,
+    2.806447696457326e-7,
+    -3.051929411412857e-7,
+    -3.4275146276741e-7,
+    -3.5753905081037374e-7,
+    -3.8599804952355043e-7,
+    2.9662703582289396e-7,
+    -2.5163305394926283e-7,
+    -3.452300063599978e-7,
+    -2.889551353746356e-7,
+    -3.1951495316207e-7,
+    2.8948485919499944e-7,
+    2.571791810623836e-7,
+    3.571671527424769e-7,
+    3.008755697919696e-7,
+    3.300777393633325e-7,
+    3.046849883503455e-7,
+    2.701385426462366e-7,
+    2.757765287242364e-7,
+    -4.641806867766718e-7,
+    2.999750563503767e-7,
+    -2.848211977379833e-7,
+    2.663952329839958e-7,
+    3.082583361901925e-7,
+    3.2675288252903556e-7,
+    3.050490988698584e-7,
+    -3.6760022226189903e-7,
+    -3.0854519650347356e-7,
+    2.9183868832660664e-7,
+    -3.2459257681694e-7,
+    -2.4019436750677414e-7,
+    2.9643743459928373e-7,
+    -2.9632778364430123e-7,
+    3.03768189269249e-7,
+    -2.7421216941547755e-7,
+    -2.8044206601407495e-7,
+    2.850433702406008e-7,
+    2.6795743224283797e-7,
+    -2.936129703812185e-7,
+    3.071484684369352e-7,
+    -4.873739385402587e-7,
+    -3.087442621563241e-7,
+    3.532276195983286e-7,
+    -3.082031696521881e-7,
+    -3.165483519751433e-7,
+    3.465723921181052e-7,
+    2.9676283475055243e-7,
+    -3.1177276582639024e-7,
+    2.7824566473100276e-7,
+    3.039256455394934e-7,
+    2.7099392241325404e-7,
+    3.067788441057928e-7,
+    -3.266210910624068e-7,
+    2.856180003618647e-7,
+    3.1958069257598254e-7,
+    -2.9768466447421815e-7,
+    3.653750013654644e-7,
+    2.781883097213722e-7,
+    3.352693340730184e-7,
+    3.2258495252790453e-7,
+    -3.4113509173039347e-7,
+    -2.9000599965911533e-7,
+    2.8602022439372377e-7,
+    3.0537069051206345e-7,
+    -3.367601379977714e-7,
+    -3.3397373044863343e-7,
+    2.727472860897251e-7,
+    2.58492576676872e-7,
+    -3.3396392495887994e-7,
+    -3.411338127534691e-7,
+    2.6725362545221287e-7,
+    2.766425097888714e-7,
+    2.699910055525834e-7,
+    -3.3553288858456654e-7,
+    -2.8627505344047677e-7,
+    2.8688211273220077e-7,
+    2.6971298439093516e-7,
+    2.7871575980498164e-7,
+    -3.098506624610309e-7,
+    -2.6606181791066774e-7,
+    -3.402183494927158e-7,
+    -3.0300685693873675e-7,
+    -2.8048049216522486e-7,
+    -3.2606786248834396e-7,
+    -3.279971281244798e-7,
+    -2.804640644171741e-7,
+    2.87408425947433e-7,
+    2.7136215408063435e-7,
+    2.587420055988332e-7,
+    2.8517769123936887e-7,
+    3.00387398510793e-7,
+    -3.3007842148435884e-7,
+    -3.2077051059786754e-7,
+    2.949313682165666e-7,
+    -2.794482156787126e-7,
+    -2.957632432298851e-7,
+    3.198094873368973e-7,
+    2.9583992500192835e-7,
+    -3.0868616818224837e-7,
+    -3.5885889815290284e-7,
+    3.1938932920638763e-7,
+    -3.352468809225684e-7,
+    2.967502723549842e-7,
+    3.415473486256815e-7,
+    -3.2444810926790524e-7,
+    2.949770419036213e-7,
+    3.3103989949268e-7,
+    2.6051583290609415e-7,
+    2.9655998901034764e-7,
+    -3.056968864711962e-7,
+    -2.788194706226932e-7,
+    -2.741838898145943e-7,
+    3.130511458948604e-7,
+    3.877902372551034e-7,
+    -4.0120991684489127e-7,
+    2.7682355607794307e-7,
+    3.236833094888425e-7,
+    2.5991943175540655e-7,
+    -2.9829030268047063e-7,
+    -3.335816245453316e-7,
+    3.5832175626637763e-7,
+    -3.38285389034354e-7,
+    -3.033421194231778e-7,
+    2.695523164675251e-7,
+    -2.924485897892737e-7,
+    3.23467077123496e-7,
+    -3.059562914131675e-7,
+    2.8876533519905934e-7,
+    2.8153812081654905e-7,
+    2.9876127882744186e-7,
+    -2.723250247527176e-7,
+    3.1013479429020663e-7,
+    -3.149976919303299e-7,
+    -2.7535779167919827e-7,
+    -3.0306190978990344e-7,
+    -3.16286900670093e-7,
+    -2.9678389523724036e-7,
+    -2.838725663423247e-7,
+    3.0092877523202333e-7,
+    -2.7303900651531876e-7,
+    3.505180927731999e-7,
+    3.1129050626077515e-7,
+    -3.301145454770449e-7,
+    -3.7007157516200095e-7,
+    -3.013919354089012e-7,
+    -3.8260941437329166e-7,
+    -3.784107036608475e-7,
+    -2.885825551857124e-7,
+    2.708218573843624e-7,
+    -3.090701170549437e-7,
+    -2.833979522165464e-7,
+    -2.8020528475281026e-7,
+    2.6904046990239294e-7,
+    -2.7804861701952177e-7,
+    -3.09850605617612e-7,
+    3.1555003943140036e-7,
+    3.1313712156588736e-7,
+    3.328709112793149e-7,
+    3.176675136273843e-7,
+    2.716537608193903e-7,
+    2.80201106761524e-7,
+    -2.654503248322726e-7,
+    2.5692020244605374e-7,
+    2.899102469200443e-7,
+    3.1625765473108913e-7,
+    2.743128959536989e-7,
+    -3.1604574246557604e-7,
+    -3.3189698456226324e-7,
+    2.8711045274576463e-7,
+    2.922659518844739e-7,
+    3.549727978224837e-7,
+    -2.543651476116793e-7,
+    3.394978307369456e-7,
+    -3.183498904490989e-7,
+    -2.9339747698031715e-7,
+    3.1591468996339245e-7,
+    -3.4426301454004715e-7,
+    -2.92965466996975e-7,
+    2.636016631640814e-7,
+    3.448150778240233e-7,
+    -3.077184089761431e-7,
+    -2.5682186333142454e-7,
+    3.936317227726249e-7,
+    -2.8238804361535585e-7,
+    2.892043085012119e-7,
+    3.1867477900959784e-7,
+    -2.877780787002848e-7,
+    -3.0235941039791214e-7,
+    2.4595379954917007e-7,
+    -3.1273009426513454e-7,
+    3.3859754466902814e-7,
+    3.0862372568662977e-7,
+    3.1391806487590657e-7,
+    -3.51232728235118e-7,
+    -2.796377884806134e-7,
+    2.9387973654593225e-7,
+    3.1561452829009795e-7,
+    3.4739639431791147e-7,
+    -3.0918795346224215e-7,
+    3.077790609040676e-7,
+    -2.834734118550841e-7,
+    -3.970951354403951e-7,
+    -3.6676649983746756e-7,
+    -2.82184203115321e-7,
+    2.8899447102048725e-7,
+    -2.814516051330429e-7,
+    -2.842075730313809e-7,
+    -3.031026380995172e-7
+  ],
+  "spectrogram": "iVBORw0KGgoAAAANSUhEUgAAAnAAAAEBCAIAAAB35w8NAAAEB0lEQVR4nO3VsQ3AIADAMGDuzM7/T/aIRkKq7AuyZT77DADgm3U7AAD+wFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgIChAkDAUAEgYKgAEDBUAAgYKgAEDBUAAoYKAAFDBYCAoQJAwFABIGCoABAwVAAIGCoABAwVAAKGCgABQwWAgKECQMBQASBgqAAQMFQACBgqAAQMFQAChgoAAUMFgMALqhcCRfaTud0AAAAASUVORK5CYII=",
+  "soundscape_classes": [
+    {
+      "id": "1161364",
+      "common": "Guyalna cuta",
+      "scientific": "Guyalna cuta",
+      "alert_eligible": false
+    },
+    {
+      "id": "116570",
+      "common": "Southern Spectacled Caiman",
+      "scientific": "Caiman yacare",
+      "alert_eligible": false
+    },
+    {
+      "id": "1176823",
+      "common": "Wrestler Frog",
+      "scientific": "Leptodactylus luctator",
+      "alert_eligible": false
+    },
+    {
+      "id": "1491113",
+      "common": "Guaraní leaf-litter frog",
+      "scientific": "Adenomera guarani",
+      "alert_eligible": false
+    },
+    {
+      "id": "1595929",
+      "common": "Uruguay Harlequin Frog",
+      "scientific": "Lysapsus limellum",
+      "alert_eligible": false
+    },
+    {
+      "id": "209233",
+      "common": "Feral Horse",
+      "scientific": "Equus caballus",
+      "alert_eligible": false
+    },
+    {
+      "id": "22930",
+      "common": "Basin White-lipped Frog",
+      "scientific": "Leptodactylus syphax",
+      "alert_eligible": false
+    },
+    {
+      "id": "22956",
+      "common": "Mustached Frog",
+      "scientific": "Leptodactylus mystacinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "22961",
+      "common": "Pointedbelly Frog",
+      "scientific": "Leptodactylus podicipinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "22967",
+      "common": "Marbled White-lipped Frog",
+      "scientific": "Leptodactylus elenae",
+      "alert_eligible": true
+    },
+    {
+      "id": "22973",
+      "common": "Whistling Grass Frog",
+      "scientific": "Leptodactylus fuscus",
+      "alert_eligible": true
+    },
+    {
+      "id": "22983",
+      "common": "Pepper Frog",
+      "scientific": "Leptodactylus labyrinthicus",
+      "alert_eligible": false
+    },
+    {
+      "id": "22985",
+      "common": "Peter's Jungle Frog",
+      "scientific": "Leptodactylus petersii",
+      "alert_eligible": false
+    },
+    {
+      "id": "23150",
+      "common": "Central Dwarf Frog",
+      "scientific": "Physalaemus centralis",
+      "alert_eligible": false
+    },
+    {
+      "id": "23154",
+      "common": "Bahia Dwarf Frog",
+      "scientific": "Physalaemus albifrons",
+      "alert_eligible": false
+    },
+    {
+      "id": "23158",
+      "common": "Pale-legged Weeping Frog",
+      "scientific": "Physalaemus albonotatus",
+      "alert_eligible": true
+    },
+    {
+      "id": "23176",
+      "common": "Cope's Swamp Froglet",
+      "scientific": "Pseudopaludicola mystacalis",
+      "alert_eligible": false
+    },
+    {
+      "id": "23724",
+      "common": "Waxy Monkey Tree Frog",
+      "scientific": "Phyllomedusa sauvagii",
+      "alert_eligible": false
+    },
+    {
+      "id": "24279",
+      "common": "Lesser Snouted Tree Frog",
+      "scientific": "Scinax nasicus",
+      "alert_eligible": true
+    },
+    {
+      "id": "24285",
+      "common": "Snouted Tree Frog",
+      "scientific": "Scinax fuscovarius",
+      "alert_eligible": false
+    },
+    {
+      "id": "24287",
+      "common": "Brown-bordered Snouted Tree Frog",
+      "scientific": "Scinax fuscomarginatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "24321",
+      "common": "Mato Grosso Snouted Tree Frog",
+      "scientific": "Scinax acuminatus",
+      "alert_eligible": true
+    },
+    {
+      "id": "244024",
+      "common": "Giant Cicada",
+      "scientific": "Quesada gigas",
+      "alert_eligible": false
+    },
+    {
+      "id": "25073",
+      "common": "Chiasmocleis mehelyi",
+      "scientific": "Chiasmocleis mehelyi",
+      "alert_eligible": false
+    },
+    {
+      "id": "25092",
+      "common": "Two-colored oval frog",
+      "scientific": "Elachistocleis bicolor",
+      "alert_eligible": false
+    },
+    {
+      "id": "25214",
+      "common": "Muller's Termite Frog",
+      "scientific": "Dermatonotus muelleri",
+      "alert_eligible": false
+    },
+    {
+      "id": "326272",
+      "common": "Weeping Frog",
+      "scientific": "Physalaemus biligonigerus",
+      "alert_eligible": false
+    },
+    {
+      "id": "41970",
+      "common": "Jaguar",
+      "scientific": "Panthera onca",
+      "alert_eligible": false
+    },
+    {
+      "id": "43435",
+      "common": "Black Howling Monkey",
+      "scientific": "Alouatta caraya",
+      "alert_eligible": false
+    },
+    {
+      "id": "47144",
+      "common": "Domestic Dog",
+      "scientific": "Canis familiaris",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son01",
+      "common": "Insect sonotype01",
+      "scientific": "Insect son01",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son02",
+      "common": "Insect sonotype02",
+      "scientific": "Insect son02",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son03",
+      "common": "Insect sonotype03",
+      "scientific": "Insect son03",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son04",
+      "common": "Insect sonotype04",
+      "scientific": "Insect son04",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son05",
+      "common": "Insect sonotype05",
+      "scientific": "Insect son05",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son06",
+      "common": "Insect sonotype06",
+      "scientific": "Insect son06",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son07",
+      "common": "Insect sonotype07",
+      "scientific": "Insect son07",
+      "alert_eligible": true
+    },
+    {
+      "id": "47158son08",
+      "common": "Insect sonotype08",
+      "scientific": "Insect son08",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son09",
+      "common": "Insect sonotype09",
+      "scientific": "Insect son09",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son10",
+      "common": "Insect sonotype10",
+      "scientific": "Insect son10",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son11",
+      "common": "Insect sonotype11",
+      "scientific": "Insect son11",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son12",
+      "common": "Insect sonotype12",
+      "scientific": "Insect son12",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son13",
+      "common": "Insect sonotype13",
+      "scientific": "Insect son13",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son14",
+      "common": "Insect sonotype14",
+      "scientific": "Insect son14",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son15",
+      "common": "Insect sonotype15",
+      "scientific": "Insect son15",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son16",
+      "common": "Insect sonotype16",
+      "scientific": "Insect son16",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son17",
+      "common": "Insect sonotype17",
+      "scientific": "Insect son17",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son18",
+      "common": "Insect sonotype18",
+      "scientific": "Insect son18",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son19",
+      "common": "Insect sonotype19",
+      "scientific": "Insect son19",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son20",
+      "common": "Insect sonotype20",
+      "scientific": "Insect son20",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son21",
+      "common": "Insect sonotype21",
+      "scientific": "Insect son21",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son22",
+      "common": "Insect sonotype22",
+      "scientific": "Insect son22",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son23",
+      "common": "Insect sonotype23",
+      "scientific": "Insect son23",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son24",
+      "common": "Insect sonotype24",
+      "scientific": "Insect son24",
+      "alert_eligible": false
+    },
+    {
+      "id": "47158son25",
+      "common": "Insect sonotype25",
+      "scientific": "Insect son25",
+      "alert_eligible": false
+    },
+    {
+      "id": "476521",
+      "common": "Cuyaba Dwarf Frog",
+      "scientific": "Physalaemus nattereri",
+      "alert_eligible": false
+    },
+    {
+      "id": "516975",
+      "common": "Hooded Capuchin",
+      "scientific": "Sapajus cay",
+      "alert_eligible": false
+    },
+    {
+      "id": "517063",
+      "common": "Southern Orange-legged Leaf Frog",
+      "scientific": "Pithecopus azureus",
+      "alert_eligible": true
+    },
+    {
+      "id": "555123",
+      "common": "Usina Tree Frog",
+      "scientific": "Boana lundii",
+      "alert_eligible": false
+    },
+    {
+      "id": "555145",
+      "common": "Polka-dot Tree Frog",
+      "scientific": "Boana punctata",
+      "alert_eligible": false
+    },
+    {
+      "id": "555146",
+      "common": "Chaco Tree Frog",
+      "scientific": "Boana raniceps",
+      "alert_eligible": true
+    },
+    {
+      "id": "64898",
+      "common": "Yungas de la Paz Poison Frog",
+      "scientific": "Ameerega picta",
+      "alert_eligible": false
+    },
+    {
+      "id": "65377",
+      "common": "Lesser Tree Frog",
+      "scientific": "Dendropsophus minutus",
+      "alert_eligible": false
+    },
+    {
+      "id": "65380",
+      "common": "Dwarf Tree Frog",
+      "scientific": "Dendropsophus nanus",
+      "alert_eligible": true
+    },
+    {
+      "id": "66971",
+      "common": "Paraguayan Swimming Frog",
+      "scientific": "Pseudis platensis",
+      "alert_eligible": true
+    },
+    {
+      "id": "67107",
+      "common": "Rococo Toad",
+      "scientific": "Rhinella diptycha",
+      "alert_eligible": false
+    },
+    {
+      "id": "67252",
+      "common": "Milk Frog",
+      "scientific": "Trachycephalus typhonius",
+      "alert_eligible": false
+    },
+    {
+      "id": "70711",
+      "common": "Cei's White-lipped Frog",
+      "scientific": "Leptodactylus macrosternum",
+      "alert_eligible": false
+    },
+    {
+      "id": "738183",
+      "common": "White-coated Titi",
+      "scientific": "Plecturocebus pallescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "74113",
+      "common": "Highland",
+      "scientific": "Bos taurus",
+      "alert_eligible": false
+    },
+    {
+      "id": "74580",
+      "common": "Black-tailed Marmoset",
+      "scientific": "Mico melanurus",
+      "alert_eligible": false
+    },
+    {
+      "id": "760266",
+      "common": "Prionacris erosa",
+      "scientific": "Prionacris erosa",
+      "alert_eligible": false
+    },
+    {
+      "id": "ashgre1",
+      "common": "Ashy-headed Greenlet",
+      "scientific": "Hylophilus pectoralis",
+      "alert_eligible": false
+    },
+    {
+      "id": "astcra1",
+      "common": "Ash-throated Crake",
+      "scientific": "Mustelirallus albicollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "bafcur1",
+      "common": "Bare-faced Curassow",
+      "scientific": "Crax fasciolata",
+      "alert_eligible": false
+    },
+    {
+      "id": "baffal1",
+      "common": "Barred Forest-Falcon",
+      "scientific": "Micrastur ruficollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "banana",
+      "common": "Bananaquit",
+      "scientific": "Coereba flaveola",
+      "alert_eligible": false
+    },
+    {
+      "id": "barant1",
+      "common": "Barred Antshrike",
+      "scientific": "Thamnophilus doliatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "batbel1",
+      "common": "Bare-throated Bellbird",
+      "scientific": "Procnias nudicollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "baymac",
+      "common": "Blue-and-yellow Macaw",
+      "scientific": "Ara ararauna",
+      "alert_eligible": false
+    },
+    {
+      "id": "bbwduc",
+      "common": "Black-bellied Whistling Duck",
+      "scientific": "Dendrocygna autumnalis",
+      "alert_eligible": false
+    },
+    {
+      "id": "bcwfin2",
+      "common": "Black-capped Warbling Finch",
+      "scientific": "Microspingus melanoleucus",
+      "alert_eligible": false
+    },
+    {
+      "id": "bkcdon",
+      "common": "Black-capped Donacobius",
+      "scientific": "Donacobius atricapilla",
+      "alert_eligible": false
+    },
+    {
+      "id": "bkhpar",
+      "common": "Nanday Parakeet",
+      "scientific": "Aratinga nenday",
+      "alert_eligible": false
+    },
+    {
+      "id": "blchaw1",
+      "common": "Black-collared Hawk",
+      "scientific": "Busarellus nigricollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "blheag1",
+      "common": "Black Hawk-Eagle",
+      "scientific": "Spizaetus tyrannus",
+      "alert_eligible": false
+    },
+    {
+      "id": "blttit1",
+      "common": "Black-tailed Tityra",
+      "scientific": "Tityra cayana",
+      "alert_eligible": false
+    },
+    {
+      "id": "bncfly",
+      "common": "Brown-crested Flycatcher",
+      "scientific": "Myiarchus tyrannulus",
+      "alert_eligible": false
+    },
+    {
+      "id": "bobfly1",
+      "common": "Boat-billed Flycatcher",
+      "scientific": "Megarynchus pitangua",
+      "alert_eligible": false
+    },
+    {
+      "id": "brcmar1",
+      "common": "Brown-chested Martin",
+      "scientific": "Progne tapera",
+      "alert_eligible": false
+    },
+    {
+      "id": "brnowl",
+      "common": "American Barn Owl",
+      "scientific": "Tyto furcata",
+      "alert_eligible": false
+    },
+    {
+      "id": "bucmot4",
+      "common": "Amazonian Motmot",
+      "scientific": "Momotus momota",
+      "alert_eligible": false
+    },
+    {
+      "id": "bucpar",
+      "common": "Blue-crowned Parakeet",
+      "scientific": "Thectocercus acuticaudatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "bufpar",
+      "common": "Turquoise-fronted Amazon",
+      "scientific": "Amazona aestiva",
+      "alert_eligible": false
+    },
+    {
+      "id": "bunibi1",
+      "common": "Buff-necked Ibis",
+      "scientific": "Theristicus caudatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "burowl",
+      "common": "Burrowing Owl",
+      "scientific": "Athene cunicularia",
+      "alert_eligible": false
+    },
+    {
+      "id": "camfli1",
+      "common": "Campo Flicker",
+      "scientific": "Colaptes campestris",
+      "alert_eligible": false
+    },
+    {
+      "id": "chacha1",
+      "common": "Chaco Chachalaca",
+      "scientific": "Ortalis canicollis",
+      "alert_eligible": true
+    },
+    {
+      "id": "chbmoc1",
+      "common": "Chalk-browed Mockingbird",
+      "scientific": "Mimus saturninus",
+      "alert_eligible": false
+    },
+    {
+      "id": "chobla1",
+      "common": "Chopi Blackbird",
+      "scientific": "Gnorimopsar chopi",
+      "alert_eligible": false
+    },
+    {
+      "id": "chvcon1",
+      "common": "Chestnut-vented Conebill",
+      "scientific": "Conirostrum speciosum",
+      "alert_eligible": false
+    },
+    {
+      "id": "cibspi1",
+      "common": "Cinereous-breasted Spinetail",
+      "scientific": "Synallaxis hypospodia",
+      "alert_eligible": false
+    },
+    {
+      "id": "coffal1",
+      "common": "Collared Forest-Falcon",
+      "scientific": "Micrastur semitorquatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "compau",
+      "common": "Pauraque",
+      "scientific": "Nyctidromus albicollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "compot1",
+      "common": "Common Potoo",
+      "scientific": "Nyctibius griseus",
+      "alert_eligible": false
+    },
+    {
+      "id": "crbthr1",
+      "common": "Creamy-bellied Thrush",
+      "scientific": "Turdus amaurochalinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "crebec1",
+      "common": "Crested Becard",
+      "scientific": "Pachyramphus validus",
+      "alert_eligible": false
+    },
+    {
+      "id": "dwatin1",
+      "common": "Dwarf Tinamou",
+      "scientific": "Taoniscus nanus",
+      "alert_eligible": false
+    },
+    {
+      "id": "epaori4",
+      "common": "Variable Oriole",
+      "scientific": "Icterus pyrrhopterus",
+      "alert_eligible": false
+    },
+    {
+      "id": "eulfly1",
+      "common": "Euler's Flycatcher",
+      "scientific": "Lathrotriccus euleri",
+      "alert_eligible": false
+    },
+    {
+      "id": "fabwre1",
+      "common": "Fawn-breasted Wren",
+      "scientific": "Cantorchilus guarayanus",
+      "alert_eligible": false
+    },
+    {
+      "id": "fepowl",
+      "common": "Ferruginous Pygmy Owl",
+      "scientific": "Glaucidium brasilianum",
+      "alert_eligible": false
+    },
+    {
+      "id": "ficman1",
+      "common": "Fiery-capped Manakin",
+      "scientific": "Machaeropterus pyrocephalus",
+      "alert_eligible": false
+    },
+    {
+      "id": "flawar1",
+      "common": "Flavescent Warbler",
+      "scientific": "Myiothlypis flaveola",
+      "alert_eligible": false
+    },
+    {
+      "id": "fotfly",
+      "common": "Fork-tailed Flycatcher",
+      "scientific": "Tyrannus savana",
+      "alert_eligible": false
+    },
+    {
+      "id": "fusfly1",
+      "common": "Fuscous Flycatcher",
+      "scientific": "Cnemotriccus fuscatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "gilhum1",
+      "common": "Gilded Hummingbird",
+      "scientific": "Hylocharis chrysura",
+      "alert_eligible": false
+    },
+    {
+      "id": "giwrai1",
+      "common": "Giant Wood Rail",
+      "scientific": "Aramides ypecaha",
+      "alert_eligible": false
+    },
+    {
+      "id": "glteme1",
+      "common": "Glittering-throated Emerald",
+      "scientific": "Chionomesa fimbriata",
+      "alert_eligible": false
+    },
+    {
+      "id": "grasal3",
+      "common": "Bluish-grey Saltator",
+      "scientific": "Saltator coerulescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "greani1",
+      "common": "Greater Ani",
+      "scientific": "Crotophaga major",
+      "alert_eligible": false
+    },
+    {
+      "id": "greant1",
+      "common": "Great Antshrike",
+      "scientific": "Taraba major",
+      "alert_eligible": false
+    },
+    {
+      "id": "greela",
+      "common": "Greenish Elaenia",
+      "scientific": "Myiopagis viridicata",
+      "alert_eligible": false
+    },
+    {
+      "id": "grekis",
+      "common": "Great Kiskadee",
+      "scientific": "Pitangus sulphuratus",
+      "alert_eligible": false
+    },
+    {
+      "id": "grepot1",
+      "common": "Great Potoo",
+      "scientific": "Nyctibius grandis",
+      "alert_eligible": false
+    },
+    {
+      "id": "gretho2",
+      "common": "Greater Thornbird",
+      "scientific": "Phacellodomus ruber",
+      "alert_eligible": false
+    },
+    {
+      "id": "greyel",
+      "common": "Greater Yellowlegs",
+      "scientific": "Tringa melanoleuca",
+      "alert_eligible": false
+    },
+    {
+      "id": "grfdov1",
+      "common": "Grey-fronted Dove",
+      "scientific": "Leptotila rufaxilla",
+      "alert_eligible": false
+    },
+    {
+      "id": "grhtan1",
+      "common": "Grey-headed Tanager",
+      "scientific": "Eucometis penicillata",
+      "alert_eligible": false
+    },
+    {
+      "id": "gycwor1",
+      "common": "Grey-cowled Wood Rail",
+      "scientific": "Aramides cajaneus",
+      "alert_eligible": false
+    },
+    {
+      "id": "horscr1",
+      "common": "Horned Screamer",
+      "scientific": "Anhima cornuta",
+      "alert_eligible": false
+    },
+    {
+      "id": "houspa",
+      "common": "House Sparrow",
+      "scientific": "Passer domesticus",
+      "alert_eligible": false
+    },
+    {
+      "id": "hyamac1",
+      "common": "Hyacinth Macaw",
+      "scientific": "Anodorhynchus hyacinthinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "larela1",
+      "common": "Large Elaenia",
+      "scientific": "Elaenia spectabilis",
+      "alert_eligible": false
+    },
+    {
+      "id": "lesela1",
+      "common": "Lesser Elaenia",
+      "scientific": "Elaenia chiriquensis",
+      "alert_eligible": false
+    },
+    {
+      "id": "lesgrf1",
+      "common": "Lesser Grass-Finch",
+      "scientific": "Emberizoides ypiranganus",
+      "alert_eligible": false
+    },
+    {
+      "id": "limpki",
+      "common": "Limpkin",
+      "scientific": "Aramus guarauna",
+      "alert_eligible": false
+    },
+    {
+      "id": "linwoo1",
+      "common": "Lineated Woodpecker",
+      "scientific": "Dryocopus lineatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "litcuc2",
+      "common": "Little Cuckoo",
+      "scientific": "Coccycua minuta",
+      "alert_eligible": false
+    },
+    {
+      "id": "litnig1",
+      "common": "Little Nightjar",
+      "scientific": "Setopagis parvula",
+      "alert_eligible": false
+    },
+    {
+      "id": "mabpar",
+      "common": "Maroon-bellied Parakeet",
+      "scientific": "Pyrrhura frontalis",
+      "alert_eligible": false
+    },
+    {
+      "id": "magant1",
+      "common": "Mato Grosso Antbird",
+      "scientific": "Cercomacra melanaria",
+      "alert_eligible": true
+    },
+    {
+      "id": "magtan2",
+      "common": "Magpie Tanager",
+      "scientific": "Cissopis leverianus",
+      "alert_eligible": false
+    },
+    {
+      "id": "masgna1",
+      "common": "Masked Gnatcatcher",
+      "scientific": "Polioptila dumicola",
+      "alert_eligible": false
+    },
+    {
+      "id": "nacnig1",
+      "common": "Nacunda Nighthawk",
+      "scientific": "Chordeiles nacunda",
+      "alert_eligible": false
+    },
+    {
+      "id": "ocecra1",
+      "common": "Ocellated Crake",
+      "scientific": "Rufirallus schomburgkii",
+      "alert_eligible": false
+    },
+    {
+      "id": "oliwoo1",
+      "common": "Olivaceous Woodcreeper",
+      "scientific": "Sittasomus griseicapillus",
+      "alert_eligible": false
+    },
+    {
+      "id": "orbtro3",
+      "common": "Orange-backed Troupial",
+      "scientific": "Icterus croconotus",
+      "alert_eligible": false
+    },
+    {
+      "id": "orwpar",
+      "common": "Orange-winged Amazon",
+      "scientific": "Amazona amazonica",
+      "alert_eligible": true
+    },
+    {
+      "id": "osprey",
+      "common": "Osprey",
+      "scientific": "Pandion haliaetus",
+      "alert_eligible": false
+    },
+    {
+      "id": "pabspi1",
+      "common": "Pale-breasted Spinetail",
+      "scientific": "Synallaxis albescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "palhor3",
+      "common": "Pale-legged Hornero",
+      "scientific": "Furnarius leucopus",
+      "alert_eligible": false
+    },
+    {
+      "id": "paltan1",
+      "common": "Palm Tanager",
+      "scientific": "Thraupis palmarum",
+      "alert_eligible": false
+    },
+    {
+      "id": "phecuc1",
+      "common": "Pheasant Cuckoo",
+      "scientific": "Dromococcyx phasianellus",
+      "alert_eligible": false
+    },
+    {
+      "id": "picpig2",
+      "common": "Picazuro Pigeon",
+      "scientific": "Patagioenas picazuro",
+      "alert_eligible": false
+    },
+    {
+      "id": "pirfly1",
+      "common": "Piratic Flycatcher",
+      "scientific": "Legatus leucophaius",
+      "alert_eligible": false
+    },
+    {
+      "id": "plasla1",
+      "common": "Planalto Slaty Antshrike",
+      "scientific": "Thamnophilus pelzelni",
+      "alert_eligible": false
+    },
+    {
+      "id": "platyr1",
+      "common": "Plain Inezia",
+      "scientific": "Inezia inornata",
+      "alert_eligible": false
+    },
+    {
+      "id": "plcjay1",
+      "common": "Plush-crested Jay",
+      "scientific": "Cyanocorax chrysops",
+      "alert_eligible": false
+    },
+    {
+      "id": "pluibi1",
+      "common": "Plumbeous Ibis",
+      "scientific": "Theristicus caerulescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "purjay1",
+      "common": "Purplish Jay",
+      "scientific": "Cyanocorax cyanomelas",
+      "alert_eligible": false
+    },
+    {
+      "id": "pvttyr1",
+      "common": "Pearly-vented Tody-Tyrant",
+      "scientific": "Hemitriccus margaritaceiventer",
+      "alert_eligible": false
+    },
+    {
+      "id": "ragmac1",
+      "common": "Red-and-green Macaw",
+      "scientific": "Ara chloropterus",
+      "alert_eligible": false
+    },
+    {
+      "id": "rebscy1",
+      "common": "Red-billed Scythebill",
+      "scientific": "Campylorhamphus trochilirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "recfin1",
+      "common": "Red-crested Finch",
+      "scientific": "Coryphospingus cucullatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "redjun",
+      "common": "Red Junglefowl",
+      "scientific": "Gallus gallus",
+      "alert_eligible": false
+    },
+    {
+      "id": "relser1",
+      "common": "Red-legged Seriema",
+      "scientific": "Cariama cristata",
+      "alert_eligible": false
+    },
+    {
+      "id": "rinkin1",
+      "common": "Ringed Kingfisher",
+      "scientific": "Megaceryle torquata",
+      "alert_eligible": false
+    },
+    {
+      "id": "rivwar1",
+      "common": "Riverbank Warbler",
+      "scientific": "Myiothlypis rivularis",
+      "alert_eligible": false
+    },
+    {
+      "id": "roahaw",
+      "common": "Roadside Hawk",
+      "scientific": "Rupornis magnirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "rubthr1",
+      "common": "Rufous-bellied Thrush",
+      "scientific": "Turdus rufiventris",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufcac2",
+      "common": "Rufous Cacholote",
+      "scientific": "Pseudoseisura unirufa",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufcas2",
+      "common": "Rufous Casiornis",
+      "scientific": "Casiornis rufus",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufgna3",
+      "common": "Rufous Gnateater",
+      "scientific": "Conopophaga lineata",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufhor2",
+      "common": "Rufous Hornero",
+      "scientific": "Furnarius rufus",
+      "alert_eligible": false
+    },
+    {
+      "id": "rufnig1",
+      "common": "Rufous Nightjar",
+      "scientific": "Antrostomus rufus",
+      "alert_eligible": false
+    },
+    {
+      "id": "ruftho1",
+      "common": "Rufous-fronted Thornbird",
+      "scientific": "Phacellodomus rufifrons",
+      "alert_eligible": false
+    },
+    {
+      "id": "ruftof1",
+      "common": "Rusty-fronted Tody-Flycatcher",
+      "scientific": "Poecilotriccus latirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "rumfly1",
+      "common": "Rusty-margined Flycatcher",
+      "scientific": "Myiozetetes cayanensis",
+      "alert_eligible": false
+    },
+    {
+      "id": "ruther1",
+      "common": "Rufescent Tiger Heron",
+      "scientific": "Tigrisoma lineatum",
+      "alert_eligible": false
+    },
+    {
+      "id": "rutjac1",
+      "common": "Rufous-tailed Jacamar",
+      "scientific": "Galbula ruficauda",
+      "alert_eligible": false
+    },
+    {
+      "id": "sabspa1",
+      "common": "Saffron-billed Sparrow",
+      "scientific": "Arremon flavirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "saffin",
+      "common": "Saffron Finch",
+      "scientific": "Sicalis flaveola",
+      "alert_eligible": false
+    },
+    {
+      "id": "saytan1",
+      "common": "Sayaca Tanager",
+      "scientific": "Thraupis sayaca",
+      "alert_eligible": false
+    },
+    {
+      "id": "scadov1",
+      "common": "Scaled Dove",
+      "scientific": "Columbina squammata",
+      "alert_eligible": false
+    },
+    {
+      "id": "schpar1",
+      "common": "Scaly-headed Parrot",
+      "scientific": "Pionus maximiliani",
+      "alert_eligible": false
+    },
+    {
+      "id": "scther1",
+      "common": "Scale-throated Hermit",
+      "scientific": "Phaethornis eurynome",
+      "alert_eligible": false
+    },
+    {
+      "id": "shcfly1",
+      "common": "Short-crested Flycatcher",
+      "scientific": "Myiarchus ferox",
+      "alert_eligible": false
+    },
+    {
+      "id": "shshaw",
+      "common": "Sharp-shinned Hawk",
+      "scientific": "Accipiter striatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "shtnig1",
+      "common": "Short-tailed Nighthawk",
+      "scientific": "Lurocalis semitorquatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "sibtan2",
+      "common": "Silver-beaked Tanager",
+      "scientific": "Ramphocelus carbo",
+      "alert_eligible": false
+    },
+    {
+      "id": "smbani",
+      "common": "Smooth-billed Ani",
+      "scientific": "Crotophaga ani",
+      "alert_eligible": false
+    },
+    {
+      "id": "smbtin1",
+      "common": "Small-billed Tinamou",
+      "scientific": "Crypturellus parvirostris",
+      "alert_eligible": false
+    },
+    {
+      "id": "sobcac1",
+      "common": "Solitary Cacique",
+      "scientific": "Cacicus solitarius",
+      "alert_eligible": false
+    },
+    {
+      "id": "sobtyr1",
+      "common": "Southern Beardless Tyrannulet",
+      "scientific": "Camptostoma obsoletum",
+      "alert_eligible": false
+    },
+    {
+      "id": "socfly1",
+      "common": "Social Flycatcher",
+      "scientific": "Myiozetetes similis",
+      "alert_eligible": false
+    },
+    {
+      "id": "sofspi1",
+      "common": "Sooty-fronted Spinetail",
+      "scientific": "Synallaxis frontalis",
+      "alert_eligible": false
+    },
+    {
+      "id": "souant1",
+      "common": "Southern Antpipit",
+      "scientific": "Corythopis delalandi",
+      "alert_eligible": false
+    },
+    {
+      "id": "soulap1",
+      "common": "Southern Lapwing",
+      "scientific": "Vanellus chilensis",
+      "alert_eligible": false
+    },
+    {
+      "id": "souscr1",
+      "common": "Southern Screamer",
+      "scientific": "Chauna torquata",
+      "alert_eligible": false
+    },
+    {
+      "id": "spbant3",
+      "common": "Spot-backed Antshrike",
+      "scientific": "Hypoedaleus guttatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "spispi1",
+      "common": "Spix's Spinetail",
+      "scientific": "Synallaxis spixi",
+      "alert_eligible": false
+    },
+    {
+      "id": "sptnig1",
+      "common": "Spot-tailed Nightjar",
+      "scientific": "Antiurus maculicaudus",
+      "alert_eligible": false
+    },
+    {
+      "id": "squcuc1",
+      "common": "Common Squirrel-Cuckoo",
+      "scientific": "Piaya cayana",
+      "alert_eligible": false
+    },
+    {
+      "id": "stbwoo2",
+      "common": "Straight-billed Woodcreeper",
+      "scientific": "Dendroplex picus",
+      "alert_eligible": false
+    },
+    {
+      "id": "strcuc1",
+      "common": "Striped Cuckoo",
+      "scientific": "Tapera naevia",
+      "alert_eligible": false
+    },
+    {
+      "id": "strher2",
+      "common": "Striated Heron",
+      "scientific": "Butorides striata",
+      "alert_eligible": false
+    },
+    {
+      "id": "strowl1",
+      "common": "Striped Owl",
+      "scientific": "Asio clamator",
+      "alert_eligible": false
+    },
+    {
+      "id": "swthum1",
+      "common": "Swallow-tailed Hummingbird",
+      "scientific": "Eupetomena macroura",
+      "alert_eligible": false
+    },
+    {
+      "id": "swtman1",
+      "common": "Swallow-tailed Manakin",
+      "scientific": "Chiroxiphia caudata",
+      "alert_eligible": false
+    },
+    {
+      "id": "tattin1",
+      "common": "Tataupa Tinamou",
+      "scientific": "Crypturellus tataupa",
+      "alert_eligible": false
+    },
+    {
+      "id": "thlwre1",
+      "common": "Thrush-like Wren",
+      "scientific": "Campylorhynchus turdinus",
+      "alert_eligible": false
+    },
+    {
+      "id": "toctou1",
+      "common": "Toco Toucan",
+      "scientific": "Ramphastos toco",
+      "alert_eligible": false
+    },
+    {
+      "id": "trokin",
+      "common": "Tropical Kingbird",
+      "scientific": "Tyrannus melancholicus",
+      "alert_eligible": false
+    },
+    {
+      "id": "trsowl",
+      "common": "Tropical Screech Owl",
+      "scientific": "Megascops choliba",
+      "alert_eligible": false
+    },
+    {
+      "id": "undtin1",
+      "common": "Undulated Tinamou",
+      "scientific": "Crypturellus undulatus",
+      "alert_eligible": true
+    },
+    {
+      "id": "varant1",
+      "common": "Variable Antshrike",
+      "scientific": "Thamnophilus caerulescens",
+      "alert_eligible": false
+    },
+    {
+      "id": "watjac1",
+      "common": "Wattled Jacana",
+      "scientific": "Jacana jacana",
+      "alert_eligible": false
+    },
+    {
+      "id": "wesfie1",
+      "common": "Western Fire-eye",
+      "scientific": "Pyriglena maura",
+      "alert_eligible": false
+    },
+    {
+      "id": "wfwduc1",
+      "common": "White-faced Whistling Duck",
+      "scientific": "Dendrocygna viduata",
+      "alert_eligible": false
+    },
+    {
+      "id": "whbant2",
+      "common": "White-bearded Antshrike",
+      "scientific": "Biatas nigropectus",
+      "alert_eligible": false
+    },
+    {
+      "id": "whbwar2",
+      "common": "White-browed Warbler",
+      "scientific": "Myiothlypis leucoblephara",
+      "alert_eligible": false
+    },
+    {
+      "id": "whiwoo1",
+      "common": "White Woodpecker",
+      "scientific": "Melanerpes candidus",
+      "alert_eligible": false
+    },
+    {
+      "id": "whlspi1",
+      "common": "White-lored Spinetail",
+      "scientific": "Synallaxis albilora",
+      "alert_eligible": false
+    },
+    {
+      "id": "whnjay1",
+      "common": "White-naped Jay",
+      "scientific": "Cyanocorax cyanopogon",
+      "alert_eligible": false
+    },
+    {
+      "id": "whtdov",
+      "common": "White-tipped Dove",
+      "scientific": "Leptotila verreauxi",
+      "alert_eligible": true
+    },
+    {
+      "id": "whwpic1",
+      "common": "White-wedged Piculet",
+      "scientific": "Picumnus albosquamatus",
+      "alert_eligible": false
+    },
+    {
+      "id": "y00678",
+      "common": "Crested Caracara",
+      "scientific": "Caracara plancus",
+      "alert_eligible": false
+    },
+    {
+      "id": "yebcar",
+      "common": "Yellow-billed Cardinal",
+      "scientific": "Paroaria capitata",
+      "alert_eligible": false
+    },
+    {
+      "id": "yebela1",
+      "common": "Yellow-bellied Elaenia",
+      "scientific": "Elaenia flavogaster",
+      "alert_eligible": false
+    },
+    {
+      "id": "yecmac",
+      "common": "Golden-collared Macaw",
+      "scientific": "Primolius auricollis",
+      "alert_eligible": false
+    },
+    {
+      "id": "yecpar",
+      "common": "Yellow-chevroned Parakeet",
+      "scientific": "Brotogeris chiriri",
+      "alert_eligible": false
+    },
+    {
+      "id": "yehcar1",
+      "common": "Yellow-headed Caracara",
+      "scientific": "Daptrius chimachima",
+      "alert_eligible": false
+    },
+    {
+      "id": "yeofly1",
+      "common": "Yellow-olive Flatbill",
+      "scientific": "Tolmomyias sulphurescens",
+      "alert_eligible": false
+    }
+  ],
+  "score_types": {
+    "focal": "ensemble score",
+    "soundscape": "calibration reference percentile (0–1)"
+  }
+}

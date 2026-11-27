@@ -1,0 +1,3914 @@
+[
+  {
+    "case": {
+      "id": "01",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\01-Indian_Peafowl.ogg",
+      "filename": "01-Indian_Peafowl.ogg",
+      "exposure": "known",
+      "category": "indian_wildlife",
+      "truth": [
+        "Pavo cristatus"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:Indian_Peafowl.ogg",
+      "license": "Source terms; recording not redistributed",
+      "sha256": "d28fe80c2c5d634b64b0115c14662e104289bbe92591cace878b5b48884134fe",
+      "focal_membership": {
+        "Pavo cristatus": false
+      },
+      "native_membership": {
+        "Pavo cristatus": true
+      },
+      "seconds": 16.404897959183675
+    },
+    "browser": {
+      "id": "01",
+      "filename": "01-Indian_Peafowl.ogg",
+      "exposure": "known",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 4.1091660999999995,
+      "duration": 16.40490625,
+      "windows": 4,
+      "primary": "Pavo cristatus",
+      "alerts": [],
+      "decision_coverage": 0.75,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": "Micrastur semitorquatus",
+      "native": "Pavo cristatus",
+      "unified": "Pavo cristatus"
+    },
+    "top3": {
+      "specialized": [
+        "Micrastur semitorquatus",
+        "Gallus gallus",
+        "Taraba major"
+      ],
+      "native": [
+        "Pavo cristatus",
+        "Micrastur semitorquatus",
+        "Herpetotheres cachinnans"
+      ],
+      "unified": [
+        "Pavo cristatus",
+        "Micrastur semitorquatus",
+        "Gallus gallus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Target mismatch: Micrastur semitorquatus",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Pavo cristatus"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Pavo cristatus"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Pavo cristatus"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Pavo cristatus"
+    ]
+  },
+  {
+    "case": {
+      "id": "02",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\02-Birds_forest.ogg",
+      "filename": "02-Birds_forest.ogg",
+      "exposure": "known",
+      "category": "natural_soundscape",
+      "truth": null,
+      "label_scope": "coarse scene labels; no exhaustive species ground truth",
+      "source": "https://commons.wikimedia.org/wiki/File:Birds_forest.ogg",
+      "license": "Source terms; recording not redistributed",
+      "sha256": "60d77abf548030e85abec22053a6392df91320718e26b93180f562b1bf7989ac",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 14.65469387755102
+    },
+    "browser": {
+      "id": "02",
+      "filename": "02-Birds_forest.ogg",
+      "exposure": "known",
+      "category": "natural_soundscape",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.0718274999999995,
+      "duration": 14.65471875,
+      "windows": 3,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Anthus trivialis",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Passer domesticus",
+        "Pandion haliaetus",
+        "Tringa melanoleuca"
+      ],
+      "native": [
+        "Anthus trivialis",
+        "Regulus regulus",
+        "Spinus spinus"
+      ],
+      "unified": [
+        "Passer domesticus",
+        "Tringa melanoleuca",
+        "Regulus regulus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Unscored: no exact species truth",
+      "native": "Unscored: no exact species truth",
+      "unified": "Unscored: no exact species truth"
+    }
+  },
+  {
+    "case": {
+      "id": "03",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\03-Nature_sounds_ambience_in_a_Dordogne_pond.ogg",
+      "filename": "03-Nature_sounds_ambience_in_a_Dordogne_pond.ogg",
+      "exposure": "known",
+      "category": "natural_soundscape",
+      "truth": null,
+      "label_scope": "coarse scene labels; no exhaustive species ground truth",
+      "source": "https://commons.wikimedia.org/wiki/File:Nature_sounds_ambience_in_a_Dordogne_pond.ogg",
+      "license": "Source terms; recording not redistributed",
+      "sha256": "ebc99f767a1832608ef5a8e2fd170a19c01720a8ba957fd7521f291bba57b21f",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 57.04533333333333
+    },
+    "browser": {
+      "id": "03",
+      "filename": "03-Nature_sounds_ambience_in_a_Dordogne_pond.ogg",
+      "exposure": "known",
+      "category": "natural_soundscape",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 14.190572600000001,
+      "duration": 57.04534375,
+      "windows": 12,
+      "primary": "Pelophylax perezi",
+      "alerts": [
+        {
+          "species": "Pseudis platensis",
+          "review": true
+        }
+      ],
+      "decision_coverage": 0.16666666666666666,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Pelophylax perezi",
+      "unified": "Pelophylax perezi"
+    },
+    "top3": {
+      "specialized": [
+        "Tyto furcata",
+        "Passer domesticus",
+        "Tityra cayana"
+      ],
+      "native": [
+        "Pelophylax perezi",
+        "Pseudacris regilla",
+        "Hyla meridionalis"
+      ],
+      "unified": [
+        "Pelophylax perezi",
+        "Pseudis platensis",
+        "Tyto furcata"
+      ]
+    },
+    "supported_alerts": [
+      "Pseudis platensis"
+    ],
+    "review_alerts": [
+      "Pseudis platensis"
+    ],
+    "target_status": {
+      "specialized": "Unscored: no exact species truth",
+      "native": "Unscored: no exact species truth",
+      "unified": "Unscored: no exact species truth"
+    }
+  },
+  {
+    "case": {
+      "id": "04",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\04-Rapid-Acoustic-Survey-for-Biodiversity-Appraisal-pone.0004065.s013.ogg",
+      "filename": "04-Rapid-Acoustic-Survey-for-Biodiversity-Appraisal-pone.0004065.s013.ogg",
+      "exposure": "known",
+      "category": "simulated_chorus",
+      "truth": null,
+      "label_scope": "coarse scene labels; no exhaustive species ground truth",
+      "source": "https://commons.wikimedia.org/wiki/File:Rapid-Acoustic-Survey-for-Biodiversity-Appraisal-pone.0004065.s013.ogg",
+      "license": "Source terms; recording not redistributed",
+      "sha256": "4b8a1acd7e7eb9c1a697c6ffe96b7140d3ee9a8bafffcbbbbcce17bd38e29ca2",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 4.022857142857143
+    },
+    "browser": {
+      "id": "04",
+      "filename": "04-Rapid-Acoustic-Survey-for-Biodiversity-Appraisal-pone.0004065.s013.ogg",
+      "exposure": "known",
+      "category": "simulated_chorus",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 1.3709465999999992,
+      "duration": 4.022875,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Strix aluco",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Canis familiaris",
+        "Athene cunicularia",
+        "Megascops choliba"
+      ],
+      "native": [
+        "Strix aluco",
+        "Hyla arborea",
+        "Alytes obstetricans"
+      ],
+      "unified": [
+        "Strix aluco",
+        "Hyla arborea",
+        "Alytes obstetricans"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Unscored: no exact species truth",
+      "native": "Unscored: no exact species truth",
+      "unified": "Unscored: no exact species truth"
+    }
+  },
+  {
+    "case": {
+      "id": "05",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\05-House_Sparrow.ogg",
+      "filename": "05-House_Sparrow.ogg",
+      "exposure": "known",
+      "category": "supported_species",
+      "truth": [
+        "Passer domesticus"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:House_Sparrow.ogg",
+      "license": "Source terms; recording not redistributed",
+      "sha256": "74be92d234318a9d164b5a07b93e5a6a70220484b02684b776c94288ff73ab50",
+      "focal_membership": {
+        "Passer domesticus": true
+      },
+      "native_membership": {
+        "Passer domesticus": true
+      },
+      "seconds": 16.666122448979593
+    },
+    "browser": {
+      "id": "05",
+      "filename": "05-House_Sparrow.ogg",
+      "exposure": "known",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 5.0698513000000025,
+      "duration": 16.666125,
+      "windows": 4,
+      "primary": "Passer domesticus",
+      "alerts": [],
+      "decision_coverage": 0.75,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": "Passer domesticus",
+      "native": "Passer domesticus",
+      "unified": "Passer domesticus"
+    },
+    "top3": {
+      "specialized": [
+        "Passer domesticus",
+        "Myiozetetes similis",
+        "Polioptila dumicola"
+      ],
+      "native": [
+        "Passer domesticus",
+        "Petronia petronia",
+        "Passer montanus"
+      ],
+      "unified": [
+        "Passer domesticus",
+        "Myiozetetes similis",
+        "Passer montanus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Target matched",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [
+          "Passer domesticus"
+        ],
+        "not_retrieved": []
+      },
+      "native": {
+        "matched": [
+          "Passer domesticus"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Passer domesticus"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Passer domesticus"
+    ]
+  },
+  {
+    "case": {
+      "id": "06",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\06-XC1039628 - Scinax nasicus.mp3",
+      "filename": "06-XC1039628 - Scinax nasicus.mp3",
+      "exposure": "known",
+      "category": "supported_species",
+      "truth": [
+        "Scinax nasicus"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://xeno-canto.org/1039628",
+      "license": "Source terms; recording not redistributed",
+      "sha256": "deefb5007cd0ae0e7a1e4c4457560412c2b4da2f91e97f980a1ab38f3e4c7ade",
+      "focal_membership": {
+        "Scinax nasicus": true
+      },
+      "native_membership": {
+        "Scinax nasicus": true
+      },
+      "seconds": 30.751333333333335
+    },
+    "browser": {
+      "id": "06",
+      "filename": "06-XC1039628 - Scinax nasicus.mp3",
+      "exposure": "known",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 10.059332800000004,
+      "duration": 30.75134375,
+      "windows": 7,
+      "primary": "Scinax nasicus",
+      "alerts": [],
+      "decision_coverage": 0.14285714285714285,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": "Scinax nasicus",
+      "native": "Scinax nasicus",
+      "unified": "Scinax nasicus"
+    },
+    "top3": {
+      "specialized": [
+        "Scinax nasicus",
+        "Crypturellus parvirostris",
+        "Megascops choliba"
+      ],
+      "native": [
+        "Scinax nasicus",
+        "Alopochen aegyptiaca",
+        "Bufo bufo"
+      ],
+      "unified": [
+        "Scinax nasicus",
+        "Alopochen aegyptiaca",
+        "Neocurtilla hexadactyla"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Target matched",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [
+          "Scinax nasicus"
+        ],
+        "not_retrieved": []
+      },
+      "native": {
+        "matched": [
+          "Scinax nasicus"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Scinax nasicus"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Scinax nasicus"
+    ]
+  },
+  {
+    "case": {
+      "id": "07",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\07-XC433998 - Rufous Gnateater - Conopophaga lineata.mp3",
+      "filename": "07-XC433998 - Rufous Gnateater - Conopophaga lineata.mp3",
+      "exposure": "known",
+      "category": "supported_species",
+      "truth": [
+        "Conopophaga lineata"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://xeno-canto.org/433998",
+      "license": "Source terms; recording not redistributed",
+      "sha256": "4dda75c2256eb09b33310c7eb113a52490b159dcea61b04fcbb9b86c243661c4",
+      "focal_membership": {
+        "Conopophaga lineata": true
+      },
+      "native_membership": {
+        "Conopophaga lineata": true
+      },
+      "seconds": 36.23183673469388
+    },
+    "browser": {
+      "id": "07",
+      "filename": "07-XC433998 - Rufous Gnateater - Conopophaga lineata.mp3",
+      "exposure": "known",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 10.370557499999995,
+      "duration": 36.23184375,
+      "windows": 8,
+      "primary": "Conopophaga lineata",
+      "alerts": [],
+      "decision_coverage": 0.375,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": "Conopophaga lineata",
+      "native": "Conopophaga lineata",
+      "unified": "Conopophaga lineata"
+    },
+    "top3": {
+      "specialized": [
+        "Conopophaga lineata",
+        "Patagioenas picazuro",
+        "Leptotila verreauxi"
+      ],
+      "native": [
+        "Conopophaga lineata",
+        "Geothlypis trichas",
+        "Mimus polyglottos"
+      ],
+      "unified": [
+        "Conopophaga lineata",
+        "Glyphorynchus spirurus",
+        "Mimus polyglottos"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Target matched",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [
+          "Conopophaga lineata"
+        ],
+        "not_retrieved": []
+      },
+      "native": {
+        "matched": [
+          "Conopophaga lineata"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Conopophaga lineata"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Conopophaga lineata"
+    ]
+  },
+  {
+    "case": {
+      "id": "08",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\08-181021_0019_Common_Tailorbird.wav",
+      "filename": "08-181021_0019_Common_Tailorbird.wav",
+      "exposure": "known",
+      "category": "indian_wildlife",
+      "truth": [
+        "Orthotomus sutorius"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:181021_0019_Common_Tailorbird.wav",
+      "license": "Source terms; recording not redistributed",
+      "sha256": "96f68412007d957313fb064c6fc9d3aecdde95b649d79a03119fba95785fd57b",
+      "focal_membership": {
+        "Orthotomus sutorius": false
+      },
+      "native_membership": {
+        "Orthotomus sutorius": true
+      },
+      "seconds": 17.358820861678005
+    },
+    "browser": {
+      "id": "08",
+      "filename": "08-181021_0019_Common_Tailorbird.wav",
+      "exposure": "known",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 9.436039700000002,
+      "duration": 17.35884375,
+      "windows": 4,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Orthotomus sutorius",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Sittasomus griseicapillus",
+        "Cnemotriccus fuscatus",
+        "Rupornis magnirostris"
+      ],
+      "native": [
+        "Orthotomus sutorius",
+        "Prinia subflava",
+        "Phylloscopus yunnanensis"
+      ],
+      "unified": [
+        "Orthotomus sutorius",
+        "Prinia subflava",
+        "Phylloscopus yunnanensis"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target matched",
+      "unified": "Missed target ID: abstained"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Orthotomus sutorius"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Orthotomus sutorius"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Orthotomus sutorius"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Orthotomus sutorius"
+    ]
+  },
+  {
+    "case": {
+      "id": "09",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\09-Turdus_merula.ogg",
+      "filename": "09-Turdus_merula.ogg",
+      "exposure": "known",
+      "category": "outside_specialized",
+      "truth": [
+        "Turdus merula"
+      ],
+      "label_scope": "recording focal label",
+      "source": "https://commons.wikimedia.org/wiki/File:Turdus_merula.ogg",
+      "license": "CC BY-SA 3.0 / GFDL; Mazarin07",
+      "sha256": "feee312114936620aa0feaaf617f620ceb2443bbaea25431ee51553d778ab79f",
+      "focal_membership": {
+        "Turdus merula": false
+      },
+      "native_membership": {
+        "Turdus merula": true
+      },
+      "seconds": 31.2540589569161
+    },
+    "browser": {
+      "id": "09",
+      "filename": "09-Turdus_merula.ogg",
+      "exposure": "known",
+      "category": "outside_specialized",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 7.1845291,
+      "duration": 31.2540625,
+      "windows": 7,
+      "primary": "Turdus merula",
+      "alerts": [],
+      "decision_coverage": 0.8571428571428571,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Turdus merula",
+      "unified": "Turdus merula"
+    },
+    "top3": {
+      "specialized": [
+        "Turdus rufiventris",
+        "Passer domesticus",
+        "Gallus gallus"
+      ],
+      "native": [
+        "Turdus merula",
+        "Sylvia atricapilla",
+        "Turdus rufiventris"
+      ],
+      "unified": [
+        "Turdus merula",
+        "Turdus rufiventris",
+        "Turdus philomelos"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Turdus merula"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Turdus merula"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Turdus merula"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Turdus merula"
+    ]
+  },
+  {
+    "case": {
+      "id": "10",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\10-single-species.wav",
+      "filename": "10-single-species.wav",
+      "exposure": "known",
+      "category": "supported_species",
+      "truth": [
+        "Guyalna cuta"
+      ],
+      "label_scope": "recording focal label",
+      "source": "Existing private labeled development fixture",
+      "license": "Private; do not redistribute",
+      "sha256": "a20945e01547815a0b88cc48423ce09885d99a1e9ab7a68a30793413cc04aa7f",
+      "focal_membership": {
+        "Guyalna cuta": true
+      },
+      "native_membership": {
+        "Guyalna cuta": true
+      },
+      "seconds": 5
+    },
+    "browser": {
+      "id": "10",
+      "filename": "10-single-species.wav",
+      "exposure": "known",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.4872128000000084,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": "Guyalna cuta",
+      "native": "Cryptotympana atrata",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Guyalna cuta",
+        "Leptotila verreauxi",
+        "Passer domesticus"
+      ],
+      "native": [
+        "Cryptotympana atrata",
+        "Neotibicen lyricen",
+        "Neotibicen davisi"
+      ],
+      "unified": [
+        "Cryptotympana atrata",
+        "Neotibicen lyricen",
+        "Neotibicen davisi"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Target matched",
+      "native": "Target mismatch: Cryptotympana atrata",
+      "unified": "Missed target ID: abstained"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [
+          "Guyalna cuta"
+        ],
+        "not_retrieved": []
+      },
+      "native": {
+        "matched": [],
+        "not_retrieved": [
+          "Guyalna cuta"
+        ]
+      },
+      "unified": {
+        "matched": [],
+        "not_retrieved": [
+          "Guyalna cuta"
+        ]
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Guyalna cuta"
+    ]
+  },
+  {
+    "case": {
+      "id": "11",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\11-overlapping-species.wav",
+      "filename": "11-overlapping-species.wav",
+      "exposure": "known",
+      "category": "annotated_overlap",
+      "truth": [
+        "Scinax nasicus",
+        "Scinax acuminatus",
+        "Boana raniceps",
+        "Dendropsophus nanus",
+        "Pseudis platensis"
+      ],
+      "label_scope": "complete project annotation for this five-second interval",
+      "source": "Existing private BirdCLEF development interval; original per-window annotations",
+      "license": "Private; do not redistribute",
+      "sha256": "a6a0b6bea5ddd0ff59ccafc4d72f371f5e159a0e3977759e3536079d980b53dc",
+      "focal_membership": {
+        "Scinax nasicus": true,
+        "Scinax acuminatus": true,
+        "Boana raniceps": true,
+        "Dendropsophus nanus": true,
+        "Pseudis platensis": true
+      },
+      "native_membership": {
+        "Scinax nasicus": true,
+        "Scinax acuminatus": true,
+        "Boana raniceps": true,
+        "Dendropsophus nanus": true,
+        "Pseudis platensis": true
+      },
+      "seconds": 5
+    },
+    "browser": {
+      "id": "11",
+      "filename": "11-overlapping-species.wav",
+      "exposure": "known",
+      "category": "annotated_overlap",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.1884722000000036,
+      "duration": 5,
+      "windows": 1,
+      "primary": "Scinax nasicus",
+      "alerts": [
+        {
+          "species": "Scinax nasicus",
+          "review": false
+        },
+        {
+          "species": "Dendropsophus nanus",
+          "review": false
+        },
+        {
+          "species": "Boana raniceps",
+          "review": true
+        },
+        {
+          "species": "Pseudis platensis",
+          "review": true
+        }
+      ],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Scinax nasicus",
+      "unified": "Scinax nasicus"
+    },
+    "top3": {
+      "specialized": [
+        "Scinax nasicus",
+        "Dendropsophus nanus",
+        "Scinax fuscovarius"
+      ],
+      "native": [
+        "Scinax nasicus",
+        "Hyla cinerea",
+        "Dendropsophus nanus"
+      ],
+      "unified": [
+        "Scinax nasicus",
+        "Dendropsophus nanus",
+        "Boana raniceps"
+      ]
+    },
+    "supported_alerts": [
+      "Scinax nasicus",
+      "Dendropsophus nanus",
+      "Boana raniceps",
+      "Pseudis platensis"
+    ],
+    "review_alerts": [
+      "Boana raniceps",
+      "Pseudis platensis"
+    ],
+    "target_status": {
+      "specialized": "Multi-label: primary accuracy not defined",
+      "native": "Multi-label: primary accuracy not defined",
+      "unified": "Multi-label: primary accuracy not defined"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [
+          "Dendropsophus nanus",
+          "Scinax nasicus"
+        ],
+        "not_retrieved": [
+          "Boana raniceps",
+          "Pseudis platensis",
+          "Scinax acuminatus"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Dendropsophus nanus",
+          "Scinax nasicus"
+        ],
+        "not_retrieved": [
+          "Boana raniceps",
+          "Pseudis platensis",
+          "Scinax acuminatus"
+        ]
+      },
+      "unified": {
+        "matched": [
+          "Boana raniceps",
+          "Dendropsophus nanus",
+          "Scinax nasicus"
+        ],
+        "not_retrieved": [
+          "Pseudis platensis",
+          "Scinax acuminatus"
+        ]
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Scinax acuminatus"
+    ],
+    "supported_alert_metrics": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888
+    }
+  },
+  {
+    "case": {
+      "id": "12",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\12-source-Indian_Nightjar.ogg",
+      "filename": "12-source-Indian_Nightjar.ogg",
+      "exposure": "new_external",
+      "category": "indian_wildlife",
+      "truth": [
+        "Caprimulgus asiaticus"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:Indian_Nightjar.ogg",
+      "license": "Public domain",
+      "sha256": "222db302f865cd722468cb3c37d115ef3bee910c9275d4abd017ced58c72715d",
+      "author": "Gypsypkd",
+      "transform": "Original file",
+      "original_seconds": 9.98312925170068,
+      "focal_membership": {
+        "Caprimulgus asiaticus": false
+      },
+      "native_membership": {
+        "Caprimulgus asiaticus": true
+      },
+      "seconds": 9.98312925170068
+    },
+    "browser": {
+      "id": "12",
+      "filename": "12-source-Indian_Nightjar.ogg",
+      "exposure": "new_external",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.441300600000002,
+      "duration": 9.98315625,
+      "windows": 2,
+      "primary": "Caprimulgus asiaticus",
+      "alerts": [],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Caprimulgus asiaticus",
+      "unified": "Caprimulgus asiaticus"
+    },
+    "top3": {
+      "specialized": [
+        "Hemitriccus margaritaceiventer",
+        "Poecilotriccus latirostris",
+        "Myiarchus tyrannulus"
+      ],
+      "native": [
+        "Caprimulgus asiaticus",
+        "Caprimulgus affinis",
+        "Empidonax alnorum"
+      ],
+      "unified": [
+        "Caprimulgus asiaticus",
+        "Melanopareia elegans",
+        "Hemitriccus margaritaceiventer"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Caprimulgus asiaticus"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Caprimulgus asiaticus"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Caprimulgus asiaticus"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Caprimulgus asiaticus"
+    ]
+  },
+  {
+    "case": {
+      "id": "13",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\13-source-CommonMynaCalls.ogg",
+      "filename": "13-source-CommonMynaCalls.ogg",
+      "exposure": "new_external",
+      "category": "indian_wildlife",
+      "truth": [
+        "Acridotheres tristis"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:CommonMynaCalls.ogg",
+      "license": "CC BY-SA 2.5",
+      "sha256": "a8381e579a1f581603e3f78b73ed7264dc2cbc503c042693642a7c63fba9bc13",
+      "author": "L. Shyamal",
+      "transform": "Original file",
+      "original_seconds": 24.904125,
+      "focal_membership": {
+        "Acridotheres tristis": false
+      },
+      "native_membership": {
+        "Acridotheres tristis": true
+      },
+      "seconds": 24.904125
+    },
+    "browser": {
+      "id": "13",
+      "filename": "13-source-CommonMynaCalls.ogg",
+      "exposure": "new_external",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 4.510780700000003,
+      "duration": 24.904125,
+      "windows": 5,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Orthotomus sutorius",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Saltator coerulescens",
+        "Donacobius atricapilla",
+        "Mimus saturninus"
+      ],
+      "native": [
+        "Orthotomus sutorius",
+        "Pseudoleistes guirahuro",
+        "Cardinalis cardinalis"
+      ],
+      "unified": [
+        "Cardinalis cardinalis",
+        "Saltator coerulescens",
+        "Orthotomus sutorius"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target mismatch: Orthotomus sutorius",
+      "unified": "Missed target ID: abstained"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis"
+        ]
+      },
+      "native": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis"
+        ]
+      },
+      "unified": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis"
+        ]
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Acridotheres tristis"
+    ]
+  },
+  {
+    "case": {
+      "id": "14",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\14-excerpt-Rana_temporaria_120329-015849.wav",
+      "filename": "14-excerpt-Rana_temporaria_120329-015849.wav",
+      "exposure": "new_external",
+      "category": "frog",
+      "truth": [
+        "Rana temporaria"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:Rana_temporaria_120329-015849.ogg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "a6ce23874169e50fe079798a96c36ac6d98e4588b1baa7c7826b9780f2df9262",
+      "author": "Gilles San Martin",
+      "transform": "First 30 seconds, mono 32 kHz PCM16; no prediction-based segment selection",
+      "original_seconds": 79.52333333333333,
+      "focal_membership": {
+        "Rana temporaria": false
+      },
+      "native_membership": {
+        "Rana temporaria": true
+      },
+      "seconds": 30
+    },
+    "browser": {
+      "id": "14",
+      "filename": "14-excerpt-Rana_temporaria_120329-015849.wav",
+      "exposure": "new_external",
+      "category": "frog",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 8.902954899999997,
+      "duration": 30,
+      "windows": 6,
+      "primary": "Rana temporaria",
+      "alerts": [],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Rana temporaria",
+      "unified": "Rana temporaria"
+    },
+    "top3": {
+      "specialized": [
+        "Leptodactylus macrosternum",
+        "Passer domesticus",
+        "Rhinella diptycha"
+      ],
+      "native": [
+        "Rana temporaria",
+        "Sclerophrys pantherina",
+        "Corvus corax"
+      ],
+      "unified": [
+        "Rana temporaria",
+        "Leptodactylus macrosternum",
+        "Streptopelia turtur"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Rana temporaria"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Rana temporaria"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Rana temporaria"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Rana temporaria"
+    ]
+  },
+  {
+    "case": {
+      "id": "15",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\15-excerpt-Corvus_corax_-_Northern_Raven_XC496700.wav",
+      "filename": "15-excerpt-Corvus_corax_-_Northern_Raven_XC496700.wav",
+      "exposure": "new_external",
+      "category": "noisy_wildlife",
+      "truth": [
+        "Corvus corax"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:Corvus_corax_-_Northern_Raven_XC496700.mp3",
+      "license": "CC BY-SA 4.0",
+      "sha256": "117c19ea0434e5db3bd12db3d2f1661e56eb5b527f1b31e28190962accc985af",
+      "author": "Marie-Lan Taÿ Pamart",
+      "transform": "First 30 seconds, mono 32 kHz PCM16; no prediction-based segment selection",
+      "original_seconds": 31.683875,
+      "focal_membership": {
+        "Corvus corax": false
+      },
+      "native_membership": {
+        "Corvus corax": true
+      },
+      "seconds": 30
+    },
+    "browser": {
+      "id": "15",
+      "filename": "15-excerpt-Corvus_corax_-_Northern_Raven_XC496700.wav",
+      "exposure": "new_external",
+      "category": "noisy_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 8.121829600000012,
+      "duration": 30,
+      "windows": 6,
+      "primary": "Corvus corax",
+      "alerts": [],
+      "decision_coverage": 0.5,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Corvus corax",
+      "unified": "Corvus corax"
+    },
+    "top3": {
+      "specialized": [
+        "Tyto furcata",
+        "Ara ararauna",
+        "Caracara plancus"
+      ],
+      "native": [
+        "Corvus corax",
+        "Botaurus minutus",
+        "Chorthippus biguttulus"
+      ],
+      "unified": [
+        "Corvus corax",
+        "Nycticorax nycticorax",
+        "Corvus cryptoleucus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Corvus corax"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Corvus corax"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Corvus corax"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Corvus corax"
+    ]
+  },
+  {
+    "case": {
+      "id": "16",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\16-excerpt-Parus_major_-_Great_Tit_XC538934.wav",
+      "filename": "16-excerpt-Parus_major_-_Great_Tit_XC538934.wav",
+      "exposure": "new_external",
+      "category": "outside_specialized",
+      "truth": [
+        "Parus major"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:Parus_major_-_Great_Tit_XC538934.mp3",
+      "license": "CC BY-SA 4.0",
+      "sha256": "39aa71c2a4515fb39174573e9e0418c37d735367b8ac89fe46a4a7f6e325babc",
+      "author": "Benoît Van Hecke",
+      "transform": "First 30 seconds, mono 32 kHz PCM16; no prediction-based segment selection",
+      "original_seconds": 33.229375,
+      "focal_membership": {
+        "Parus major": false
+      },
+      "native_membership": {
+        "Parus major": true
+      },
+      "seconds": 30
+    },
+    "browser": {
+      "id": "16",
+      "filename": "16-excerpt-Parus_major_-_Great_Tit_XC538934.wav",
+      "exposure": "new_external",
+      "category": "outside_specialized",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 9.814255600000005,
+      "duration": 30,
+      "windows": 6,
+      "primary": "Parus major",
+      "alerts": [],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Parus major",
+      "unified": "Parus major"
+    },
+    "top3": {
+      "specialized": [
+        "Passer domesticus",
+        "Coereba flaveola",
+        "Sicalis flaveola"
+      ],
+      "native": [
+        "Parus major",
+        "Phylloscopus collybita",
+        "Cyanistes caeruleus"
+      ],
+      "unified": [
+        "Parus major",
+        "Cyanistes caeruleus",
+        "Passer domesticus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Parus major"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Parus major"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Parus major"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Parus major"
+    ]
+  },
+  {
+    "case": {
+      "id": "17",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\17-excerpt-Eudynamys_scolopaceus_-_Asian_Koel_XC476378.wav",
+      "filename": "17-excerpt-Eudynamys_scolopaceus_-_Asian_Koel_XC476378.wav",
+      "exposure": "new_external",
+      "category": "indian_wildlife",
+      "truth": [
+        "Eudynamys scolopaceus"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:Eudynamys_scolopaceus_-_Asian_Koel_XC476378.mp3",
+      "license": "CC BY-SA 4.0",
+      "sha256": "53fdb9dc2cff4014687f7875679ff7681b108fc877e726f5f520d4b8d4f97f2a",
+      "author": "Manoj Karingamadathil",
+      "transform": "First 30 seconds, mono 32 kHz PCM16; no prediction-based segment selection",
+      "original_seconds": 113.84991666666667,
+      "focal_membership": {
+        "Eudynamys scolopaceus": false
+      },
+      "native_membership": {
+        "Eudynamys scolopaceus": true
+      },
+      "seconds": 30
+    },
+    "browser": {
+      "id": "17",
+      "filename": "17-excerpt-Eudynamys_scolopaceus_-_Asian_Koel_XC476378.wav",
+      "exposure": "new_external",
+      "category": "indian_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 10.200700899999996,
+      "duration": 30,
+      "windows": 6,
+      "primary": "Eudynamys scolopaceus",
+      "alerts": [],
+      "decision_coverage": 0.3333333333333333,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Eudynamys scolopaceus",
+      "unified": "Eudynamys scolopaceus"
+    },
+    "top3": {
+      "specialized": [
+        "Gallus gallus",
+        "Lurocalis semitorquatus",
+        "Micrastur semitorquatus"
+      ],
+      "native": [
+        "Eudynamys scolopaceus",
+        "Eudynamys orientalis",
+        "Motacilla cinerea"
+      ],
+      "unified": [
+        "Eudynamys scolopaceus",
+        "Gallus gallus",
+        "Eudynamys orientalis"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Eudynamys scolopaceus"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Eudynamys scolopaceus"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Eudynamys scolopaceus"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Eudynamys scolopaceus"
+    ]
+  },
+  {
+    "case": {
+      "id": "18",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\18-excerpt-Beethoven_Moonlight_2nd_movement.wav",
+      "filename": "18-excerpt-Beethoven_Moonlight_2nd_movement.wav",
+      "exposure": "new_external",
+      "category": "music",
+      "truth": [],
+      "label_scope": "music-only performance; negative for wildlife",
+      "source": "https://commons.wikimedia.org/wiki/File:Beethoven_Moonlight_2nd_movement.ogg",
+      "license": "CC BY-SA 2.0 de",
+      "sha256": "2dbd7d14912917292cd60a1d8d67ad7b97715208d25744464d60d01235366f39",
+      "author": "Ludwig van Beethoven",
+      "transform": "First 15 seconds, mono 32 kHz PCM16; no prediction-based segment selection",
+      "original_seconds": 124.9677097505669,
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 15
+    },
+    "browser": {
+      "id": "18",
+      "filename": "18-excerpt-Beethoven_Moonlight_2nd_movement.wav",
+      "exposure": "new_external",
+      "category": "music",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 4.413182499999995,
+      "duration": 15,
+      "windows": 3,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Pan troglodytes",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Pandion haliaetus",
+        "Quesada gigas",
+        "Passer domesticus"
+      ],
+      "native": [
+        "Pan troglodytes",
+        "Cyanocitta cristata",
+        "Corvus corax"
+      ],
+      "unified": [
+        "Pan troglodytes",
+        "Pandion haliaetus",
+        "Corvus corax"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "19",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\19-excerpt-JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.wav",
+      "filename": "19-excerpt-JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.wav",
+      "exposure": "new_external",
+      "category": "music",
+      "truth": [],
+      "label_scope": "music-only performance; negative for wildlife",
+      "source": "https://commons.wikimedia.org/wiki/File:JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.ogg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "15b0fbb9de8329c516eb456eecb8b5330ae91309ca6d0c88114d4a8e43aea1d6",
+      "author": "Johann Sebastian Bach",
+      "transform": "First 15 seconds, mono 32 kHz PCM16; no prediction-based segment selection",
+      "original_seconds": 130.2726530612245,
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 15
+    },
+    "browser": {
+      "id": "19",
+      "filename": "19-excerpt-JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.wav",
+      "exposure": "new_external",
+      "category": "music",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 4.929541400000017,
+      "duration": 15,
+      "windows": 3,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Lithobates catesbeianus",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Pandion haliaetus",
+        "Bos taurus",
+        "Quesada gigas"
+      ],
+      "native": [
+        "Lithobates catesbeianus",
+        "Bos taurus",
+        "Cervus elaphus"
+      ],
+      "unified": [
+        "Corvus brachyrhynchos",
+        "Pandion haliaetus",
+        "Quesada gigas"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "20",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\20-Gryllus_campestris.wav",
+      "filename": "20-Gryllus_campestris.wav",
+      "exposure": "new_external",
+      "category": "insect",
+      "truth": [
+        "Gryllus campestris"
+      ],
+      "label_scope": "recording focal label",
+      "source": "https://commons.wikimedia.org/wiki/File:BioAcoustica_991_3_Gryllus_campestris_142r3.flac",
+      "license": "CC BY 3.0",
+      "sha256": "d196f8a1b1bbed9118402ed9f7e829520239583b3d365ea45639907febd48741",
+      "transform": "First 15 seconds of taxonomically identified BioAcoustica sound recording; mono 32 kHz PCM16",
+      "focal_membership": {
+        "Gryllus campestris": false
+      },
+      "native_membership": {
+        "Gryllus campestris": true
+      },
+      "seconds": 15
+    },
+    "browser": {
+      "id": "20",
+      "filename": "20-Gryllus_campestris.wav",
+      "exposure": "new_external",
+      "category": "insect",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "exports_match": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 7.3430968,
+      "duration": 15,
+      "windows": 3,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Mareca strepera",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Gallus gallus",
+        "Passer domesticus",
+        "Tyto furcata"
+      ],
+      "native": [
+        "Mareca strepera",
+        "Myiopsitta monachus",
+        "Eupsittula aurea"
+      ],
+      "unified": [
+        "Gallus gallus",
+        "Fringilla coelebs",
+        "Strix aluco"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target mismatch: Mareca strepera",
+      "unified": "Missed target ID: abstained"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Gryllus campestris"
+        ]
+      },
+      "native": {
+        "matched": [],
+        "not_retrieved": [
+          "Gryllus campestris"
+        ]
+      },
+      "unified": {
+        "matched": [],
+        "not_retrieved": [
+          "Gryllus campestris"
+        ]
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Gryllus campestris"
+    ]
+  },
+  {
+    "case": {
+      "id": "21",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\21-Passer_domesticus_-_House_Sparrow_XC124181.ogg",
+      "filename": "21-Passer_domesticus_-_House_Sparrow_XC124181.ogg",
+      "exposure": "new_external",
+      "category": "supported_species",
+      "truth": [
+        "Passer domesticus"
+      ],
+      "label_scope": "source focal species; backgrounds not exhaustive",
+      "source": "https://commons.wikimedia.org/wiki/File:Passer_domesticus_-_House_Sparrow_XC124181.ogg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "f47c051d56ef1203d6ba855d7c9cb845c8964430e56667cc3d638607fc5d2d18",
+      "focal_membership": {
+        "Passer domesticus": true
+      },
+      "native_membership": {
+        "Passer domesticus": true
+      },
+      "seconds": 42.744
+    },
+    "browser": {
+      "id": "21",
+      "filename": "21-Passer_domesticus_-_House_Sparrow_XC124181.ogg",
+      "exposure": "new_external",
+      "category": "supported_species",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 15.237319000000017,
+      "duration": 42.744,
+      "windows": 9,
+      "primary": "Passer domesticus",
+      "alerts": [],
+      "decision_coverage": 1,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": "Passer domesticus",
+      "native": "Passer domesticus",
+      "unified": "Passer domesticus"
+    },
+    "top3": {
+      "specialized": [
+        "Passer domesticus",
+        "Icterus pyrrhopterus",
+        "Tringa melanoleuca"
+      ],
+      "native": [
+        "Passer domesticus",
+        "Melospiza melodia",
+        "Haemorhous mexicanus"
+      ],
+      "unified": [
+        "Passer domesticus",
+        "Tringa melanoleuca",
+        "Haemorhous mexicanus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Target matched",
+      "native": "Target matched",
+      "unified": "Target matched"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [
+          "Passer domesticus"
+        ],
+        "not_retrieved": []
+      },
+      "native": {
+        "matched": [
+          "Passer domesticus"
+        ],
+        "not_retrieved": []
+      },
+      "unified": {
+        "matched": [
+          "Passer domesticus"
+        ],
+        "not_retrieved": []
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Passer domesticus"
+    ]
+  },
+  {
+    "case": {
+      "id": "22",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\22-RainforestDawnChorus_Selaliparai_DM.ogg",
+      "filename": "22-RainforestDawnChorus_Selaliparai_DM.ogg",
+      "exposure": "new_external",
+      "category": "natural_soundscape",
+      "truth": null,
+      "label_scope": "natural chorus; no exhaustive species annotation",
+      "source": "https://commons.wikimedia.org/wiki/File:RainforestDawnChorus_Selaliparai_DM.ogg",
+      "license": "CC BY 4.0",
+      "sha256": "4f4674bc062b4e6f258a7d2a9a61e7a969bed566b530c3f8c08b354679934c10",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 39.157551020408164
+    },
+    "browser": {
+      "id": "22",
+      "filename": "22-RainforestDawnChorus_Selaliparai_DM.ogg",
+      "exposure": "new_external",
+      "category": "natural_soundscape",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 9.982314299999999,
+      "duration": 39.1575625,
+      "windows": 8,
+      "primary": "Gallus sonneratii",
+      "alerts": [],
+      "decision_coverage": 0.375,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Gallus sonneratii",
+      "unified": "Gallus sonneratii"
+    },
+    "top3": {
+      "specialized": [
+        "Gallus gallus",
+        "Aramides cajaneus",
+        "Corythopis delalandi"
+      ],
+      "native": [
+        "Gallus sonneratii",
+        "Dicrurus paradiseus",
+        "Pomatorhinus horsfieldii"
+      ],
+      "unified": [
+        "Gallus sonneratii",
+        "Gallus gallus",
+        "Aramides cajaneus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Unscored: no exact species truth",
+      "native": "Unscored: no exact species truth",
+      "unified": "Unscored: no exact species truth"
+    }
+  },
+  {
+    "case": {
+      "id": "23",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\23-source-3-136288-A-0.wav",
+      "filename": "23-source-3-136288-A-0.wav",
+      "exposure": "new_external",
+      "category": "dog",
+      "truth": null,
+      "label_scope": "coarse event annotation; not exhaustive species truth",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-136288-A-0.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "8293b4fe3c40cf9bbe243fa27d153bbef86217f855e4295e89f41411267c9f8d",
+      "source_recording": "136288",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "23",
+      "filename": "23-source-3-136288-A-0.wav",
+      "exposure": "new_external",
+      "category": "dog",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.5205552000000027,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Canis latrans",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Cariama cristata",
+        "Canis familiaris",
+        "Gallus gallus"
+      ],
+      "native": [
+        "Canis latrans",
+        "Gallus sonneratii",
+        "Cuculus micropterus"
+      ],
+      "unified": [
+        "Canis latrans",
+        "Gallus sonneratii",
+        "Cuculus micropterus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Unscored: no exact species truth",
+      "native": "Unscored: no exact species truth",
+      "unified": "Unscored: no exact species truth"
+    }
+  },
+  {
+    "case": {
+      "id": "24",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\24-source-3-146964-A-5.wav",
+      "filename": "24-source-3-146964-A-5.wav",
+      "exposure": "new_external",
+      "category": "cat",
+      "truth": null,
+      "label_scope": "coarse event annotation; not exhaustive species truth",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-146964-A-5.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "75cb3eeb2419bd4bbcf43cfa5a94d1c5d2c25f48baf00cdf65bfb9f86d186b14",
+      "source_recording": "146964",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "24",
+      "filename": "24-source-3-146964-A-5.wav",
+      "exposure": "new_external",
+      "category": "cat",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.3368522999999986,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Canis lupus",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Canis familiaris",
+        "Theristicus caudatus",
+        "Gallus gallus"
+      ],
+      "native": [
+        "Canis lupus",
+        "Corvus coronoides",
+        "Strix varia"
+      ],
+      "unified": [
+        "Canis lupus",
+        "Corvus coronoides",
+        "Strix varia"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Unscored: no exact species truth",
+      "native": "Unscored: no exact species truth",
+      "unified": "Unscored: no exact species truth"
+    }
+  },
+  {
+    "case": {
+      "id": "25",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\25-source-3-102908-A-4.wav",
+      "filename": "25-source-3-102908-A-4.wav",
+      "exposure": "new_external",
+      "category": "frog",
+      "truth": null,
+      "label_scope": "coarse event annotation; not exhaustive species truth",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-102908-A-4.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "6ab7175db115e478c82e0981bead1bbd4e5766e1527aef8d1d61c1ba674dd5cc",
+      "source_recording": "102908",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "25",
+      "filename": "25-source-3-102908-A-4.wav",
+      "exposure": "new_external",
+      "category": "frog",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.594425799999997,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [
+        {
+          "species": "Pseudis platensis",
+          "review": true
+        }
+      ],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Pelophylax perezi",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Pseudis platensis",
+        "Dendropsophus minutus",
+        "Piaya cayana"
+      ],
+      "native": [
+        "Pelophylax perezi",
+        "Crinia signifera",
+        "Arthroleptis xenodactyloides"
+      ],
+      "unified": [
+        "Pseudis platensis",
+        "Pelophylax perezi",
+        "Crinia signifera"
+      ]
+    },
+    "supported_alerts": [
+      "Pseudis platensis"
+    ],
+    "review_alerts": [
+      "Pseudis platensis"
+    ],
+    "target_status": {
+      "specialized": "Unscored: no exact species truth",
+      "native": "Unscored: no exact species truth",
+      "unified": "Unscored: no exact species truth"
+    }
+  },
+  {
+    "case": {
+      "id": "26",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\26-source-3-129338-A-13.wav",
+      "filename": "26-source-3-129338-A-13.wav",
+      "exposure": "new_external",
+      "category": "crickets",
+      "truth": null,
+      "label_scope": "coarse event annotation; not exhaustive species truth",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-129338-A-13.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "2b2bd8a6bca8ba75fc635a6028e4e906c028f59f818de1bf929aa6eb710b0376",
+      "source_recording": "129338",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "26",
+      "filename": "26-source-3-129338-A-13.wav",
+      "exposure": "new_external",
+      "category": "crickets",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.9859787999999825,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Nemobius sylvestris",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Tringa melanoleuca",
+        "Inezia inornata",
+        "Passer domesticus"
+      ],
+      "native": [
+        "Nemobius sylvestris",
+        "Locustella luscinioides",
+        "Locustella naevia"
+      ],
+      "unified": [
+        "Nemobius sylvestris",
+        "Locustella luscinioides",
+        "Locustella naevia"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Unscored: no exact species truth",
+      "native": "Unscored: no exact species truth",
+      "unified": "Unscored: no exact species truth"
+    }
+  },
+  {
+    "case": {
+      "id": "27",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\27-source-3-132852-A-10.wav",
+      "filename": "27-source-3-132852-A-10.wav",
+      "exposure": "new_external",
+      "category": "rain",
+      "truth": [],
+      "label_scope": "nominal non-wildlife event label; incidental wildlife not exhaustively annotated",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-132852-A-10.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "5d4960883ceabe28c008721ea3b5f5206a6f0234cacd4c1af81dd7594b4d3503",
+      "source_recording": "132852",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "27",
+      "filename": "27-source-3-132852-A-10.wav",
+      "exposure": "new_external",
+      "category": "rain",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.581305500000017,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Conocephalus fuscus",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Caracara plancus",
+        "Pandion haliaetus",
+        "Micrastur semitorquatus"
+      ],
+      "native": [
+        "Conocephalus fuscus",
+        "Cygnus olor",
+        "Vulpes lagopus"
+      ],
+      "unified": [
+        "Conocephalus fuscus",
+        "Cygnus olor",
+        "Vulpes lagopus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "28",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\28-source-3-117504-A-16.wav",
+      "filename": "28-source-3-117504-A-16.wav",
+      "exposure": "new_external",
+      "category": "wind",
+      "truth": [],
+      "label_scope": "nominal non-wildlife event label; incidental wildlife not exhaustively annotated",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-117504-A-16.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "e8870d76a3bb29b43606231859c1b75ffc6dfaded319944028d122993470669e",
+      "source_recording": "117504",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "28",
+      "filename": "28-source-3-117504-A-16.wav",
+      "exposure": "new_external",
+      "category": "wind",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.012332699999999,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Nycticorax nycticorax",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Rupornis magnirostris",
+        "Leptotila rufaxilla",
+        "Leptotila verreauxi"
+      ],
+      "native": [
+        "Nycticorax nycticorax",
+        "Streptopelia turtur",
+        "Strix aluco"
+      ],
+      "unified": [
+        "Nycticorax nycticorax",
+        "Streptopelia turtur",
+        "Strix aluco"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "29",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\29-source-3-115382-A-44.wav",
+      "filename": "29-source-3-115382-A-44.wav",
+      "exposure": "new_external",
+      "category": "engine",
+      "truth": [],
+      "label_scope": "nominal non-wildlife event label; incidental wildlife not exhaustively annotated",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-115382-A-44.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "4f51f65b566eef881caa7a2ed1462b48eded5873ccd2afbe8b623863adf606d5",
+      "source_recording": "115382",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "29",
+      "filename": "29-source-3-115382-A-44.wav",
+      "exposure": "new_external",
+      "category": "engine",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 8.351928599999985,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Panthera tigris",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Bos taurus",
+        "Tyto furcata",
+        "Micrastur semitorquatus"
+      ],
+      "native": [
+        "Panthera tigris",
+        "Spatula querquedula",
+        "Sus scrofa"
+      ],
+      "unified": [
+        "Panthera tigris",
+        "Spatula querquedula",
+        "Sus scrofa"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "30",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\30-source-3-145577-A-43.wav",
+      "filename": "30-source-3-145577-A-43.wav",
+      "exposure": "new_external",
+      "category": "car_horn",
+      "truth": [],
+      "label_scope": "nominal non-wildlife event label; incidental wildlife not exhaustively annotated",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-145577-A-43.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "0cfe3103f197d1f8d23cb7afb5b81468f44a66ca86e7cc1b6051fc2892f9c4e3",
+      "source_recording": "145577",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "30",
+      "filename": "30-source-3-145577-A-43.wav",
+      "exposure": "new_external",
+      "category": "car_horn",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.6944133999999904,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Agelaius phoeniceus",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Coereba flaveola",
+        "Quesada gigas",
+        "Antrostomus rufus"
+      ],
+      "native": [
+        "Agelaius phoeniceus",
+        "Quiscalus quiscula",
+        "Cyanocitta cristata"
+      ],
+      "unified": [
+        "Agelaius phoeniceus",
+        "Quiscalus quiscula",
+        "Cyanocitta cristata"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "31",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\31-source-3-135650-A-45.wav",
+      "filename": "31-source-3-135650-A-45.wav",
+      "exposure": "new_external",
+      "category": "train",
+      "truth": [],
+      "label_scope": "nominal non-wildlife event label; incidental wildlife not exhaustively annotated",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-135650-A-45.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "bf3702813123d2fd8ab091d08a7a7a48af204e9d51fe902da019a45f1c22b979",
+      "source_recording": "135650",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "31",
+      "filename": "31-source-3-135650-A-45.wav",
+      "exposure": "new_external",
+      "category": "train",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.0425768999999856,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Coragyps atratus",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Gallus gallus",
+        "Myiozetetes similis",
+        "Tyto furcata"
+      ],
+      "native": [
+        "Coragyps atratus",
+        "Cardinalis cardinalis",
+        "Dryocopus martius"
+      ],
+      "unified": [
+        "Coragyps atratus",
+        "Cardinalis cardinalis",
+        "Dryocopus martius"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "32",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\32-source-3-51376-A-42.wav",
+      "filename": "32-source-3-51376-A-42.wav",
+      "exposure": "new_external",
+      "category": "siren",
+      "truth": [],
+      "label_scope": "nominal non-wildlife event label; incidental wildlife not exhaustively annotated",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-51376-A-42.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "de32c52b3f928f02ad8dd388f424bbe7c7e22dbe4614cfcd2a271946aec3325a",
+      "source_recording": "51376",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "32",
+      "filename": "32-source-3-51376-A-42.wav",
+      "exposure": "new_external",
+      "category": "siren",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.238161000000022,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Canis latrans",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Canis familiaris",
+        "Quesada gigas",
+        "Leptotila rufaxilla"
+      ],
+      "native": [
+        "Canis latrans",
+        "Hylobates lar",
+        "Branta canadensis"
+      ],
+      "unified": [
+        "Canis latrans",
+        "Hylobates lar",
+        "Branta canadensis"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "33",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\33-7_george_20.wav",
+      "filename": "33-7_george_20.wav",
+      "exposure": "new_external",
+      "category": "speech",
+      "truth": [],
+      "label_scope": "spoken digit; negative for wildlife",
+      "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/7_george_20.wav",
+      "license": "CC BY-SA 4.0",
+      "sha256": "d506c22fdbea87a8c7637f3c60fa62ce61fc1d3f9f83474fbf5c8ec7f66a76b8",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 0.45475
+    },
+    "browser": {
+      "id": "33",
+      "filename": "33-7_george_20.wav",
+      "exposure": "new_external",
+      "category": "speech",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 1.1079915000000038,
+      "duration": 0.45475,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Agelaius phoeniceus",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Lathrotriccus euleri",
+        "Camptostoma obsoletum",
+        "Glaucidium brasilianum"
+      ],
+      "native": [
+        "Agelaius phoeniceus",
+        "Phoenicurus phoenicurus",
+        "Fringilla coelebs"
+      ],
+      "unified": [
+        "Agelaius phoeniceus",
+        "Phoenicurus phoenicurus",
+        "Fringilla coelebs"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "34",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\34-8_lucas_20.wav",
+      "filename": "34-8_lucas_20.wav",
+      "exposure": "new_external",
+      "category": "speech",
+      "truth": [],
+      "label_scope": "spoken digit; negative for wildlife",
+      "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/8_lucas_20.wav",
+      "license": "CC BY-SA 4.0",
+      "sha256": "ae23333da73cd993936f7be00c0d88c12d2b47f71ea5e453fabe431c2ddfff85",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 0.354375
+    },
+    "browser": {
+      "id": "34",
+      "filename": "34-8_lucas_20.wav",
+      "exposure": "new_external",
+      "category": "speech",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 0.8808354999999864,
+      "duration": 0.354375,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Corvus brachyrhynchos",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Busarellus nigricollis",
+        "Rupornis magnirostris",
+        "Myiozetetes similis"
+      ],
+      "native": [
+        "Corvus brachyrhynchos",
+        "Pelobates fuscus",
+        "Rallus aquaticus"
+      ],
+      "unified": [
+        "Corvus brachyrhynchos",
+        "Pelobates fuscus",
+        "Rallus aquaticus"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "35",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\35-6_jackson_20.wav",
+      "filename": "35-6_jackson_20.wav",
+      "exposure": "new_external",
+      "category": "speech",
+      "truth": [],
+      "label_scope": "spoken digit; negative for wildlife",
+      "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/6_jackson_20.wav",
+      "license": "CC BY-SA 4.0",
+      "sha256": "82ec91fea617fa94c30142ab277e43283102173ace494fa078a22192fdccae56",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 0.689625
+    },
+    "browser": {
+      "id": "35",
+      "filename": "35-6_jackson_20.wav",
+      "exposure": "new_external",
+      "category": "speech",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 0.7464613000000245,
+      "duration": 0.689625,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Pelobates fuscus",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Tolmomyias sulphurescens",
+        "Passer domesticus",
+        "Myiozetetes similis"
+      ],
+      "native": [
+        "Pelobates fuscus",
+        "Lithobates clamitans",
+        "Corvus corone"
+      ],
+      "unified": [
+        "Pelobates fuscus",
+        "Lithobates clamitans",
+        "Corvus corone"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Species suggested on negative-designated input",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "36",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\36-new-bird-frog-insect-overlap.wav",
+      "filename": "36-new-bird-frog-insect-overlap.wav",
+      "exposure": "derived_new",
+      "category": "synthetic_overlap",
+      "truth": [
+        "Acridotheres tristis",
+        "Rana temporaria",
+        "Gryllus campestris"
+      ],
+      "label_scope": "construction target labels, incidental background labels incomplete",
+      "source": "Mix of test IDs 13,14,20",
+      "license": "Private derived test; original component licenses retained",
+      "sha256": "de62f1f7d6b34436edfc39dd3650d7bf8aae280e545c49faad93c587ec81b7bd",
+      "components": [
+        "13",
+        "14",
+        "20"
+      ],
+      "focal_membership": {
+        "Acridotheres tristis": false,
+        "Rana temporaria": false,
+        "Gryllus campestris": false
+      },
+      "native_membership": {
+        "Acridotheres tristis": true,
+        "Rana temporaria": true,
+        "Gryllus campestris": true
+      },
+      "seconds": 10
+    },
+    "browser": {
+      "id": "36",
+      "filename": "36-new-bird-frog-insect-overlap.wav",
+      "exposure": "derived_new",
+      "category": "synthetic_overlap",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.5888421999999554,
+      "duration": 10,
+      "windows": 2,
+      "primary": null,
+      "alerts": [
+        {
+          "species": "Pseudis platensis",
+          "review": true
+        }
+      ],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Rana temporaria",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Mimus saturninus",
+        "Gallus gallus",
+        "Saltator coerulescens"
+      ],
+      "native": [
+        "Rana temporaria",
+        "Cardinalis cardinalis",
+        "Sitta tephronota"
+      ],
+      "unified": [
+        "Pseudis platensis",
+        "Rana temporaria",
+        "Cardinalis cardinalis"
+      ]
+    },
+    "supported_alerts": [
+      "Pseudis platensis"
+    ],
+    "review_alerts": [
+      "Pseudis platensis"
+    ],
+    "target_status": {
+      "specialized": "Multi-label: primary accuracy not defined",
+      "native": "Multi-label: primary accuracy not defined",
+      "unified": "Multi-label: primary accuracy not defined"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis",
+          "Gryllus campestris",
+          "Rana temporaria"
+        ]
+      },
+      "native": {
+        "matched": [
+          "Rana temporaria"
+        ],
+        "not_retrieved": [
+          "Acridotheres tristis",
+          "Gryllus campestris"
+        ]
+      },
+      "unified": {
+        "matched": [
+          "Rana temporaria"
+        ],
+        "not_retrieved": [
+          "Acridotheres tristis",
+          "Gryllus campestris"
+        ]
+      }
+    },
+    "alerts_not_matching_targets": [
+      "Pseudis platensis"
+    ],
+    "targets_without_supported_alert": [
+      "Acridotheres tristis",
+      "Gryllus campestris",
+      "Rana temporaria"
+    ]
+  },
+  {
+    "case": {
+      "id": "37",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\37-myna-engine-snr0.wav",
+      "filename": "37-myna-engine-snr0.wav",
+      "exposure": "derived_new",
+      "category": "noisy_wildlife",
+      "truth": [
+        "Acridotheres tristis"
+      ],
+      "label_scope": "known construction target; incidental background labels incomplete",
+      "source": "Mix of test IDs 13 and 29",
+      "license": "Private derived test",
+      "sha256": "a42c3b9e85386e62f17f876c88173c7a292bc532e5dcf115c863f28f7d442031",
+      "snr_db": 0,
+      "components": [
+        "13",
+        "29"
+      ],
+      "focal_membership": {
+        "Acridotheres tristis": false
+      },
+      "native_membership": {
+        "Acridotheres tristis": true
+      },
+      "seconds": 10
+    },
+    "browser": {
+      "id": "37",
+      "filename": "37-myna-engine-snr0.wav",
+      "exposure": "derived_new",
+      "category": "noisy_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.9284206000000124,
+      "duration": 10,
+      "windows": 2,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Cardinalis cardinalis",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Mimus saturninus",
+        "Saltator coerulescens",
+        "Donacobius atricapilla"
+      ],
+      "native": [
+        "Cardinalis cardinalis",
+        "Luscinia megarhynchos",
+        "Orthotomus sutorius"
+      ],
+      "unified": [
+        "Cardinalis cardinalis",
+        "Saltator coerulescens",
+        "Luscinia megarhynchos"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target mismatch: Cardinalis cardinalis",
+      "unified": "Missed target ID: abstained"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis"
+        ]
+      },
+      "native": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis"
+        ]
+      },
+      "unified": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis"
+        ]
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Acridotheres tristis"
+    ]
+  },
+  {
+    "case": {
+      "id": "38",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\38-myna-engine-snr-5.wav",
+      "filename": "38-myna-engine-snr-5.wav",
+      "exposure": "derived_new",
+      "category": "noisy_wildlife",
+      "truth": [
+        "Acridotheres tristis"
+      ],
+      "label_scope": "known construction target; incidental background labels incomplete",
+      "source": "Mix of test IDs 13 and 29",
+      "license": "Private derived test",
+      "sha256": "ad643735dda493c381266426a7d955194ea8e0c27b84fafcfafecdd61e462dc2",
+      "snr_db": -5,
+      "components": [
+        "13",
+        "29"
+      ],
+      "focal_membership": {
+        "Acridotheres tristis": false
+      },
+      "native_membership": {
+        "Acridotheres tristis": true
+      },
+      "seconds": 10
+    },
+    "browser": {
+      "id": "38",
+      "filename": "38-myna-engine-snr-5.wav",
+      "exposure": "derived_new",
+      "category": "noisy_wildlife",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 3.2509464999999618,
+      "duration": 10,
+      "windows": 2,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": "Cardinalis cardinalis",
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Mimus saturninus",
+        "Saltator coerulescens",
+        "Donacobius atricapilla"
+      ],
+      "native": [
+        "Cardinalis cardinalis",
+        "Luscinia megarhynchos",
+        "Orthotomus sutorius"
+      ],
+      "unified": [
+        "Cardinalis cardinalis",
+        "Saltator coerulescens",
+        "Luscinia megarhynchos"
+      ]
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Missed target ID: abstained",
+      "native": "Target mismatch: Cardinalis cardinalis",
+      "unified": "Missed target ID: abstained"
+    },
+    "target_retrieval_at3": {
+      "specialized": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis"
+        ]
+      },
+      "native": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis"
+        ]
+      },
+      "unified": {
+        "matched": [],
+        "not_retrieved": [
+          "Acridotheres tristis"
+        ]
+      }
+    },
+    "alerts_not_matching_targets": [],
+    "targets_without_supported_alert": [
+      "Acridotheres tristis"
+    ]
+  },
+  {
+    "case": {
+      "id": "39",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\39-digital-silence.wav",
+      "filename": "39-digital-silence.wav",
+      "exposure": "synthetic",
+      "category": "silence",
+      "truth": [],
+      "label_scope": "known no wildlife",
+      "source": "Synthetic fixture, RNG seed 1200",
+      "license": "CC0",
+      "sha256": "4168c5191126ae97f571d67d1e51af07b35cac0ec39ca7e2e85110880110988f",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "39",
+      "filename": "39-digital-silence.wav",
+      "exposure": "synthetic",
+      "category": "silence",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 1.9699746999999626,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": null,
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Tyrannus melancholicus",
+        "Passer domesticus",
+        "Tyto furcata"
+      ],
+      "native": [],
+      "unified": []
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Correct rejection / no species asserted",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "40",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\40-near-silent-noise.wav",
+      "filename": "40-near-silent-noise.wav",
+      "exposure": "synthetic",
+      "category": "silence",
+      "truth": [],
+      "label_scope": "known no wildlife",
+      "source": "Synthetic fixture, RNG seed 1200",
+      "license": "CC0",
+      "sha256": "1cf9f4f541589f622a70fcac9408f0857e68e677c6702216cbdaeb8aca6e74bc",
+      "focal_membership": {},
+      "native_membership": {},
+      "seconds": 5
+    },
+    "browser": {
+      "id": "40",
+      "filename": "40-near-silent-noise.wav",
+      "exposure": "synthetic",
+      "category": "silence",
+      "expected_status": 200,
+      "checks": {
+        "automatic_only": true,
+        "fusion_structure": true,
+        "no_duplicate_taxa": true,
+        "historical_alert_parity": true,
+        "spectrogram": true,
+        "playback": true,
+        "timeline": true,
+        "advanced_no_reinference": true,
+        "one_analysis_request": true
+      },
+      "attempts": [
+        {
+          "status": 200
+        }
+      ],
+      "status": 200,
+      "analysis_seconds": 2.2657517000000227,
+      "duration": 5,
+      "windows": 1,
+      "primary": null,
+      "alerts": [],
+      "decision_coverage": 0,
+      "page_errors": []
+    },
+    "predictions": {
+      "specialized": null,
+      "native": null,
+      "unified": null
+    },
+    "top3": {
+      "specialized": [
+        "Rupornis magnirostris",
+        "Dendrocygna viduata",
+        "Leptotila verreauxi"
+      ],
+      "native": [],
+      "unified": []
+    },
+    "supported_alerts": [],
+    "review_alerts": [],
+    "target_status": {
+      "specialized": "Correct rejection / no species asserted",
+      "native": "Correct rejection / no species asserted",
+      "unified": "Correct rejection / no species asserted"
+    },
+    "alerts_on_negative": []
+  },
+  {
+    "case": {
+      "id": "41",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\41-malformed.wav",
+      "filename": "41-malformed.wav",
+      "exposure": "invalid",
+      "category": "malformed",
+      "truth": null,
+      "label_scope": "input validation only",
+      "source": "Synthetic malformed input",
+      "license": "CC0",
+      "sha256": "361c7cb221e92d38f093026b12f6b9f4c430922d683953ef21a53606111d7c31",
+      "expected_status": 422,
+      "focal_membership": {},
+      "native_membership": {}
+    },
+    "browser": {
+      "id": "41",
+      "filename": "41-malformed.wav",
+      "exposure": "invalid",
+      "category": "malformed",
+      "expected_status": 422,
+      "checks": {
+        "automatic_only": true,
+        "correct_rejection": true
+      },
+      "attempts": [
+        {
+          "status": 422
+        }
+      ],
+      "status": 422,
+      "error_text": "The audio file could not be decoded.",
+      "analysis_seconds": 0.4798875000000116,
+      "page_errors": []
+    }
+  },
+  {
+    "case": {
+      "id": "42",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\42-truncated.mp3",
+      "filename": "42-truncated.mp3",
+      "exposure": "invalid",
+      "category": "malformed",
+      "truth": null,
+      "label_scope": "input validation only",
+      "source": "Synthetic malformed input",
+      "license": "CC0",
+      "sha256": "ab84bc90d78bf646de2a6047ad4a5f4105e9b558442cf9f40e4f774e26b33814",
+      "expected_status": 422,
+      "focal_membership": {},
+      "native_membership": {}
+    },
+    "browser": {
+      "id": "42",
+      "filename": "42-truncated.mp3",
+      "exposure": "invalid",
+      "category": "malformed",
+      "expected_status": 422,
+      "checks": {
+        "automatic_only": true,
+        "correct_rejection": true
+      },
+      "attempts": [
+        {
+          "status": 422
+        }
+      ],
+      "status": 422,
+      "error_text": "The audio file could not be decoded.",
+      "analysis_seconds": 0.3213035999999847,
+      "page_errors": []
+    }
+  },
+  {
+    "case": {
+      "id": "43",
+      "file": "C:\\Users\\Tarang\\Documents\\Codex\\2026-11-26\\browser-plugin-browser-openai-bundled-x20\\work\\stress-final\\audio\\43-empty.wav",
+      "filename": "43-empty.wav",
+      "exposure": "invalid",
+      "category": "malformed",
+      "truth": null,
+      "label_scope": "input validation only",
+      "source": "Synthetic malformed input",
+      "license": "CC0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_status": 0,
+      "focal_membership": {},
+      "native_membership": {}
+    },
+    "browser": {
+      "id": "43",
+      "filename": "43-empty.wav",
+      "exposure": "invalid",
+      "category": "malformed",
+      "expected_status": 0,
+      "checks": {
+        "automatic_only": true,
+        "correct_rejection": true
+      },
+      "attempts": [],
+      "status": 0,
+      "error_text": "This file is empty. Choose another recording."
+    }
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "origin": "https://hunt-cabinet-roads-incomplete.trycloudflare.com",
+  "scope": "Auxiliary software checks; repeat recordings, excluded from accuracy and 43-file count",
+  "requests": [
+    {
+      "tab": 0,
+      "status": 429
+    },
+    {
+      "tab": 1,
+      "status": 200
+    }
+  ],
+  "busy_message": "Another recording is processing. Please retry shortly.",
+  "retry_status": 200,
+  "mobile_result_no_overflow": true
+}

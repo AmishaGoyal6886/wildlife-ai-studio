@@ -1,0 +1,558 @@
+[
+  {
+    "id": "01",
+    "exposure": "known",
+    "method": "specialized",
+    "type": "target_mismatch",
+    "expected": [
+      "Pavo cristatus"
+    ],
+    "prediction": "Micrastur semitorquatus",
+    "top3": [
+      "Micrastur semitorquatus",
+      "Gallus gallus",
+      "Taraba major"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_Peafowl.ogg"
+  },
+  {
+    "id": "08",
+    "exposure": "known",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Orthotomus sutorius"
+    ],
+    "prediction": null,
+    "top3": [
+      "Sittasomus griseicapillus",
+      "Cnemotriccus fuscatus",
+      "Rupornis magnirostris"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:181021_0019_Common_Tailorbird.wav"
+  },
+  {
+    "id": "08",
+    "exposure": "known",
+    "method": "unified",
+    "type": "abstained_target",
+    "expected": [
+      "Orthotomus sutorius"
+    ],
+    "prediction": null,
+    "top3": [
+      "Orthotomus sutorius",
+      "Prinia subflava",
+      "Phylloscopus yunnanensis"
+    ],
+    "target_in_top3": true,
+    "source": "https://commons.wikimedia.org/wiki/File:181021_0019_Common_Tailorbird.wav"
+  },
+  {
+    "id": "09",
+    "exposure": "known",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Turdus merula"
+    ],
+    "prediction": null,
+    "top3": [
+      "Turdus rufiventris",
+      "Passer domesticus",
+      "Gallus gallus"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Turdus_merula.ogg"
+  },
+  {
+    "id": "10",
+    "exposure": "known",
+    "method": "native",
+    "type": "target_mismatch",
+    "expected": [
+      "Guyalna cuta"
+    ],
+    "prediction": "Cryptotympana atrata",
+    "top3": [
+      "Cryptotympana atrata",
+      "Neotibicen lyricen",
+      "Neotibicen davisi"
+    ],
+    "target_in_top3": false,
+    "source": "Existing private labeled development fixture"
+  },
+  {
+    "id": "10",
+    "exposure": "known",
+    "method": "unified",
+    "type": "abstained_target",
+    "expected": [
+      "Guyalna cuta"
+    ],
+    "prediction": null,
+    "top3": [
+      "Cryptotympana atrata",
+      "Neotibicen lyricen",
+      "Neotibicen davisi"
+    ],
+    "target_in_top3": false,
+    "source": "Existing private labeled development fixture"
+  },
+  {
+    "id": "12",
+    "exposure": "new_external",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Caprimulgus asiaticus"
+    ],
+    "prediction": null,
+    "top3": [
+      "Hemitriccus margaritaceiventer",
+      "Poecilotriccus latirostris",
+      "Myiarchus tyrannulus"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_Nightjar.ogg"
+  },
+  {
+    "id": "13",
+    "exposure": "new_external",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Acridotheres tristis"
+    ],
+    "prediction": null,
+    "top3": [
+      "Saltator coerulescens",
+      "Donacobius atricapilla",
+      "Mimus saturninus"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:CommonMynaCalls.ogg"
+  },
+  {
+    "id": "13",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "target_mismatch",
+    "expected": [
+      "Acridotheres tristis"
+    ],
+    "prediction": "Orthotomus sutorius",
+    "top3": [
+      "Orthotomus sutorius",
+      "Pseudoleistes guirahuro",
+      "Cardinalis cardinalis"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:CommonMynaCalls.ogg"
+  },
+  {
+    "id": "13",
+    "exposure": "new_external",
+    "method": "unified",
+    "type": "abstained_target",
+    "expected": [
+      "Acridotheres tristis"
+    ],
+    "prediction": null,
+    "top3": [
+      "Cardinalis cardinalis",
+      "Saltator coerulescens",
+      "Orthotomus sutorius"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:CommonMynaCalls.ogg"
+  },
+  {
+    "id": "14",
+    "exposure": "new_external",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Rana temporaria"
+    ],
+    "prediction": null,
+    "top3": [
+      "Leptodactylus macrosternum",
+      "Passer domesticus",
+      "Rhinella diptycha"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Rana_temporaria_120329-015849.ogg"
+  },
+  {
+    "id": "15",
+    "exposure": "new_external",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Corvus corax"
+    ],
+    "prediction": null,
+    "top3": [
+      "Tyto furcata",
+      "Ara ararauna",
+      "Caracara plancus"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corax_-_Northern_Raven_XC496700.mp3"
+  },
+  {
+    "id": "16",
+    "exposure": "new_external",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Parus major"
+    ],
+    "prediction": null,
+    "top3": [
+      "Passer domesticus",
+      "Coereba flaveola",
+      "Sicalis flaveola"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Parus_major_-_Great_Tit_XC538934.mp3"
+  },
+  {
+    "id": "17",
+    "exposure": "new_external",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Eudynamys scolopaceus"
+    ],
+    "prediction": null,
+    "top3": [
+      "Gallus gallus",
+      "Lurocalis semitorquatus",
+      "Micrastur semitorquatus"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Eudynamys_scolopaceus_-_Asian_Koel_XC476378.mp3"
+  },
+  {
+    "id": "18",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Pan troglodytes",
+    "top3": [
+      "Pan troglodytes",
+      "Cyanocitta cristata",
+      "Corvus corax"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Beethoven_Moonlight_2nd_movement.ogg"
+  },
+  {
+    "id": "19",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Lithobates catesbeianus",
+    "top3": [
+      "Lithobates catesbeianus",
+      "Bos taurus",
+      "Cervus elaphus"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.ogg"
+  },
+  {
+    "id": "20",
+    "exposure": "new_external",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Gryllus campestris"
+    ],
+    "prediction": null,
+    "top3": [
+      "Gallus gallus",
+      "Passer domesticus",
+      "Tyto furcata"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:BioAcoustica_991_3_Gryllus_campestris_142r3.flac"
+  },
+  {
+    "id": "20",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "target_mismatch",
+    "expected": [
+      "Gryllus campestris"
+    ],
+    "prediction": "Mareca strepera",
+    "top3": [
+      "Mareca strepera",
+      "Myiopsitta monachus",
+      "Eupsittula aurea"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:BioAcoustica_991_3_Gryllus_campestris_142r3.flac"
+  },
+  {
+    "id": "20",
+    "exposure": "new_external",
+    "method": "unified",
+    "type": "abstained_target",
+    "expected": [
+      "Gryllus campestris"
+    ],
+    "prediction": null,
+    "top3": [
+      "Gallus gallus",
+      "Fringilla coelebs",
+      "Strix aluco"
+    ],
+    "target_in_top3": false,
+    "source": "https://commons.wikimedia.org/wiki/File:BioAcoustica_991_3_Gryllus_campestris_142r3.flac"
+  },
+  {
+    "id": "27",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Conocephalus fuscus",
+    "top3": [
+      "Conocephalus fuscus",
+      "Cygnus olor",
+      "Vulpes lagopus"
+    ],
+    "target_in_top3": false,
+    "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-132852-A-10.wav"
+  },
+  {
+    "id": "28",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Nycticorax nycticorax",
+    "top3": [
+      "Nycticorax nycticorax",
+      "Streptopelia turtur",
+      "Strix aluco"
+    ],
+    "target_in_top3": false,
+    "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-117504-A-16.wav"
+  },
+  {
+    "id": "29",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Panthera tigris",
+    "top3": [
+      "Panthera tigris",
+      "Spatula querquedula",
+      "Sus scrofa"
+    ],
+    "target_in_top3": false,
+    "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-115382-A-44.wav"
+  },
+  {
+    "id": "30",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Agelaius phoeniceus",
+    "top3": [
+      "Agelaius phoeniceus",
+      "Quiscalus quiscula",
+      "Cyanocitta cristata"
+    ],
+    "target_in_top3": false,
+    "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-145577-A-43.wav"
+  },
+  {
+    "id": "31",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Coragyps atratus",
+    "top3": [
+      "Coragyps atratus",
+      "Cardinalis cardinalis",
+      "Dryocopus martius"
+    ],
+    "target_in_top3": false,
+    "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-135650-A-45.wav"
+  },
+  {
+    "id": "32",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Canis latrans",
+    "top3": [
+      "Canis latrans",
+      "Hylobates lar",
+      "Branta canadensis"
+    ],
+    "target_in_top3": false,
+    "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/3-51376-A-42.wav"
+  },
+  {
+    "id": "33",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Agelaius phoeniceus",
+    "top3": [
+      "Agelaius phoeniceus",
+      "Phoenicurus phoenicurus",
+      "Fringilla coelebs"
+    ],
+    "target_in_top3": false,
+    "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/7_george_20.wav"
+  },
+  {
+    "id": "34",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Corvus brachyrhynchos",
+    "top3": [
+      "Corvus brachyrhynchos",
+      "Pelobates fuscus",
+      "Rallus aquaticus"
+    ],
+    "target_in_top3": false,
+    "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/8_lucas_20.wav"
+  },
+  {
+    "id": "35",
+    "exposure": "new_external",
+    "method": "native",
+    "type": "negative_species_suggestion",
+    "expected": [],
+    "prediction": "Pelobates fuscus",
+    "top3": [
+      "Pelobates fuscus",
+      "Lithobates clamitans",
+      "Corvus corone"
+    ],
+    "target_in_top3": false,
+    "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/6_jackson_20.wav"
+  },
+  {
+    "id": "37",
+    "exposure": "derived_new",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Acridotheres tristis"
+    ],
+    "prediction": null,
+    "top3": [
+      "Mimus saturninus",
+      "Saltator coerulescens",
+      "Donacobius atricapilla"
+    ],
+    "target_in_top3": false,
+    "source": "Mix of test IDs 13 and 29"
+  },
+  {
+    "id": "37",
+    "exposure": "derived_new",
+    "method": "native",
+    "type": "target_mismatch",
+    "expected": [
+      "Acridotheres tristis"
+    ],
+    "prediction": "Cardinalis cardinalis",
+    "top3": [
+      "Cardinalis cardinalis",
+      "Luscinia megarhynchos",
+      "Orthotomus sutorius"
+    ],
+    "target_in_top3": false,
+    "source": "Mix of test IDs 13 and 29"
+  },
+  {
+    "id": "37",
+    "exposure": "derived_new",
+    "method": "unified",
+    "type": "abstained_target",
+    "expected": [
+      "Acridotheres tristis"
+    ],
+    "prediction": null,
+    "top3": [
+      "Cardinalis cardinalis",
+      "Saltator coerulescens",
+      "Luscinia megarhynchos"
+    ],
+    "target_in_top3": false,
+    "source": "Mix of test IDs 13 and 29"
+  },
+  {
+    "id": "38",
+    "exposure": "derived_new",
+    "method": "specialized",
+    "type": "abstained_target",
+    "expected": [
+      "Acridotheres tristis"
+    ],
+    "prediction": null,
+    "top3": [
+      "Mimus saturninus",
+      "Saltator coerulescens",
+      "Donacobius atricapilla"
+    ],
+    "target_in_top3": false,
+    "source": "Mix of test IDs 13 and 29"
+  },
+  {
+    "id": "38",
+    "exposure": "derived_new",
+    "method": "native",
+    "type": "target_mismatch",
+    "expected": [
+      "Acridotheres tristis"
+    ],
+    "prediction": "Cardinalis cardinalis",
+    "top3": [
+      "Cardinalis cardinalis",
+      "Luscinia megarhynchos",
+      "Orthotomus sutorius"
+    ],
+    "target_in_top3": false,
+    "source": "Mix of test IDs 13 and 29"
+  },
+  {
+    "id": "38",
+    "exposure": "derived_new",
+    "method": "unified",
+    "type": "abstained_target",
+    "expected": [
+      "Acridotheres tristis"
+    ],
+    "prediction": null,
+    "top3": [
+      "Cardinalis cardinalis",
+      "Saltator coerulescens",
+      "Luscinia megarhynchos"
+    ],
+    "target_in_top3": false,
+    "source": "Mix of test IDs 13 and 29"
+  }
+]

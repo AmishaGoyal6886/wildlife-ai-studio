@@ -1,0 +1,99 @@
+{
+  "11": {
+    "top3": {
+      "specialized": {
+        "targets_retrieved": 2,
+        "total_targets": 5,
+        "k": 3,
+        "target_recall_at3": 0.4,
+        "not_retrieved": [
+          "Boana raniceps",
+          "Pseudis platensis",
+          "Scinax acuminatus"
+        ],
+        "precision_at3": 0.6666666666666666,
+        "f1_at3": 0.5
+      },
+      "native": {
+        "targets_retrieved": 2,
+        "total_targets": 5,
+        "k": 3,
+        "target_recall_at3": 0.4,
+        "not_retrieved": [
+          "Boana raniceps",
+          "Pseudis platensis",
+          "Scinax acuminatus"
+        ],
+        "precision_at3": 0.6666666666666666,
+        "f1_at3": 0.5
+      },
+      "unified": {
+        "targets_retrieved": 3,
+        "total_targets": 5,
+        "k": 3,
+        "target_recall_at3": 0.6,
+        "not_retrieved": [
+          "Pseudis platensis",
+          "Scinax acuminatus"
+        ],
+        "precision_at3": 1.0,
+        "f1_at3": 0.75
+      }
+    },
+    "historical_alerts": [
+      "Scinax nasicus",
+      "Dendropsophus nanus",
+      "Boana raniceps",
+      "Pseudis platensis"
+    ],
+    "alert_metrics": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888
+    },
+    "note": "Known fully annotated development interval; not new independent evidence."
+  },
+  "36": {
+    "top3": {
+      "specialized": {
+        "targets_retrieved": 0,
+        "total_targets": 3,
+        "k": 3,
+        "target_recall_at3": 0.0,
+        "not_retrieved": [
+          "Acridotheres tristis",
+          "Gryllus campestris",
+          "Rana temporaria"
+        ]
+      },
+      "native": {
+        "targets_retrieved": 1,
+        "total_targets": 3,
+        "k": 3,
+        "target_recall_at3": 0.3333333333333333,
+        "not_retrieved": [
+          "Acridotheres tristis",
+          "Gryllus campestris"
+        ]
+      },
+      "unified": {
+        "targets_retrieved": 1,
+        "total_targets": 3,
+        "k": 3,
+        "target_recall_at3": 0.3333333333333333,
+        "not_retrieved": [
+          "Acridotheres tristis",
+          "Gryllus campestris"
+        ]
+      }
+    },
+    "historical_alerts": [
+      "Pseudis platensis"
+    ],
+    "alert_metrics": null,
+    "note": "Derived from new component recordings; labels are not exhaustive and this is not independent of components. No precision claim."
+  }
+}

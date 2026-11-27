@@ -8,81 +8,88 @@ app_port: 7860
 ---
 # Wildlife AI Studio
 
-Upload WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG or MPG (up to 120 seconds and 64 MiB). For video, the first audio track is analyzed. The dominant-species head returns a primary identification or an uncertain result. An independent multilabel head can raise several species alerts in the same five-second interval. Select a timeline window to hear the corresponding audio. Export the scores and time ranges to JSON or CSV.
+![Wildlife AI Studio, a toucan over a forest canopy and an animated five-second waveform](docs/showcase/forest.svg)
 
-## Launch locally
+**Listen for one species or several at once.** Upload a field recording, inspect the strongest focal prediction, then click a species to hear the first five-second window that triggered its alert. A recording can have an uncertain primary identification and several confident soundscape alerts.
 
-From the extracted v1.0.2 release, with Docker, Python 3.11+ and authenticated Kaggle CLI 2.2.5:
+[**Watch the recorded demo**](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/dashboard.mp4) · [Temporary HTTPS dashboard](https://hunt-cabinet-roads-incomplete.trycloudflare.com) · [Download v1.0.3](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.0.3)
 
-    python tools/prepare.py
-    docker compose up --build
+![Python](https://img.shields.io/badge/Python-3.12-214a38) ![Perch](https://img.shields.io/badge/Perch-V2-49644c) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-CPU-334c44) ![FastAPI](https://img.shields.io/badge/FastAPI-inference-36715f) ![React](https://img.shields.io/badge/React-TypeScript-405a52) ![Docker](https://img.shields.io/badge/Docker-Linux-6a6247)
 
-Open http://localhost:7861. Preparation records the version 1 Perch conversion and verifies its SHA-256 digest from model-manifest.json. Kaggle CLI does not select a historical dataset version when downloading a file; the digest check rejects any changed file. If you already have the ONNX file, use python tools/prepare.py --onnx /path/to/perch_v2.onnx. The source checkout also needs assets/model.zip from the private GitHub release. The portable ZIP includes it.
+## From recording to result
 
-For a Python-only Windows launch, make ffprobe and ffmpeg available on PATH. Install the tested CPU Torch and backend dependencies after preparing the model:
+[![Real dashboard recording showing upload, species identification, overlapping alerts and timeline playback](docs/showcase/dashboard.webp)](docs/showcase/dashboard.mp4)
 
-    python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
-    python -m pip install -r backend/requirements.txt
-    cd frontend
-    npm ci
-    npm run build
-    cd ..
-    $env:MODEL_DIR = (Resolve-Path assets/model).Path
-    $env:PERCH_ONNX = (Resolve-Path assets/perch_v2.onnx).Path
-    $env:STATIC_DIR = (Resolve-Path frontend/dist).Path
-    python -m uvicorn backend.api:app --port 7861 --workers 1
+The first development clip returns *Guyalna cuta*. In the second, the soundscape head flags Lesser Snouted Tree Frog, Chaco Tree Frog, Dwarf Tree Frog and Paraguayan Swimming Frog in the same window. All four alerts match the annotations. A fifth annotated species was missed. The silent recording shows both real inference requests and playback controls. Source audio stays private.
 
-The Docker image pins the same Torch 2.11.0 CPU runtime used by the successful Kaggle model and API parity checks.
+| Single-species recording | Overlapping calls |
+| --- | --- |
+| ![The focal result identifies Guyalna cuta](docs/showcase/single.png) | ![Four frog species alerted in one interval](docs/showcase/overlap.png) |
 
-Watch the [live dashboard demo](demo/live-dashboard.mp4) to see a synthetic audio upload, model output and timeline playback. The [results walkthrough](demo/demo-walkthrough.mp4) shows how the app handled the labeled development recordings.
+## Measurements
 
-On the prepared Windows PC, open http://127.0.0.1:7861 for the verified Docker container. To start it again after shutdown, run `wsl -d Ubuntu -u root -- docker start wildlife-ai-studio-v102` and allow the models to load.
+![Independent accuracy 76.054 percent, focal macro F1 0.64531, soundscape macro ROC-AUC 0.87190, warm five-second CPU inference 0.74 seconds](docs/showcase/benchmarks.svg)
 
-## Architecture
-
-    Browser: upload → audio player / clickable windows / score exports
-                          ↓ multipart POST /api/analyze
-    FastAPI: file validation → bounded worker → mono audio at 32 kHz
-                          ↓ persistent Perch V2 ONNX
-           Five-second views                  Half-window views
-           206 focal classes                  234 soundscape classes
-           ↓ probes + neural heads            ↓ ridge + native Perch fusion
-           ranked focal alternatives          temporal smoothing + score percentiles
-           ↓ complete-recording mean          ↓ class-specific alert thresholds
-           primary or uncertain               concurrent alerts + exploratory rankings
-
-A focal recording score aggregates focal windows and helps identify the predominant species. Soundscape percentiles rank scores against calibration audio. They are not probabilities. A detected window is an activity estimate. Precise call onset and offset have not been validated. Coverage is 234 scored classes, 75 evaluable AUC classes and 15 production alert classes.
-
-## Research benchmarks
-
-| Metric | Historical result | Evaluation unit |
+| Task | Metric | Evaluation unit |
 | --- | ---: | --- |
-| Independent five-second top-one accuracy | 76.054% | Individual focal window |
-| Recording-aware accuracy | 93.153% | Recording prediction weighted by number of windows |
-| Recording-level accuracy | 91.052% | One vote per focal recording |
-| Calibrated pooled macro ROC-AUC | 0.87190 | 739 annotated intervals, 66 soundscapes, 75 species with both outcomes |
-| Mean-fold raw macro ROC-AUC | 0.88675 | Mean across recording-group folds |
+| Independent focal prediction | **76.054%** top-one accuracy | 32,114 five-second windows from 4,269 recordings after duplicate exclusions |
+| Independent focal prediction | **0.64531** macro F1 | Class-averaged F1 on the same focal audit |
+| Recording-aware focal prediction | **93.153%** accuracy | Window-weighted prediction with access to the recording |
+| Recording-level focal prediction | **91.052%** accuracy | One prediction per recording |
+| Multi-label soundscapes | **0.87190** calibrated pooled macro ROC-AUC | 739 labeled intervals across 66 recordings and 75 evaluable species |
+| Multi-label soundscapes | **0.88675** mean-fold raw macro ROC-AUC | Raw scores averaged across recording-group folds |
 
-The focal audit has 32,114 windows and 4,269 recordings after exact-feature duplicate exclusions. The same recordings informed earlier project decisions. The soundscape thresholds used a 52-recording fit and a 14-recording calibration/reference subset. The new threshold replay uses distinct model-fit, calibration, threshold-development and evaluation groups. Its held-out groups have historical project exposure. Read evaluation/REPORT.md for class-level support, false alerts and uncertainty. Production retains 15 alerts. The remaining 219 species receive exploratory scores.
+The model load took **8.69 s** on Kaggle CPU. A warm five-second request took **0.74 s**, a warm 60-second request **6.90 s**, and the process peaked at **1,251 MiB RSS**. These measurements include decoding and response serialization in the test client. Browser and tunnel latency vary. [Timing evidence](demo/verification.json) · [Focal audit](docs/showcase/focal-audit.json)
 
-## Privacy and resources
+### What the scores cover
 
-One model worker handles one job at a time. Busy requests receive HTTP 429. Uploads are parsed in temporary storage, closed after inference and returned directly to the requester. API results have no public lookup URL and use private, no-store response headers. The browser clear/reset action releases local audio/results. Downloaded files remain under user control. Production deployment requires HTTPS and one Uvicorn worker. The Compose port binds to loopback.
+The 206-class focal head ranks the dominant species. The soundscape head scores **234 classes**, including **15** with evidence for automatic alerts and **219** exploratory candidates. Soundscape scores are reference percentiles. A high AUC measures ranking and does not establish precision at a chosen threshold. All 66 soundscape recordings had historical research exposure, and the focal audit informed earlier decisions. These are historical project evaluations. [Threshold evidence](evaluation/REPORT.md) · [Evaluation limits](FINAL_REPORT.md)
 
-## Attribution
+## How the system works
 
-Google Perch V2 is the frozen third-party backbone. The ONNX conversion is nikitababich/perchv2-onnx version 1. Its SHA-256 matches the Apache-2.0 [Perch ONNX release](https://huggingface.co/justinchuby/Perch-onnx/tree/da88bf8c37c0b3068fc706fe509f633b9fbd28c1). See docs/Perch-LICENSE.txt. The release retrieves this dependency from its original source and verifies its checksum. Project heads and calibration were developed using Tarang and Amisha’s Wildlife AI work and private Perch features. BirdCLEF 2026 supplies taxonomy and annotations. Source distribution is private. No private training audio, feature shards or third-party winner weights are bundled. The demonstration chirps are synthesized for this release.
+```mermaid
+flowchart TD
+    Audio["Audio or video upload"] --> Decode["FastAPI · bounded decode · mono 32 kHz"]
+    Decode --> Perch["Perch V2 ONNX · persistent CPU worker"]
+    Perch --> Focal["Five-second features · probes + neural heads"]
+    Perch --> Scape["Overlapping views · native Perch scores + ridge SED"]
+    Focal --> Top["206 focal classes · window and recording rankings"]
+    Scape --> Cal["234 class percentiles · 15 eligible alerts"]
+    Top --> UI["Interactive timeline · playback · CSV / JSON"]
+    Cal --> UI
+```
 
-## Verification and deployment
+## The ML journey
 
-See the [v1.0.2 Docker format checks](demo/v1.0.2-local.json) and [HTTPS browser results](demo/v1.0.2-https.json).
+| Stage | Engineering decision |
+| --- | --- |
+| 160-feature baseline | Summarized 40 MFCCs and their first differences using mean and standard deviation. The extraction notebook records a 35,549 × 160 matrix. Traditional classifiers included linear SVM and random forest. |
+| 320-feature experiments | The project also explored a wider handcrafted representation. The retained Stage 1 notebooks verify the 160-feature pipeline. No comparable preserved 320-feature score was available for this release. |
+| Perch V2 | Reused 1,039 cached feature shards to train lightweight heads. Native Perch predictions mapped to 202 of the 206 focal species. |
+| Neural ensembles | Compared angular-margin and ResMLP-SE heads with probe predictions and native scores. Window and whole-recording aggregation were evaluated separately. |
+| Knowledge distillation | Recovered and fine-tuned a distilled RegNetY student. Development selection assigned it zero blend weight. The independent verification slice contained 266 windows and is a different population from the locked focal audit. |
+| Multi-label soundscapes | Overlapping windows, temporal scoring and classwise calibration supported simultaneous detections. Attention and a later teacher-agreement pseudo-label trial were investigated. The saved Phase 3 soundscape model retained the strongest supported result. |
+| Deployment | A persistent CPU worker serves checked model assets through FastAPI. The React client plays the decoded WAV, displays the spectrogram and exports timestamped scores. Docker keeps the runtime reproducible. |
 
-The final inference notebook is [WildlifeAI.ipynb](notebooks/WildlifeAI.ipynb), also saved on Kaggle as [WildlifeAI College Audio Recognition](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-college-audio-recognition). The API parity and runtime check is [WildlifeAI Dashboard Verification](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-dashboard-verification). The reusable product CLI is python -m backend.infer --help. API tests are in backend/test_api.py, frontend tests run with npm test. Threshold evidence is in evaluation/. See [FINAL_REPORT.md](FINAL_REPORT.md) for measured results and limits.
+[Selected experimental evidence](docs/showcase/research.json) · [Inference notebook](notebooks/WildlifeAI.ipynb) · [Kaggle implementation](https://www.kaggle.com/code/tarang02agrawal/wildlifeai-college-audio-recognition)
 
-## Temporary HTTPS demo
+## Quick start
 
-The password-protected Cloudflare Quick Tunnel forwards HTTPS to the prepared PC. Keep the PC awake and connected with Docker, the app, gateway and connector running. The URL is temporary and changes when the connector starts a new tunnel. Share the viewer password separately. To end remote access, run `wsl -d Ubuntu -u root -- docker stop wildlife-tunnel-v102`. The local dashboard remains available.
+Extract the [private portable release](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.0.3). With Docker, Python 3.11+ and authenticated Kaggle CLI available, run these commands from the extracted directory:
 
-The browser uses a decoded mono WAV preview after analysis. CSV and JSON exports omit playback audio. The decoder uses the first audio stream and limits input size, duration, channels, sample rate and FFmpeg execution time. The backend keeps the original channel mean and 32 kHz SOXR preprocessing. Clips protected by DRM, video without audio, and unsupported codecs produce an error.
+```sh
+python tools/prepare.py
+docker compose up --build
+```
 
-Source: https://github.com/Tarang06go/wildlife-ai-studio
+Open [localhost:7861](http://127.0.0.1:7861). Preparation verifies the Perch backbone, model heads, label order and thresholds. To reuse a downloaded backbone, pass `--onnx /path/to/perch_v2.onnx`. A source checkout requires access to the private project artifacts. [Windows setup and dependencies](docs/local-setup.md)
+
+**Inputs:** WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG and MPG. The first audio track is analyzed. Limits are 120 seconds and 64 MiB. [Format verification](demo/v1.0.2-local.json) · [v1.0.3 HTTPS checks](demo/v1.0.3-https.json)
+
+**Hosting:** The password-protected HTTPS demo uses a temporary Cloudflare Tunnel. It requires the owner’s PC, Docker and connector to stay online. Restarting the connector can change the address. The public recorded demo works independently of the tunnel.
+
+## Attribution and privacy
+
+Tarang and Amisha’s research supplied the trained heads, private Perch features and calibration. Google Research developed Perch V2. The ONNX file matches the [Apache-2.0 conversion](https://huggingface.co/justinchuby/Perch-onnx/tree/da88bf8c37c0b3068fc706fe509f633b9fbd28c1) byte for byte. BirdCLEF+ 2026 supplied taxonomy and annotations. The release retrieves the backbone separately. Private training audio and feature shards stay outside the portable archive. The illustrated banner is original project artwork.
+
+[Model manifest](model-manifest.json) · [License notice](docs/Perch-LICENSE.txt) · [Résumé and portfolio copy](docs/portfolio.md)

@@ -1,5 +1,11 @@
 # Wildlife AI V3 product release report
 
+## Version 1.0.3
+
+The production Docker build completed with 4/4 backend tests and 3/3 frontend tests passing. Edge verified MP3, single-species WAV, overlapping calls, silence and malformed audio through the authenticated HTTPS dashboard. The three non-silent cases exercised actual model inference. Valid cases exercised spectrogram rendering, timeline playback and both exports. [HTTPS browser evidence](demo/v1.0.3-https.json)
+
+At a 375-pixel viewport the analyzer and results fit without horizontal page overflow. Pressing Enter on a species alert played the corresponding window, and reduced-motion mode disabled the window transition. The recorded demo and screenshots come from the running v1.0.3 container. No new training or threshold selection was performed.
+
 ## Version 1.0.2
 
 Docker and Edge completed real upload, inference, timeline playback, spectrogram and CSV/JSON export checks for WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4 and WEBM. Both video samples contained a video track and an audio track. Audio duration and time windows reflect the decoded samples, including codec padding. See the [format test evidence](demo/v1.0.2-local.json).

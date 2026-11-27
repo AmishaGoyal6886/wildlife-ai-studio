@@ -1,0 +1,16 @@
+{
+  "recording_overlap": 0,
+  "overlapping_basename_recordings": 0,
+  "identical_embedding_windows": 108,
+  "excluded_recordings": 20,
+  "clean_recordings": 4269,
+  "clean_windows": 32114,
+  "accuracy": 0.7605405742043968,
+  "baseline": 0.7187208071246185,
+  "macro_f1": 0.6453138837940846,
+  "top3": 0.8275207074796039,
+  "gain_ci95_pp": [
+    3.7472662788697533,
+    4.6101923046005036
+  ]
+}

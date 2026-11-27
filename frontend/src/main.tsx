@@ -156,6 +156,7 @@ function Wave({ values, progress }: { values: number[]; progress: number }) {
           stroke={i / values.length <= progress ? "#d4773d" : "#417b65"}
         />
       ))}
+      <line className="playhead" x1="0" x2="0" y1="5" y2="75" style={{ transform: "translateX(" + (800 * Math.min(1, Math.max(0, progress))) + "px)" }} />
     </svg>
   );
 }
@@ -461,8 +462,7 @@ function App() {
               {busy && (
                 <p className="notice" role="status">
                   <span className="pulse" />
-                  Processing the recording. The first analysis may take longer
-                  while models load.
+                  Analyzing the audio and matching species across windows…
                 </p>
               )}
               {error && (
@@ -514,7 +514,7 @@ function App() {
             )}
             {result && (
               <>
-                <div className="resultshead">
+                <div className="resultshead" role="region" aria-label="Analysis results">
                   <div>
                     <div className="eyebrow">ANALYSIS</div>
                     <h2>Recording results</h2>
@@ -558,14 +558,19 @@ function App() {
                       {result.species_present.length} species alerted
                     </h2>
                     <p className="muted">
-                      Distinct species passing their alert threshold in at least
-                      one window.
+                      Select a species to play its first detected window.
                     </p>
                     <div className="chips">
                       {result.species_present.map((s) => (
-                        <span key={s.id} title={s.scientific}>
-                          {name(s)}
-                        </span>
+                        <button key={s.id} type="button"
+                          title={s.scientific}
+                          aria-label={`Play first detection of ${name(s)}`}
+                          onClick={() => {
+                            const index = result.windows.findIndex(win => win.detections.some(d => d.id === s.id));
+                            if (index >= 0) void playWindow(index);
+                          }}>
+                          <span aria-hidden="true">▷</span> {name(s)}
+                        </button>
                       ))}
                     </div>
                   </section>

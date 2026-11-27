@@ -37,7 +37,7 @@ def create_app(factory=None):
     @app.get("/api/info")
     def info():
         model = app.state.model
-        return dict(release="1.0.2",model_version=VERSION, focal_classes=len(model.focal_labels), soundscape_classes=len(model.labels),
+        return dict(release="1.0.3",model_version=VERSION, focal_classes=len(model.focal_labels), soundscape_classes=len(model.labels),
                     alert_classes=int(model.eligible.sum()), max_seconds=MAX_SECONDS, max_bytes=MAX_BYTES,
                     formats=EXTENSIONS)
 

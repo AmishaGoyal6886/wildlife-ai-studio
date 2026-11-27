@@ -1,0 +1,98 @@
+{
+  "source_regnet": "regnety_hybrid_metrics.json",
+  "regnet": {
+    "selected_blend_weight": 0.0,
+    "selection_recordings": 265,
+    "verification_base": {
+      "accuracy": 0.6804511278195489,
+      "macro_f1": 0.5029126213592233,
+      "top3": 0.7706766917293233,
+      "windows": 266,
+      "recordings": 266
+    },
+    "verification_regnet": {
+      "accuracy": 0.5977443609022557,
+      "macro_f1": 0.4363153028201572,
+      "top3": 0.7218045112781954,
+      "windows": 266,
+      "recordings": 266
+    }
+  },
+  "phase6_source": "phase6_final_metrics_reviewed.json",
+  "phase6_development": {
+    "fold_rows": [
+      {
+        "fold": 0,
+        "baseline_dev_auc": 0.8183312258762181,
+        "iteration1_dev_auc": 0.7615624385690148,
+        "selected_dev_auc": 0.7615624385690148,
+        "pseudo_weight": 0.05,
+        "pseudo_views": 969,
+        "agreement_positive_labels": 1808,
+        "agreement_classes": 51,
+        "iteration": 1,
+        "attention_best_epoch": 19
+      },
+      {
+        "fold": 1,
+        "baseline_dev_auc": 0.8812214305551426,
+        "iteration1_dev_auc": 0.861454924942337,
+        "selected_dev_auc": 0.861454924942337,
+        "pseudo_weight": 0.2,
+        "pseudo_views": 975,
+        "agreement_positive_labels": 1949,
+        "agreement_classes": 55,
+        "iteration": 1,
+        "attention_best_epoch": 17
+      },
+      {
+        "fold": 2,
+        "baseline_dev_auc": 0.7988969947073412,
+        "iteration1_dev_auc": 0.7305626061552812,
+        "selected_dev_auc": 0.7305626061552812,
+        "pseudo_weight": 0.2,
+        "pseudo_views": 1016,
+        "agreement_positive_labels": 1806,
+        "agreement_classes": 56,
+        "iteration": 1,
+        "attention_best_epoch": 11
+      },
+      {
+        "fold": 3,
+        "baseline_dev_auc": 0.8695722149893352,
+        "iteration1_dev_auc": 0.8014155535124474,
+        "selected_dev_auc": 0.8014155535124474,
+        "pseudo_weight": 0.05,
+        "pseudo_views": 1007,
+        "agreement_positive_labels": 1998,
+        "agreement_classes": 52,
+        "iteration": 1,
+        "attention_best_epoch": 19
+      },
+      {
+        "fold": 4,
+        "baseline_dev_auc": 0.8691129973165513,
+        "iteration1_dev_auc": 0.762949218991891,
+        "selected_dev_auc": 0.762949218991891,
+        "pseudo_weight": 0.05,
+        "pseudo_views": 1027,
+        "agreement_positive_labels": 1962,
+        "agreement_classes": 54,
+        "iteration": 1,
+        "attention_best_epoch": 8
+      }
+    ],
+    "mean_student_minus_teacher_auc": -0.06383802425472337,
+    "iteration2_dev_checks": 0,
+    "iteration2_selected_folds": 0,
+    "next_scale_or_iteration_allowed": false
+  },
+  "baseline_160": {
+    "notebook": "BirdCLEF_MFCC_Extraction (1).ipynb",
+    "matrix_shape": [
+      35549,
+      160
+    ]
+  },
+  "baseline_320": "Project-reported experimental stage. Comparable metric unavailable in retained notebooks."
+}

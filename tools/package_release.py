@@ -6,7 +6,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "1.0.2"
+VERSION = "1.0.3"
 OUT = ROOT.parent / f"WildlifeAI_Studio_v{VERSION}.zip"
 SIDECAR = OUT.with_suffix(OUT.suffix + ".sha256")
 MANIFEST = OUT.with_suffix(".manifest.json")

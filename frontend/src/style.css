@@ -404,11 +404,11 @@ small,
   gap: 6px;
   margin-top: 12px;
 }
-.chips span {
+.chips button {
   font-size: 13px;
   border: 1px solid #ccd9c2;
   background: #eff5e7;
-  padding: 4px 9px;
+  padding: 6px 11px;
   border-radius: 30px;
 }
 .timeline {
@@ -632,3 +632,16 @@ footer a {
     animation: none !important;
   }
 }
+
+.playhead { stroke: #bf652b; stroke-width: 2; transition: transform .22s linear; }
+.chips button { color: #254b38; line-height: 1.45; text-align: start; }
+.chips button:hover, .chips button:focus-visible { border-color: #547c60; background: #deebd2; }
+.timeline button:hover { border-color: #57765e; }
+.species { text-wrap: balance; }
+.resultshead { scroll-margin-top: 4rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .resultshead, .resultshead + .twocol, .notice, .windowdetail { animation: surface-in .24s ease-out both; }
+  .chips button:active, .primary:active { transform: translateY(1px); }
+  @keyframes surface-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+}
+@media (max-width: 600px) { .chips button { min-height: 40px; } .resultshead { gap: 12px; } }

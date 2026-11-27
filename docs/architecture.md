@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart LR
-  A[WAV / OGG / FLAC upload] --> B[React dashboard]
+  A[Audio or video upload] --> B[React dashboard]
   B -->|multipart request| C[FastAPI single-job worker]
   C --> D[Bounded decode to mono 32 kHz]
   D --> E[Persistent Perch V2 ONNX]

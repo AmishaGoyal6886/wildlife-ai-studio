@@ -1,0 +1,8 @@
+{
+  "policy_unchanged_since_final_freeze": true,
+  "preserved_model_files": 15,
+  "new_backbone_passes": 0,
+  "new_training": false,
+  "existing_historical_alerts_retained": true,
+  "live_peafowl_original_outputs_exactly_match_v1_1": true
+}

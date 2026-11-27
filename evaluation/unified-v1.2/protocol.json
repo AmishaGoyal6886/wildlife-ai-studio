@@ -1,0 +1,272 @@
+{
+  "version": "unified-1.2",
+  "development": "All v1.1 probes are now development-exposed, including its former final split. Existing model development fixtures and one newly sourced tailorbird are development only.",
+  "final": "New source recordings; do not inspect predictions or change rules after final scoring. Challenge failures are separate and never tune rules.",
+  "candidate_grid": {
+    "native_margin": [
+      1,
+      2,
+      3
+    ],
+    "focal_margin": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "native_outside_focal_min_windows": [
+      2
+    ]
+  },
+  "selection": "Primary decision: minimize false named identifications on development, then maximize correct accepted wildlife; conservative tie break larger margin. No comparison or averaging of incompatible score scales. Final must not worsen accepted-ID errors relative to native-only; otherwise retain abstention and disclose no evidence for a reliable identification policy.",
+  "cases": [
+    {
+      "id": "181021_0019_Common_Tailorbird.wav",
+      "filename": "181021_0019_Common_Tailorbird.wav",
+      "split": "development",
+      "truth": [
+        "Orthotomus sutorius"
+      ],
+      "complete_labels": false,
+      "source": "https://commons.wikimedia.org/wiki/File:181021_0019_Common_Tailorbird.wav",
+      "sha256": "96f68412007d957313fb064c6fc9d3aecdde95b649d79a03119fba95785fd57b"
+    },
+    {
+      "id": "House_Sparrow.ogg",
+      "filename": "House_Sparrow.ogg",
+      "split": "final",
+      "truth": [
+        "Passer domesticus"
+      ],
+      "complete_labels": false,
+      "source": "https://commons.wikimedia.org/wiki/File:House_Sparrow.ogg",
+      "sha256": "74be92d234318a9d164b5a07b93e5a6a70220484b02684b776c94288ff73ab50"
+    },
+    {
+      "id": "XC1039628 - Scinax nasicus.mp3",
+      "filename": "XC1039628 - Scinax nasicus.mp3",
+      "split": "final",
+      "truth": [
+        "Scinax nasicus"
+      ],
+      "complete_labels": false,
+      "source": "https://xeno-canto.org/1039628",
+      "sha256": "deefb5007cd0ae0e7a1e4c4457560412c2b4da2f91e97f980a1ab38f3e4c7ade"
+    },
+    {
+      "id": "XC433998 - Rufous Gnateater - Conopophaga lineata.mp3",
+      "filename": "XC433998 - Rufous Gnateater - Conopophaga lineata.mp3",
+      "split": "final",
+      "truth": [
+        "Conopophaga lineata"
+      ],
+      "complete_labels": false,
+      "source": "https://xeno-canto.org/433998",
+      "sha256": "4dda75c2256eb09b33310c7eb113a52490b159dcea61b04fcbb9b86c243661c4"
+    },
+    {
+      "id": "Indian_Peafowl.ogg",
+      "filename": "Indian_Peafowl.ogg",
+      "split": "challenge",
+      "truth": [
+        "Pavo cristatus"
+      ],
+      "complete_labels": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Indian_Peafowl.ogg",
+      "sha256": "d28fe80c2c5d634b64b0115c14662e104289bbe92591cace878b5b48884134fe"
+    },
+    {
+      "id": "Birds_forest.ogg",
+      "filename": "Birds_forest.ogg",
+      "split": "challenge",
+      "truth": null,
+      "complete_labels": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Birds_forest.ogg",
+      "sha256": "60d77abf548030e85abec22053a6392df91320718e26b93180f562b1bf7989ac"
+    },
+    {
+      "id": "Nature_sounds_ambience_in_a_Dordogne_pond.ogg",
+      "filename": "Nature_sounds_ambience_in_a_Dordogne_pond.ogg",
+      "split": "challenge",
+      "truth": null,
+      "complete_labels": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Nature_sounds_ambience_in_a_Dordogne_pond.ogg",
+      "sha256": "ebc99f767a1832608ef5a8e2fd170a19c01720a8ba957fd7521f291bba57b21f"
+    },
+    {
+      "id": "Rapid-Acoustic-Survey-for-Biodiversity-Appraisal-pone.0004065.s013.ogg",
+      "filename": "Rapid-Acoustic-Survey-for-Biodiversity-Appraisal-pone.0004065.s013.ogg",
+      "split": "challenge",
+      "truth": null,
+      "complete_labels": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Rapid-Acoustic-Survey-for-Biodiversity-Appraisal-pone.0004065.s013.ogg",
+      "sha256": "4b8a1acd7e7eb9c1a697c6ffe96b7140d3ee9a8bafffcbbbbcce17bd38e29ca2"
+    },
+    {
+      "id": "Turdus_merula.ogg",
+      "filename": "Turdus_merula.ogg",
+      "split": "final",
+      "truth": [
+        "Turdus merula"
+      ],
+      "complete_labels": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Turdus_merula.ogg",
+      "license": "CC BY-SA 3.0 / GFDL; Mazarin07",
+      "sha256": "feee312114936620aa0feaaf617f620ceb2443bbaea25431ee51553d778ab79f"
+    },
+    {
+      "id": "2-101676-A-10.wav",
+      "filename": "2-101676-A-10.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "rain",
+      "source_recording": "101676",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-101676-A-10.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "ef456a67e12d2e2c84513e9eb8bea769e343cd5e0bfe65a34dc96c526f260838"
+    },
+    {
+      "id": "2-117625-A-10.wav",
+      "filename": "2-117625-A-10.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "rain",
+      "source_recording": "117625",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-117625-A-10.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "26c3b6b455aeb91f6f3d9a2b00f7e06bd1fc79609606ea2ae86272657dc02e88"
+    },
+    {
+      "id": "2-104952-A-16.wav",
+      "filename": "2-104952-A-16.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "wind",
+      "source_recording": "104952",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-104952-A-16.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "d3f15c7eaac8332a48fb0aeb921d1b50ae8eba558928eaa4f7c30639018854df"
+    },
+    {
+      "id": "2-104952-B-16.wav",
+      "filename": "2-104952-B-16.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "wind",
+      "source_recording": "104952",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-104952-B-16.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "88d27648c6a78a46cebaba763af5e09dc491296dd49a0a928b1104c1cda1c735"
+    },
+    {
+      "id": "2-106014-A-44.wav",
+      "filename": "2-106014-A-44.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "engine",
+      "source_recording": "106014",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-106014-A-44.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "b996815242ac0a881ee3f7e5f57f1c11e2254ae0c502014045e44c625e43afc2"
+    },
+    {
+      "id": "2-106015-A-44.wav",
+      "filename": "2-106015-A-44.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "engine",
+      "source_recording": "106015",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-106015-A-44.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "f0ba6aad7c9281f54565f01bb64435407705b363f81d67f0d1eab4532b40140c"
+    },
+    {
+      "id": "2-100648-A-43.wav",
+      "filename": "2-100648-A-43.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "car_horn",
+      "source_recording": "100648",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-100648-A-43.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "d52b04e2cd6fee1467d9faae0297b5eb2e3c7a68575bf6f982ca0c738f91df68"
+    },
+    {
+      "id": "2-125520-A-43.wav",
+      "filename": "2-125520-A-43.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "car_horn",
+      "source_recording": "125520",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/2-125520-A-43.wav",
+      "license": "CC BY-NC 3.0",
+      "sha256": "79e2335cf1fa4b0a6be7d2a93007f630acd89e178405ae2fabf45ee3af801fda"
+    },
+    {
+      "id": "0_nicolas_0.wav",
+      "filename": "0_nicolas_0.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "speech",
+      "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/0_nicolas_0.wav",
+      "license": "CC BY-SA 4.0",
+      "sha256": "527b1d27c2b931204b24995f035580dd248b908978a27756b4698ce0aa7e1aa8"
+    },
+    {
+      "id": "0_yweweler_0.wav",
+      "filename": "0_yweweler_0.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "speech",
+      "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/0_yweweler_0.wav",
+      "license": "CC BY-SA 4.0",
+      "sha256": "c2d53137898d6d32ae86e9703676bcaf595080a1f4e2e3efa5ede5a49f54b6a5"
+    },
+    {
+      "id": "final-birds-overlap.wav",
+      "filename": "final-birds-overlap.wav",
+      "split": "final",
+      "truth": [
+        "Passer domesticus",
+        "Turdus merula"
+      ],
+      "complete_labels": "construction_target_labels_only",
+      "category": "synthetic_overlap",
+      "source": "Sum of first 10 seconds of ['House_Sparrow.ogg', 'Turdus_merula.ogg']; each peak normalized to 0.2. Not independent of component recordings.",
+      "sha256": "fac03bb4231d86d98e3bc1e2fb061f0f4b086498f91e643c8f1ca9c56f68b3d9"
+    },
+    {
+      "id": "final-frog-bird-overlap.wav",
+      "filename": "final-frog-bird-overlap.wav",
+      "split": "final",
+      "truth": [
+        "Scinax nasicus",
+        "Conopophaga lineata"
+      ],
+      "complete_labels": "construction_target_labels_only",
+      "category": "synthetic_overlap",
+      "source": "Sum of first 10 seconds of ['XC1039628 - Scinax nasicus.mp3', 'XC433998 - Rufous Gnateater - Conopophaga lineata.mp3']; each peak normalized to 0.2. Not independent of component recordings.",
+      "sha256": "9ca2a2c1a0c6c50f89e2c04b5d9e3122aae476fdc80a8388d56965989758f2bc"
+    },
+    {
+      "id": "final-silence.wav",
+      "filename": "final-silence.wav",
+      "split": "final",
+      "truth": [],
+      "complete_labels": true,
+      "category": "silence",
+      "source": "Digital silence",
+      "sha256": "957ef2634fa5473472144eaa0333d7a170af869367865690fb6032c70e89ce38"
+    }
+  ],
+  "frozen_policy_sha256": "6e4b9a5fd54d6e49a8570c68397c8c5179e86d204d8d01d23fecb638fa3cf92d"
+}

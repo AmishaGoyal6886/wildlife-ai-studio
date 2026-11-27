@@ -1,0 +1,9 @@
+{
+  "version": "unified-v1.2",
+  "native_margin": 1,
+  "focal_margin": 0.2,
+  "outside_min_windows": 2,
+  "status": "frozen_before_final",
+  "selection": "development-only; minimize erroneous accepted primary IDs, maximize correct IDs, conservative margin tie break",
+  "development_recordings": 13
+}

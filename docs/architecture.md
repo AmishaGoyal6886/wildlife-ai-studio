@@ -35,3 +35,7 @@ The frontend does not infer soundscape alerts from focal predictions. It renders
 ## Broad native exploration
 
 The v1.1 native branch reuses the full-window logits; it performs no additional backbone inference. Optional GBIF context is queried only after user selection and filters display without changing model output. See [mapping, evidence and limitations](broad-exploration-v1.1.md).
+
+## Automatic decision layer (v1.2)
+
+`backend/unified.py` consumes existing window outputs and does not call the backbone. It uses discrete membership/agreement decisions and separate within-model margin checks; the recording primary counts accepted window decisions. Historical alert intervals are kept separate from exploratory candidate intervals. The main dashboard uses only the unified result. Model-specific scores and diagnostics live in collapsed Advanced Analysis. Optional GBIF evidence annotates results without changing probability or treating absence of records as absence of a species. See [the frozen policy, evaluation and limitations](unified-v1.2.md).

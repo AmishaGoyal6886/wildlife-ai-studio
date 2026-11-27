@@ -1,0 +1,67 @@
+{
+  "origin": "https://hunt-cabinet-roads-incomplete.trycloudflare.com",
+  "release": "1.2.0",
+  "one_automatic_pipeline": true,
+  "cases": [
+    {
+      "id": "peafowl",
+      "status": 200,
+      "primary": "Pavo cristatus",
+      "abstained": false,
+      "windows": 4,
+      "coverage": 0.75,
+      "playback": true,
+      "spectrogram": true,
+      "advanced_no_extra_inference": true
+    },
+    {
+      "id": "overlap",
+      "status": 200,
+      "primary": "Turdus merula",
+      "abstained": false,
+      "windows": 2,
+      "coverage": 1,
+      "playback": true,
+      "spectrogram": true,
+      "advanced_no_extra_inference": true
+    },
+    {
+      "id": "speech",
+      "status": 200,
+      "primary": null,
+      "abstained": true,
+      "windows": 1,
+      "coverage": 0,
+      "playback": true,
+      "spectrogram": true,
+      "advanced_no_extra_inference": true
+    },
+    {
+      "id": "silence",
+      "status": 200,
+      "primary": null,
+      "abstained": true,
+      "windows": 1,
+      "coverage": 0,
+      "playback": true,
+      "spectrogram": true,
+      "advanced_no_extra_inference": true
+    },
+    {
+      "id": "mp3",
+      "status": 200,
+      "primary": "Scinax nasicus",
+      "abstained": false,
+      "windows": 7,
+      "coverage": 0.14285714285714285,
+      "playback": true,
+      "spectrogram": true,
+      "advanced_no_extra_inference": true
+    },
+    {
+      "id": "invalid",
+      "status": 422
+    }
+  ],
+  "errors": []
+}

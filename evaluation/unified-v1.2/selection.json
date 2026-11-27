@@ -1,0 +1,126 @@
+{
+  "candidates": [
+    {
+      "policy": {
+        "version": "unified-v1.2",
+        "native_margin": 1,
+        "focal_margin": 0.2,
+        "outside_min_windows": 2
+      },
+      "correct": 3,
+      "wrong": 0,
+      "abstained_positive": 3,
+      "noise_false": 0
+    },
+    {
+      "policy": {
+        "version": "unified-v1.2",
+        "native_margin": 1,
+        "focal_margin": 0.1,
+        "outside_min_windows": 2
+      },
+      "correct": 3,
+      "wrong": 0,
+      "abstained_positive": 3,
+      "noise_false": 0
+    },
+    {
+      "policy": {
+        "version": "unified-v1.2",
+        "native_margin": 1,
+        "focal_margin": 0.05,
+        "outside_min_windows": 2
+      },
+      "correct": 3,
+      "wrong": 0,
+      "abstained_positive": 3,
+      "noise_false": 0
+    },
+    {
+      "policy": {
+        "version": "unified-v1.2",
+        "native_margin": 3,
+        "focal_margin": 0.2,
+        "outside_min_windows": 2
+      },
+      "correct": 1,
+      "wrong": 0,
+      "abstained_positive": 5,
+      "noise_false": 0
+    },
+    {
+      "policy": {
+        "version": "unified-v1.2",
+        "native_margin": 3,
+        "focal_margin": 0.1,
+        "outside_min_windows": 2
+      },
+      "correct": 1,
+      "wrong": 0,
+      "abstained_positive": 5,
+      "noise_false": 0
+    },
+    {
+      "policy": {
+        "version": "unified-v1.2",
+        "native_margin": 3,
+        "focal_margin": 0.05,
+        "outside_min_windows": 2
+      },
+      "correct": 1,
+      "wrong": 0,
+      "abstained_positive": 5,
+      "noise_false": 0
+    },
+    {
+      "policy": {
+        "version": "unified-v1.2",
+        "native_margin": 2,
+        "focal_margin": 0.2,
+        "outside_min_windows": 2
+      },
+      "correct": 1,
+      "wrong": 0,
+      "abstained_positive": 5,
+      "noise_false": 0
+    },
+    {
+      "policy": {
+        "version": "unified-v1.2",
+        "native_margin": 2,
+        "focal_margin": 0.1,
+        "outside_min_windows": 2
+      },
+      "correct": 1,
+      "wrong": 0,
+      "abstained_positive": 5,
+      "noise_false": 0
+    },
+    {
+      "policy": {
+        "version": "unified-v1.2",
+        "native_margin": 2,
+        "focal_margin": 0.05,
+        "outside_min_windows": 2
+      },
+      "correct": 1,
+      "wrong": 0,
+      "abstained_positive": 5,
+      "noise_false": 0
+    }
+  ],
+  "chosen": {
+    "policy": {
+      "version": "unified-v1.2",
+      "native_margin": 1,
+      "focal_margin": 0.2,
+      "outside_min_windows": 2
+    },
+    "correct": 3,
+    "wrong": 0,
+    "abstained_positive": 3,
+    "noise_false": 0
+  },
+  "final_seen": false,
+  "challenge_seen": false
+}

@@ -38,7 +38,7 @@ def create_app(factory=None):
     @app.get("/api/info")
     def info():
         model = app.state.model
-        return dict(release="1.1.0",model_version=VERSION, focal_classes=len(model.focal_labels), soundscape_classes=len(model.labels),
+        return dict(release="1.2.0",model_version=VERSION, focal_classes=len(model.focal_labels), soundscape_classes=len(model.labels),
                     alert_classes=int(model.eligible.sum()), max_seconds=MAX_SECONDS, max_bytes=MAX_BYTES,
                     formats=EXTENSIONS, native_taxonomy=getattr(getattr(model,"explorer",None),"metadata",None), countries=COUNTRIES)
 
@@ -64,7 +64,9 @@ def create_app(factory=None):
         return await run_in_threadpool(region_context,app.state.model.explorer,ids,country)
 
     @app.post("/api/analyze")
-    async def analyze(request:Request):
+    async def analyze(request:Request, country: str = ""):
+        if country and country not in COUNTRIES:
+            raise HTTPException(400,"Unsupported country context.")
         if request.headers.get("content-type","").split(";")[0].lower() != "multipart/form-data":
             raise HTTPException(415,"Use a multipart file upload.")
         try:
@@ -101,7 +103,15 @@ def create_app(factory=None):
                     raise HTTPException(415,"Use one of the supported audio or video formats.")
                 try:
                     method = (app.state.model.analyze_with_playback if request.headers.get("x-audio-preview") == "wav" else app.state.model.analyze)
-                    return await run_in_threadpool(method,upload.file)
+                    result = await run_in_threadpool(method,upload.file)
+                    if country and result.get("unified"):
+                        indices = list(dict.fromkeys(s["native_index"] for s in result["unified"]["candidates"] if s.get("native_index") is not None))[:12]
+                        if indices:
+                            context = await run_in_threadpool(region_context,app.state.model.explorer,indices,country)
+                            result["unified"]["geography"] = context
+                        else:
+                            result["unified"]["geography"] = dict(country=country,country_name=COUNTRIES[country],results=[],disclosure="No native candidates available for occurrence lookup.")
+                    return result
                 except InvalidAudio as exc:
                     raise HTTPException(422,str(exc)) from exc
 

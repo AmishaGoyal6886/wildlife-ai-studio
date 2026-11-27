@@ -9,6 +9,9 @@ export type Species = {
   alert_eligible?: boolean;
 };
 export type NativeWindow = {candidates: Species[]; sound_events: Species[]; uncertainty: {focal_margin:number; native_margin:number|null; native_focal_disagreement:boolean; standardized_embedding_rms:number}};
+export type UnifiedCandidate = Species & {reliability:string; review_required:boolean; evidence:string[]; sources:string[]; native_index?:number; first_window:number; window_indices:number[]; intervals:{start:number;end:number}[]; alert_intervals?:{start:number;end:number}[]; support_windows?:number; total_windows?:number};
+export type UnifiedWindow = {primary:UnifiedCandidate|null;abstained:boolean;reason:string;sound_context:string|null;historically_supported_alerts:UnifiedCandidate[];candidates:UnifiedCandidate[]};
+export type UnifiedResult = UnifiedWindow & {policy_version:string;decision_coverage:number;windows:UnifiedWindow[];geography?:{country_name:string;disclosure:string;results:{id:string;status:string;source?:string}[]}};
 export type Activity = {
   start: number;
   end: number;
@@ -29,6 +32,7 @@ export type Result = {
   spectrogram: string;
   soundscape_classes?: Species[];
   exploration?: {candidates: Species[]; status:string; score_type:string; aggregation:string};
+  unified?: UnifiedResult;
 };
 export type Info = {
   model_version?: string;
@@ -128,6 +132,11 @@ export function csv(result: Result) {
       );
     }
   }
+  for (const [i,u] of (result.unified?.windows ?? []).entries()) {
+    const w=result.windows[i];
+    rows.push([result.model_version,w.start,w.end,"unified_primary",u.primary?.id??"",u.primary?.common??"",u.primary?.scientific??"","decision",u.primary?.reliability??"abstained"]);
+    for(const s of u.candidates) rows.push([result.model_version,w.start,w.end,"unified_candidate",s.id,s.common??"",s.scientific??"","evidence_status",s.reliability+(s.review_required?";review_required":"")]);
+  }
   return rows
     .map((row) =>
       row.map((v) => '"' + String(v).replaceAll('"', '""') + '"').join(","),
@@ -146,7 +155,7 @@ export function download(result: Result, format: "json" | "csv") {
               percentile: "reference_percentile",
               native_score: "uncalibrated raw native logit; exploratory, not a validated alert or probability",
             },
-            country_filter: "Exports retain unrestricted predictions; optional country filter affects display only.",
+            country_context: "Occurrence context never changes model scores or turns missing records into species absence.",
             time_unit: "seconds",
           },
           null,

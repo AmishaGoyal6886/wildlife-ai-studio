@@ -8,6 +8,7 @@ import os
 import subprocess
 from .media import decode_media
 from .exploration import NativeExplorer
+from .unified import UnifiedDecision
 from pathlib import Path
 
 import joblib
@@ -147,6 +148,7 @@ class Recognizer:
         self.explorer.verify_mapping(self.focal.mapping, [x["scientific"] for x in self.focal_labels])
         covered = self.sed["native_covered"]
         self.explorer.verify_mapping(self.sed["native_index"][covered], [x["scientific"] for x, ok in zip(self.labels, covered) if ok])
+        self.unifier = UnifiedDecision([s["scientific"] for s in self.focal_labels], [s["scientific"] for s in self.explorer.entries if s["scientific"]])
 
     def analyze(self, file):
         return self.analyze_wave(decode(file))
@@ -198,6 +200,7 @@ class Recognizer:
         primary = record[0] if any(valid) and record[0]["score"] >= .5 else None
         waveform, image = graphics(wave)
         return dict(model_version=VERSION,duration=duration,primary=primary,recording_alternatives=record,
+                    unified=self.unifier.apply(windows),
                     exploration=self.explorer.summary(windows),
                     species_present=[self.labels[j] for j in np.flatnonzero(alerts.any(axis=0))], windows=windows,
                     waveform=waveform,spectrogram=image,soundscape_classes=self.labels,

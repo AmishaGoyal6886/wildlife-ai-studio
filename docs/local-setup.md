@@ -1,6 +1,6 @@
 # Local setup
 
-From the extracted v1.1.0 release, with Docker, Python 3.11+ and authenticated Kaggle CLI 2.2.5:
+From the extracted v1.2.0 release, with Docker, Python 3.11+ and authenticated Kaggle CLI 2.2.5:
 
     python tools/prepare.py
     docker compose up --build

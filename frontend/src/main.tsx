@@ -10,7 +10,8 @@ import {
   name,
 } from "./types";
 import "./style.css";
-import { Coverage, Exploration, ExplorationWindow } from "./Exploration";
+import { Coverage, ExplorationWindow } from "./Exploration";
+import { UnifiedOverview, UnifiedWindowDetail } from "./Unified";
 
 type IconName =
   | "logo"
@@ -192,7 +193,7 @@ function Information({ info }: { info: Info }) {
           measures the probability that a species is present.
         </p>
       </section>
-      <section className="card"><h2>Broad exploration</h2><p>14,795 native Perch outputs: 14,593 species-name labels, four complexes/hybrids and 198 sound events. Names are from the pinned native taxonomy; current accepted taxonomic status has not been independently audited for every label. Broad scores are uncalibrated and do not inherit the specialized benchmarks.</p><Coverage mode="broad" info={info}/></section>
+      <section className="card"><h2>Automatic recognition and native coverage</h2><p>14,795 native Perch outputs: 14,593 species-name labels, four complexes/hybrids and 198 sound events. Names are from the pinned native taxonomy; current accepted taxonomic status has not been independently audited for every label. The automatic decision uses taxonomy membership, agreement, separate score margins, sound context and repeated evidence. It may abstain. Native scores are uncalibrated and do not inherit the specialized benchmarks.</p><Coverage mode="broad" info={info}/></section>
       <section className="card">
         <h2>Reported evaluation</h2>
         <div className="metrics">
@@ -252,7 +253,7 @@ function App() {
     [time, setTime] = useState(0),
     [selected, setSelected] = useState(0),
     [audioIssue, setAudioIssue] = useState("");
-  const [mode, setMode] = useState("broad");
+  const [country, setCountry] = useState("");
   const player = useRef<HTMLAudioElement>(null),
     stop = useRef<number | null>(null);
   useEffect(() => {
@@ -309,7 +310,7 @@ function App() {
     try {
       const data = new FormData();
       data.append("file", file);
-      const response = await fetch("/api/analyze", {
+      const response = await fetch("/api/analyze" + (country ? "?country="+encodeURIComponent(country) : ""), {
         method: "POST",
         headers: { "X-Audio-Preview": "wav" },
         body: data,
@@ -401,12 +402,9 @@ function App() {
                 <Icon id="headphones" />
                 <h2>Audio input</h2>
               </div>
-              <div className="mode-picker" role="group" aria-label="Recognition mode">
-                <button type="button" aria-pressed={mode === "broad"} onClick={()=>setMode("broad")}>Broad exploration<small>14,597 native taxa · exploratory</small></button>
-                <button type="button" aria-pressed={mode === "specialized"} onClick={()=>setMode("specialized")}>Specialized research<small>206 focal / 234 soundscape classes</small></button>
-              </div>
-              <p className="muted">{mode === "broad" ? "Explore unfamiliar wildlife without forcing it into our regional research taxonomy. Changing modes reuses the same inference." : "Regional research models with historical validation. Unfamiliar species or environments can still produce confidently wrong predictions."}</p>
-              <Coverage mode={mode} info={info}/>
+              <p className="muted">One analysis combines the full native taxonomy with our specialized models. The system withholds identification when evidence conflicts or is insufficient.</p>
+              <details className="coverage"><summary>Optional recording context</summary><label>Recording country (optional)<select aria-label="Recording country (optional)" disabled={busy} value={country} onChange={e=>setCountry(e.target.value)}><option value="">No country context</option>{Object.entries(info.countries??{}).map(([id,label])=><option value={id} key={id}>{label}</option>)}</select></label><p className="muted">Adds GBIF occurrence evidence without excluding species or increasing confidence. Only candidate names and country are queried; audio is not sent to GBIF.</p></details>
+              <Coverage mode="broad" info={info}/>
               {!file ? (
                 <div
                   className={"drop " + (drag ? "drag" : "")}
@@ -541,50 +539,7 @@ function App() {
                     ))}
                   </div>
                 </div>
-                {mode === "broad" && result.exploration && <Exploration result={result} info={info} onSelect={playWindow}/>}
-                {mode === "specialized" && <div className="twocol">
-                  <section className="card">
-                    <div className="eyebrow">COMPLETE RECORDING</div>
-                    <h2 className="species">
-                      {result.primary ? name(result.primary) : "Uncertain"}
-                    </h2>
-                    {result.primary?.scientific && (
-                      <p className="latin">{result.primary.scientific}</p>
-                    )}
-                    <p className="muted">
-                      {result.primary
-                        ? "Specialized hypothesis · model score " +
-                          result.primary.score?.toFixed(3)
-                        : "No confident primary species identification."}
-                    </p>
-                    <details>
-                      <summary>Recording rankings</summary>
-                      <SpeciesList items={result.recording_alternatives} />
-                    </details>
-                  </section>
-                  <section className="card">
-                    <div className="eyebrow">MULTI-LABEL SOUNDSCAPE</div>
-                    <h2 className="species">
-                      {result.species_present.length} threshold alerts
-                    </h2>
-                    <p className="muted">
-                      Thresholds have historical development support, not validation for arbitrary countries. Select a species to play its first flagged window.
-                    </p>
-                    <div className="chips">
-                      {result.species_present.map((s) => (
-                        <button key={s.id} type="button"
-                          title={s.scientific}
-                          aria-label={`Play first detection of ${name(s)}`}
-                          onClick={() => {
-                            const index = result.windows.findIndex(win => win.detections.some(d => d.id === s.id));
-                            if (index >= 0) void playWindow(index);
-                          }}>
-                          <span aria-hidden="true">▷</span> {name(s)}
-                        </button>
-                      ))}
-                    </div>
-                  </section>
-                </div>}
+                <UnifiedOverview result={result} onSelect={playWindow}/>
                 <section className="card">
                   <div className="sectionhead">
                     <Icon id="layers" />
@@ -603,20 +558,21 @@ function App() {
                         aria-pressed={selected === i}
                         className={
                           (selected === i ? "selected " : "") +
-                          (mode === "specialized" && a.detections.length ? "has-alert" : "")
+                          (result.unified?.windows[i]?.historically_supported_alerts.length ? "has-alert" : "")
                         }
-                        title={mode === "broad" ? "Inspect exploratory candidates" : a.detections.map(name).join(", ") || "No alerts"}
+                        title={result.unified?.windows[i]?.primary ? name(result.unified.windows[i].primary!) : "Identification withheld"}
                       >
                         <Icon id="play" size={12} />
                         <span>
                           {clock(a.start)}–{clock(a.end)}
                         </span>
-                        <b>{mode === "broad" ? "Explore" : `${a.detections.length} alerts`}</b>
+                        <b>{result.unified?.windows[i]?.primary ? "Suggested" : "Uncertain"}</b>
                       </button>
                     ))}
                   </div>
-                  {w && (mode === "broad" ? <ExplorationWindow window={w}/> : <WindowDetail window={w} />)}
+                  {result.unified?.windows[selected] && <UnifiedWindowDetail window={result.unified.windows[selected]} onSelect={playWindow}/>}
                 </section>
+                <details className="card advanced-analysis"><summary>Advanced Analysis · individual models and diagnostics</summary><p className="notice">Raw native logits, specialized ensemble scores and calibration percentiles use different scales. They are never directly compared or averaged in the automatic decision.</p><div className="twocol"><div><h3>Specialized recording rankings</h3><small>Ensemble score · not presence probability</small><SpeciesList items={result.recording_alternatives}/></div><div><h3>Native recording rankings</h3><small>Peak raw logit · uncalibrated</small><SpeciesList items={result.exploration?.candidates.slice(0,5)??[]}/></div></div>{w&&<><WindowDetail window={w}/><ExplorationWindow window={w}/></>}</details>
                 {result.spectrogram && (
                   <section className="card">
                     <div className="sectionhead">

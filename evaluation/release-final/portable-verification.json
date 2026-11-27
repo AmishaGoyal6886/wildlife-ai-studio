@@ -4,5 +4,6 @@
   "backbone_reused": "verified existing file via hardlink; no download",
   "check_only": "passed",
   "frozen_artifacts": 21,
-  "dependencies": "Final Docker build and runtime tests used pinned requirements with cached dependency layers; no claim of a fresh uncached internet install."
+  "dependencies": "Final Docker build and runtime tests used pinned requirements with cached dependency layers; no claim of a fresh uncached internet install.",
+  "linux_read_only_freeze_verification": "passed in final Docker runtime with the source mounted read-only"
 }

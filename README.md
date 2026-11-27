@@ -8,7 +8,7 @@ app_port: 7860
 ---
 # Wildlife AI Studio
 
-Upload WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4 or WEBM (up to 120 seconds and 64 MiB). For video, the first audio track is analyzed. The dominant-species head returns a primary identification or an uncertain result. An independent multilabel head can raise several species alerts in the same five-second interval. Select a timeline window to hear the corresponding audio. Export the scores and time ranges to JSON or CSV.
+Upload WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG or MPG (up to 120 seconds and 64 MiB). For video, the first audio track is analyzed. The dominant-species head returns a primary identification or an uncertain result. An independent multilabel head can raise several species alerts in the same five-second interval. Select a timeline window to hear the corresponding audio. Export the scores and time ranges to JSON or CSV.
 
 ## Launch locally
 

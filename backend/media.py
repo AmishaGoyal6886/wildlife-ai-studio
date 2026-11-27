@@ -8,8 +8,8 @@ from pathlib import Path
 
 import numpy as np
 
-EXTENSIONS = ("wav", "ogg", "flac", "mp3", "m4a", "aac", "opus", "wma", "aiff", "amr", "mp4", "webm")
-DEMUXERS = "wav,ogg,flac,mp3,mov,aac,asf,aiff,amr,matroska,webm"
+EXTENSIONS = ("wav", "ogg", "flac", "mp3", "m4a", "aac", "opus", "wma", "aiff", "amr", "mp4", "webm", "mpeg", "mpg")
+DEMUXERS = "wav,ogg,flac,mp3,mov,aac,asf,aiff,amr,matroska,webm,mpeg"
 
 
 def run_tool(args, output):

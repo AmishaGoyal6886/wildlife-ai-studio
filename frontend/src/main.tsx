@@ -272,7 +272,7 @@ function App() {
   function choose(f?: File) {
     if (!f || busy) return;
     setError("");
-    if (!/\.(wav|ogg|flac|mp3|m4a|aac|opus|wma|aiff|amr|mp4|webm)$/i.test(f.name)) {
+    if (!/\.(wav|ogg|flac|mp3|m4a|aac|opus|wma|aiff|amr|mp4|webm|mpeg|mpg)$/i.test(f.name)) {
       setError("Choose one of the supported audio or video formats.");
       return;
     }
@@ -447,7 +447,7 @@ function App() {
               )}
               <div className="actions">
                 <small className="mono">
-                  WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM <span>·</span> 2 MIN / 64 MiB
+                  WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG, MPG <span>·</span> 2 MIN / 64 MiB
                 </small>
                 <button
                   className="primary"

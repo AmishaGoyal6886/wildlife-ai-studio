@@ -10,6 +10,7 @@ import {
   name,
 } from "./types";
 import "./style.css";
+import { Coverage, Exploration, ExplorationWindow } from "./Exploration";
 
 type IconName =
   | "logo"
@@ -191,6 +192,7 @@ function Information({ info }: { info: Info }) {
           measures the probability that a species is present.
         </p>
       </section>
+      <section className="card"><h2>Broad exploration</h2><p>14,795 native Perch outputs: 14,593 species-name labels, four complexes/hybrids and 198 sound events. Names are from the pinned native taxonomy; current accepted taxonomic status has not been independently audited for every label. Broad scores are uncalibrated and do not inherit the specialized benchmarks.</p><Coverage mode="broad" info={info}/></section>
       <section className="card">
         <h2>Reported evaluation</h2>
         <div className="metrics">
@@ -250,6 +252,7 @@ function App() {
     [time, setTime] = useState(0),
     [selected, setSelected] = useState(0),
     [audioIssue, setAudioIssue] = useState("");
+  const [mode, setMode] = useState("broad");
   const player = useRef<HTMLAudioElement>(null),
     stop = useRef<number | null>(null);
   useEffect(() => {
@@ -398,6 +401,12 @@ function App() {
                 <Icon id="headphones" />
                 <h2>Audio input</h2>
               </div>
+              <div className="mode-picker" role="group" aria-label="Recognition mode">
+                <button type="button" aria-pressed={mode === "broad"} onClick={()=>setMode("broad")}>Broad exploration<small>14,597 native taxa · exploratory</small></button>
+                <button type="button" aria-pressed={mode === "specialized"} onClick={()=>setMode("specialized")}>Specialized research<small>206 focal / 234 soundscape classes</small></button>
+              </div>
+              <p className="muted">{mode === "broad" ? "Explore unfamiliar wildlife without forcing it into our regional research taxonomy. Changing modes reuses the same inference." : "Regional research models with historical validation. Unfamiliar species or environments can still produce confidently wrong predictions."}</p>
+              <Coverage mode={mode} info={info}/>
               {!file ? (
                 <div
                   className={"drop " + (drag ? "drag" : "")}
@@ -532,7 +541,8 @@ function App() {
                     ))}
                   </div>
                 </div>
-                <div className="twocol">
+                {mode === "broad" && result.exploration && <Exploration result={result} info={info} onSelect={playWindow}/>}
+                {mode === "specialized" && <div className="twocol">
                   <section className="card">
                     <div className="eyebrow">COMPLETE RECORDING</div>
                     <h2 className="species">
@@ -543,7 +553,7 @@ function App() {
                     )}
                     <p className="muted">
                       {result.primary
-                        ? "Primary species · model score " +
+                        ? "Specialized hypothesis · model score " +
                           result.primary.score?.toFixed(3)
                         : "No confident primary species identification."}
                     </p>
@@ -555,10 +565,10 @@ function App() {
                   <section className="card">
                     <div className="eyebrow">MULTI-LABEL SOUNDSCAPE</div>
                     <h2 className="species">
-                      {result.species_present.length} species alerted
+                      {result.species_present.length} threshold alerts
                     </h2>
                     <p className="muted">
-                      Select a species to play its first detected window.
+                      Thresholds have historical development support, not validation for arbitrary countries. Select a species to play its first flagged window.
                     </p>
                     <div className="chips">
                       {result.species_present.map((s) => (
@@ -574,7 +584,7 @@ function App() {
                       ))}
                     </div>
                   </section>
-                </div>
+                </div>}
                 <section className="card">
                   <div className="sectionhead">
                     <Icon id="layers" />
@@ -593,19 +603,19 @@ function App() {
                         aria-pressed={selected === i}
                         className={
                           (selected === i ? "selected " : "") +
-                          (a.detections.length ? "has-alert" : "")
+                          (mode === "specialized" && a.detections.length ? "has-alert" : "")
                         }
-                        title={a.detections.map(name).join(", ") || "No alerts"}
+                        title={mode === "broad" ? "Inspect exploratory candidates" : a.detections.map(name).join(", ") || "No alerts"}
                       >
                         <Icon id="play" size={12} />
                         <span>
                           {clock(a.start)}–{clock(a.end)}
                         </span>
-                        <b>{a.detections.length} alerts</b>
+                        <b>{mode === "broad" ? "Explore" : `${a.detections.length} alerts`}</b>
                       </button>
                     ))}
                   </div>
-                  {w && <WindowDetail window={w} />}
+                  {w && (mode === "broad" ? <ExplorationWindow window={w}/> : <WindowDetail window={w} />)}
                 </section>
                 {result.spectrogram && (
                   <section className="card">

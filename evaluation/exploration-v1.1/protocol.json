@@ -1,0 +1,312 @@
+{
+  "frozen_before_inference": true,
+  "selection": "First lexicographic file in each category, ESC-50 folds 1 development / 5 final. FSDD different speakers. No tuning on final or reported failures. Coarse categories cannot establish species accuracy. Potential Perch pretraining overlap unknown.",
+  "ood_policy": "Diagnostics only unless development provides separation with supported recordings; never calibrate on final. No rejection threshold is presumed reliable.",
+  "cases": [
+    {
+      "id": "development-chirping_birds",
+      "split": "development",
+      "category": "chirping_birds",
+      "filename": "1-100038-A-14.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-100038-A-14.wav",
+      "source_recording": "100038",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "2faa39d8e59e8f292dfbdbe72bd8a00294f9535714b3c19b39904c2c17e14675"
+    },
+    {
+      "id": "development-frog",
+      "split": "development",
+      "category": "frog",
+      "filename": "1-15689-A-4.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-15689-A-4.wav",
+      "source_recording": "15689",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "bdb124b7004b02ab8299f7d7389d15b5eb53e12002cff379d49dcdec4d8b1372"
+    },
+    {
+      "id": "development-crickets",
+      "split": "development",
+      "category": "crickets",
+      "filename": "1-57316-A-13.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-57316-A-13.wav",
+      "source_recording": "57316",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "2df85254c1ba9c2bcb8517c8d2b36caeaf60ab6197e2e3b7285680720ecd638c"
+    },
+    {
+      "id": "development-dog",
+      "split": "development",
+      "category": "dog",
+      "filename": "1-100032-A-0.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-100032-A-0.wav",
+      "source_recording": "100032",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "f40a849a2375c8c63312a73dd2dd6c74007301fcc21b4be2ece29a642831e3d8"
+    },
+    {
+      "id": "development-cat",
+      "split": "development",
+      "category": "cat",
+      "filename": "1-34094-A-5.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-34094-A-5.wav",
+      "source_recording": "34094",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "ceddf296bcdda3996d35d3f4c292c338050bcb4c5a05a96ca22a69d33e33e4de"
+    },
+    {
+      "id": "development-rain",
+      "split": "development",
+      "category": "rain",
+      "filename": "1-17367-A-10.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-17367-A-10.wav",
+      "source_recording": "17367",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "d732acd2e0c7c40405968010f49f250740c86998fc416eff2ed5330fc8c89dea"
+    },
+    {
+      "id": "development-wind",
+      "split": "development",
+      "category": "wind",
+      "filename": "1-137296-A-16.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-137296-A-16.wav",
+      "source_recording": "137296",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "73e2dd5e66dda29f76a54b53c3c8e33441d105fc35c1d231bfbd8f7a18442969"
+    },
+    {
+      "id": "development-engine",
+      "split": "development",
+      "category": "engine",
+      "filename": "1-18527-A-44.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-18527-A-44.wav",
+      "source_recording": "18527",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "83eb3e6065246fd87d1acbbe414aa5bfb7c2081a57c188713cdc017819ffc38f"
+    },
+    {
+      "id": "development-car_horn",
+      "split": "development",
+      "category": "car_horn",
+      "filename": "1-17124-A-43.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/1-17124-A-43.wav",
+      "source_recording": "17124",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "9d5e01e07a386ee36c2e73f40817d132a54d91c936eccc01414280abca5a4209"
+    },
+    {
+      "id": "final-chirping_birds",
+      "split": "final",
+      "category": "chirping_birds",
+      "filename": "5-242490-A-14.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-242490-A-14.wav",
+      "source_recording": "242490",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "101ad1a679e4de3a874bc9402d535cfdf56fa79152fac06d2913a98616eb217b"
+    },
+    {
+      "id": "final-frog",
+      "split": "final",
+      "category": "frog",
+      "filename": "5-156026-A-4.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-156026-A-4.wav",
+      "source_recording": "156026",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "ef687ba63c3d6250946a224bdb96ca9b6728b579daa64a7236e4c2acee33606a"
+    },
+    {
+      "id": "final-crickets",
+      "split": "final",
+      "category": "crickets",
+      "filename": "5-204352-A-13.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-204352-A-13.wav",
+      "source_recording": "204352",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "e85d36d6ed59b76c774a019ee2e74ca234aedd1cd70d7566ec20d74855d6b3ce"
+    },
+    {
+      "id": "final-dog",
+      "split": "final",
+      "category": "dog",
+      "filename": "5-203128-A-0.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-203128-A-0.wav",
+      "source_recording": "203128",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "435e476d5d429aa1cc51c23c9b5e5f8f472faf022846996ade18a457621d0552"
+    },
+    {
+      "id": "final-cat",
+      "split": "final",
+      "category": "cat",
+      "filename": "5-169983-A-5.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-169983-A-5.wav",
+      "source_recording": "169983",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "a473f44b79e20f2797d6e69a87c1a97472083b46a0632e65aec1201992c123b8"
+    },
+    {
+      "id": "final-rain",
+      "split": "final",
+      "category": "rain",
+      "filename": "5-181766-A-10.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-181766-A-10.wav",
+      "source_recording": "181766",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "608fcc0bef32512e2a984c7d3d2cac8ea161f6337ec0056850a6d34f07f8db35"
+    },
+    {
+      "id": "final-wind",
+      "split": "final",
+      "category": "wind",
+      "filename": "5-117773-A-16.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-117773-A-16.wav",
+      "source_recording": "117773",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "d14a14512b9d39a4be54b218136bf188336f7798a193fd20623e4fdafa5fdf18"
+    },
+    {
+      "id": "final-engine",
+      "split": "final",
+      "category": "engine",
+      "filename": "5-209992-A-44.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-209992-A-44.wav",
+      "source_recording": "209992",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "502bb337b61dfa4080eb22b9098a2b38f975c1544933187f530a5552eb7bd32d"
+    },
+    {
+      "id": "final-car_horn",
+      "split": "final",
+      "category": "car_horn",
+      "filename": "5-179860-A-43.wav",
+      "source": "https://raw.githubusercontent.com/karolpiczak/ESC-50/master/audio/5-179860-A-43.wav",
+      "source_recording": "179860",
+      "license": "CC BY-NC 3.0 (ESC-50); source attribution via original Freesound ID",
+      "species_truth": null,
+      "sha256": "9be96b2f8cd6a81053fea7e8be03a5936070490ce3b193b47936140536c0a3c2"
+    },
+    {
+      "id": "development-speech",
+      "split": "development",
+      "category": "speech",
+      "filename": "0_jackson_0.wav",
+      "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/0_jackson_0.wav",
+      "source_recording": "FSDD-jackson",
+      "license": "CC BY-SA 4.0",
+      "species_truth": null,
+      "sha256": "eea86018ce1730baaf7f5dd6ec88c1f727dd90203521a9115b489310a248ea05"
+    },
+    {
+      "id": "final-speech",
+      "split": "final",
+      "category": "speech",
+      "filename": "0_theo_0.wav",
+      "source": "https://raw.githubusercontent.com/Jakobovski/free-spoken-digit-dataset/master/recordings/0_theo_0.wav",
+      "source_recording": "FSDD-theo",
+      "license": "CC BY-SA 4.0",
+      "species_truth": null,
+      "sha256": "d5833196a91e5da8703a8afe1f944cbf0d0bae55e5af6a4eb7e92e62070bf280"
+    },
+    {
+      "id": "final-Passer-domesticus",
+      "split": "final",
+      "category": "named_species",
+      "filename": "Passer_domesticus.ogg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Passer_domesticus.ogg",
+      "source_recording": "Passer_domesticus.ogg",
+      "license": "Public domain",
+      "author": "Oona Raisanen (Mysid)",
+      "species_truth": [
+        "Passer domesticus"
+      ],
+      "attribution": "https://commons.wikimedia.org/wiki/File:Passer_domesticus.ogg",
+      "sha256": "d15e63356b66acce17704625183e4019e7262c8a755396dad30a6e0bb1baf42e"
+    },
+    {
+      "id": "final-Turdus-merula",
+      "split": "final",
+      "category": "named_species",
+      "filename": "Turdus_merula_2.ogg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Turdus_merula_2.ogg",
+      "source_recording": "Turdus_merula_2.ogg",
+      "license": "Public domain",
+      "author": "Oona Raisanen (Mysid)",
+      "species_truth": [
+        "Turdus merula"
+      ],
+      "attribution": "https://commons.wikimedia.org/wiki/File:Turdus_merula_2.ogg",
+      "sha256": "2e713300a07d50b9cad26bb0f7b5d5bdce148ab062b56922ee3dd95fab54ec9f"
+    },
+    {
+      "id": "development-mixture",
+      "split": "development",
+      "category": "synthetic_overlap",
+      "filename": "development-mixture.wav",
+      "source": "Deterministic 0.45x sum of same-split ESC-50 chirping_birds and crickets/frog",
+      "source_recording": "same-split derivative; not independent",
+      "license": "CC BY-NC 3.0",
+      "species_truth": null,
+      "sha256": "cf163b692f5098d945f5704bd4b0224ea0a0d656ac4b58dd679fb9323738a1f7"
+    },
+    {
+      "id": "final-mixture",
+      "split": "final",
+      "category": "synthetic_overlap",
+      "filename": "final-mixture.wav",
+      "source": "Deterministic 0.45x sum of same-split ESC-50 chirping_birds and crickets/frog",
+      "source_recording": "same-split derivative; not independent",
+      "license": "CC BY-NC 3.0",
+      "species_truth": null,
+      "sha256": "16037e0b8f82b8d4792bd6d74203b0accd41fe6bca0a05347f2f6c9ea8cc978b"
+    },
+    {
+      "id": "final-silence",
+      "split": "final",
+      "category": "silence",
+      "filename": "final-silence.wav",
+      "source": "Synthetic digital silence",
+      "source_recording": "synthetic",
+      "license": "CC0",
+      "species_truth": [],
+      "sha256": "957ef2634fa5473472144eaa0333d7a170af869367865690fb6032c70e89ce38"
+    },
+    {
+      "id": "regression-single-species.wav",
+      "split": "regression",
+      "category": "existing_development",
+      "filename": "single-species.wav",
+      "source": "Existing private project development fixtures",
+      "source_recording": "single-species.wav",
+      "license": "Private; do not redistribute",
+      "species_truth": null,
+      "sha256": "a20945e01547815a0b88cc48423ce09885d99a1e9ab7a68a30793413cc04aa7f"
+    },
+    {
+      "id": "regression-overlapping-species.wav",
+      "split": "regression",
+      "category": "existing_development",
+      "filename": "overlapping-species.wav",
+      "source": "Existing private project development fixtures",
+      "source_recording": "overlapping-species.wav",
+      "license": "Private; do not redistribute",
+      "species_truth": null,
+      "sha256": "a6a0b6bea5ddd0ff59ccafc4d72f371f5e159a0e3977759e3536079d980b53dc"
+    }
+  ]
+}

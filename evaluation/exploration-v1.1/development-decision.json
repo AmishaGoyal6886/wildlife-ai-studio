@@ -1,0 +1,7 @@
+{
+ "decision": "No OOD rejection rule promoted; preserve all thresholds.",
+ "reason": "Embedding deviation on non-wildlife (0.838-0.963) is lower than the supported development clips (1.081-1.221), and disagreement also flags the correct Guyalna cuta development example. Margins and environmental events show potential but 2 known supported development clips cannot validate general rejection.",
+ "native_score_representation": "Raw logits preserve exact ranking and avoid sigmoid saturation. This is a numerical/UI correction, not threshold selection.",
+ "final_split_seen": false,
+ "reported_failure_examples_used_for_tuning": false
+}

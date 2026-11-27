@@ -6,13 +6,16 @@ flowchart LR
   B -->|multipart request| C[FastAPI single-job worker]
   C --> D[Bounded decode to mono 32 kHz]
   D --> E[Persistent Perch V2 ONNX]
+  E --> N[Native logits: 14,597 taxa + 198 sound events]
+  N --> O[Exploratory ranks, peak windows, descriptive uncertainty]
+  O --> M
   E --> F[Five-second focal windows]
   F --> G[Probe + ResMLP-SE heads]
   G --> H[Ranked species and recording summary]
   E --> I[Overlapping soundscape windows]
   I --> J[Native Perch mapping + ridge SED]
   J --> K[Per-class empirical calibration]
-  K --> L[15 production alerts + 219 exploratory scores]
+  K --> L[15 threshold-enabled alerts + 219 exploratory scores]
   H --> M[Timeline, spectrogram, exports]
   L --> M
 ```
@@ -28,3 +31,7 @@ The focal head scores independent five-second windows and presents a recording-l
 Audio remains in the request worker's temporary storage. Responses carry `Cache-Control: private, no-store`; there is no result retrieval endpoint or server-side recording library. The browser keeps the selected recording and results until the user clears them or closes the page. The Docker Compose port binds to loopback for local use.
 
 The frontend does not infer soundscape alerts from focal predictions. It renders the independent multi-label output, focal alternatives, waveform, spectrogram and aligned five-second windows separately.
+
+## Broad native exploration
+
+The v1.1 native branch reuses the full-window logits; it performs no additional backbone inference. Optional GBIF context is queried only after user selection and filters display without changing model output. See [mapping, evidence and limitations](broad-exploration-v1.1.md).

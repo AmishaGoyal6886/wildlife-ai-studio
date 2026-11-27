@@ -1,0 +1,44 @@
+{
+  "origin": "http://127.0.0.1:7862",
+  "taxonomy_search": true,
+  "cases": [
+    {
+      "id": "external",
+      "windows": 5,
+      "native_top": "Turdus merula",
+      "threshold_alerts": 0,
+      "mode_switch_reinference": false,
+      "playback": true,
+      "spectrogram": true
+    },
+    {
+      "id": "overlap",
+      "windows": 1,
+      "native_top": "Scinax nasicus",
+      "threshold_alerts": 4,
+      "mode_switch_reinference": false,
+      "playback": true,
+      "spectrogram": true
+    },
+    {
+      "id": "silence",
+      "windows": 1,
+      "native_top": null,
+      "threshold_alerts": 0,
+      "mode_switch_reinference": false,
+      "playback": true,
+      "spectrogram": true
+    },
+    {
+      "id": "mp3",
+      "windows": 1,
+      "native_top": "Neotibicen lyricen",
+      "threshold_alerts": 0,
+      "mode_switch_reinference": false,
+      "playback": true,
+      "spectrogram": true
+    }
+  ],
+  "errors": [],
+  "country_disclosure": "16/20 ranked candidates have recorded occurrences in France. Filtering is a display aid, not a range restriction. No records does not mean absence; introduced/captive records may be included. Scores and exports remain unrestricted."
+}

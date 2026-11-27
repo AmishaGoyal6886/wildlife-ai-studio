@@ -7,6 +7,7 @@ import json
 import os
 import subprocess
 from .media import decode_media
+from .exploration import NativeExplorer
 from pathlib import Path
 
 import joblib
@@ -142,6 +143,10 @@ class Recognizer:
         self.labels = [dict(**self.names[str(k)], alert_eligible=bool(ok)) for k,ok in zip(self.sed["classes"], self.eligible, strict=True)]
         if len(self.focal_labels) != 206 or len(self.labels) != 234:
             raise RuntimeError("Incompatible model taxonomy.")
+        self.explorer = NativeExplorer()
+        self.explorer.verify_mapping(self.focal.mapping, [x["scientific"] for x in self.focal_labels])
+        covered = self.sed["native_covered"]
+        self.explorer.verify_mapping(self.sed["native_index"][covered], [x["scientific"] for x, ok in zip(self.labels, covered) if ok])
 
     def analyze(self, file):
         return self.analyze_wave(decode(file))
@@ -157,7 +162,7 @@ class Recognizer:
     def analyze_wave(self, wave):
         starts = np.arange(0, len(wave), WINDOW)/RATE
         duration = len(wave)/RATE
-        probs, features, native, valid = [], [], [], []
+        probs, features, native, valid, exploration = [], [], [], [], []
         covered = self.sed["native_covered"]
         for offset in range(0, len(wave), WINDOW):
             chunk = wave[offset:offset+WINDOW]
@@ -171,6 +176,7 @@ class Recognizer:
                 emb, logits = self.engine.run(["embedding","label"],{self.input_name:inputs[i:i+self.batch]})
                 rows.extend(zip(emb,logits))
             probs.append(self.focal.classify_features(*rows[0]))
+            exploration.append(self.explorer.window(*rows[0], probs[-1], self.focal_labels, self.focal.transform, valid[-1]))
             features.append([r[0].ravel() for r in rows[1:]])
             pair = np.zeros((2,len(covered)))
             for i, (_, logits) in enumerate(rows[1:]):
@@ -186,11 +192,13 @@ class Recognizer:
         for i, t in enumerate(starts):
             windows.append(dict(start=float(t),end=min(t+5,duration),focal=top(probs[i],self.focal_labels,"score"),
                                 detections=[dict(**self.labels[j], percentile=float(ranks[i,j])) for j in np.flatnonzero(alerts[i])],
-                                soundscape_alternatives=top(ranks[i],self.labels,"percentile"),soundscape_scores=ranks[i].tolist()))
+                                soundscape_alternatives=top(ranks[i],self.labels,"percentile"),soundscape_scores=ranks[i].tolist(),
+                                exploration=exploration[i]))
         record = top(np.mean(probs,axis=0), self.focal_labels,"score")
         primary = record[0] if any(valid) and record[0]["score"] >= .5 else None
         waveform, image = graphics(wave)
         return dict(model_version=VERSION,duration=duration,primary=primary,recording_alternatives=record,
+                    exploration=self.explorer.summary(windows),
                     species_present=[self.labels[j] for j in np.flatnonzero(alerts.any(axis=0))], windows=windows,
                     waveform=waveform,spectrogram=image,soundscape_classes=self.labels,
                     score_types={"focal":"ensemble score","soundscape":"calibration reference percentile (0–1)"})

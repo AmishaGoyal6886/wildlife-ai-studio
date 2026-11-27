@@ -1,0 +1,33 @@
+{
+  "release": "1.1.0",
+  "models_or_thresholds_changed": false,
+  "new_backbone_passes": 0,
+  "regression_specialized_outputs_exact_match": true,
+  "native_mapping": {
+    "ordered_sources_equal": true,
+    "total_outputs": 14795,
+    "named_taxa": 14597,
+    "species_name_labels": 14593,
+    "complexes_hybrids": 4,
+    "sound_events": 198,
+    "focal_matches": 202,
+    "soundscape_matches": 203,
+    "pavo_cristatus_index": 9791
+  },
+  "external": {
+    "development_records": 10,
+    "development_synthetic_mixtures": 1,
+    "final_records": 12,
+    "final_synthetic_mixtures": 1,
+    "final_silence": 1,
+    "named_species_recordings": 2,
+    "named_species_windows": 8,
+    "specialized_top1_matches": 3,
+    "native_top1_matches": 8,
+    "non_wildlife_final_records": 5,
+    "non_wildlife_specialized_alert_recordings": 0,
+    "non_wildlife_native_candidate_recordings": 5
+  },
+  "ood_rejection_promoted": false,
+  "limitation": "Tiny convenience probes, not a population accuracy estimate. Perch pretraining overlap cannot be excluded. Exact user-reported failure audio was not available."
+}

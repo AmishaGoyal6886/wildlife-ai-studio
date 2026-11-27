@@ -11,6 +11,7 @@ from starlette.staticfiles import StaticFiles
 from threadpoolctl import threadpool_limits
 
 from .media import EXTENSIONS
+from .exploration import COUNTRIES, region_context
 from .infer import InvalidAudio, MAX_BYTES, MAX_SECONDS, Recognizer, VERSION
 
 
@@ -37,9 +38,30 @@ def create_app(factory=None):
     @app.get("/api/info")
     def info():
         model = app.state.model
-        return dict(release="1.0.3",model_version=VERSION, focal_classes=len(model.focal_labels), soundscape_classes=len(model.labels),
+        return dict(release="1.1.0",model_version=VERSION, focal_classes=len(model.focal_labels), soundscape_classes=len(model.labels),
                     alert_classes=int(model.eligible.sum()), max_seconds=MAX_SECONDS, max_bytes=MAX_BYTES,
-                    formats=EXTENSIONS)
+                    formats=EXTENSIONS, native_taxonomy=getattr(getattr(model,"explorer",None),"metadata",None), countries=COUNTRIES)
+
+    @app.get("/api/species")
+    def species(q: str = "", mode: str = "broad"):
+        if len(q) > 100 or mode not in {"broad", "specialized"}:
+            raise HTTPException(400,"Invalid species search.")
+        if mode == "broad":
+            return app.state.model.explorer.search(q, mode)
+        matches = [s for s in app.state.model.labels if q.casefold() in (s["common"]+" "+s["scientific"]).casefold()]
+        return dict(total=len(matches), results=matches[:50], mode=mode)
+
+    @app.get("/api/region")
+    async def region(country: str, indices: str):
+        try:
+            ids = list(dict.fromkeys(int(x) for x in indices.split(",")))
+            if country not in COUNTRIES or not 1 <= len(ids) <= 20:
+                raise ValueError()
+            if any(i < 0 or i >= 14795 or app.state.model.explorer.entries[i]["kind"] == "sound_event" for i in ids):
+                raise ValueError()
+        except ValueError:
+            raise HTTPException(400,"Choose a supported country and up to 20 native taxa.")
+        return await run_in_threadpool(region_context,app.state.model.explorer,ids,country)
 
     @app.post("/api/analyze")
     async def analyze(request:Request):

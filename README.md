@@ -10,11 +10,17 @@ app_port: 7860
 
 ![Wildlife AI Studio, a toucan over a forest canopy and an animated five-second waveform](docs/showcase/forest.svg)
 
-**Listen for one species or several at once.** Upload a field recording, inspect the strongest focal prediction, then click a species to hear the first five-second window that triggered its alert. A recording can have an uncertain primary identification and several confident soundscape alerts.
+**Explore wildlife audio, with uncertainty in view.** Choose broad native Perch exploration or the preserved specialized research models. Inspect ranked candidates, sound context and a five-second activity timeline. Broad candidates are hypotheses, not validated detections; unfamiliar species can still fool both modes.
 
-[**Watch the recorded demo**](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/dashboard.mp4) · [Temporary HTTPS dashboard](https://hunt-cabinet-roads-incomplete.trycloudflare.com) · [Download v1.0.3](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.0.3)
+[**Watch the recorded demo**](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/dashboard.mp4) · [Temporary HTTPS dashboard](https://hunt-cabinet-roads-incomplete.trycloudflare.com) · [Download v1.1.0](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.1.0)
 
 ![Python](https://img.shields.io/badge/Python-3.12-214a38) ![Perch](https://img.shields.io/badge/Perch-V2-49644c) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-CPU-334c44) ![FastAPI](https://img.shields.io/badge/FastAPI-inference-36715f) ![React](https://img.shields.io/badge/React-TypeScript-405a52) ![Docker](https://img.shields.io/badge/Docker-Linux-6a6247)
+
+## Native exploration in v1.1.0
+
+**14,597 named taxa + 198 sound events**, with verified index mappings, species search, per-window candidates, uncertainty diagnostics and optional GBIF country-occurrence context. The native branch reuses existing Perch outputs, and changing modes does not rerun inference. Native logits are not probabilities. Country filtering is disclosed and reversible.
+
+Two external named-species probes produced 8/8 matching native window top candidates versus 3/8 specialized top predictions; these are eight correlated windows from two recordings, not a general accuracy estimate. Animal candidates still appeared on speech, traffic and weather. No OOD rejection rule was validated or enabled. The historical models, thresholds and metrics are unchanged. [Evaluation, before/after results and limitations](docs/broad-exploration-v1.1.md) · [v1.0.2 rollback](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.0.2).
 
 ## From recording to result
 
@@ -51,6 +57,8 @@ The 206-class focal head ranks the dominant species. The soundscape head scores 
 flowchart TD
     Audio["Audio or video upload"] --> Decode["FastAPI · bounded decode · mono 32 kHz"]
     Decode --> Perch["Perch V2 ONNX · persistent CPU worker"]
+    Perch --> Native["14,795 native outputs · exploratory taxa + sound context"]
+    Native --> UI
     Perch --> Focal["Five-second features · probes + neural heads"]
     Perch --> Scape["Overlapping views · native Perch scores + ridge SED"]
     Focal --> Top["206 focal classes · window and recording rankings"]
@@ -75,7 +83,7 @@ flowchart TD
 
 ## Quick start
 
-Extract the [private portable release](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.0.3). With Docker, Python 3.11+ and authenticated Kaggle CLI available, run these commands from the extracted directory:
+Extract the [private portable release](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.1.0). With Docker, Python 3.11+ and authenticated Kaggle CLI available, run these commands from the extracted directory:
 
 ```sh
 python tools/prepare.py

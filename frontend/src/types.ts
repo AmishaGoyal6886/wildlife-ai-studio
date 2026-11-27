@@ -4,7 +4,11 @@ export type Species = {
   scientific?: string;
   score?: number;
   percentile?: number;
+  index?: number;
+  peak_window?: number;
+  alert_eligible?: boolean;
 };
+export type NativeWindow = {candidates: Species[]; sound_events: Species[]; uncertainty: {focal_margin:number; native_margin:number|null; native_focal_disagreement:boolean; standardized_embedding_rms:number}};
 export type Activity = {
   start: number;
   end: number;
@@ -12,6 +16,7 @@ export type Activity = {
   detections: Species[];
   soundscape_scores?: number[];
   soundscape_alternatives?: Species[];
+  exploration?: NativeWindow;
 };
 export type Result = {
   duration: number;
@@ -23,12 +28,15 @@ export type Result = {
   waveform: number[];
   spectrogram: string;
   soundscape_classes?: Species[];
+  exploration?: {candidates: Species[]; status:string; score_type:string; aggregation:string};
 };
 export type Info = {
   model_version?: string;
   alert_classes?: number;
   focal_classes?: number;
   soundscape_classes?: number;
+  native_taxonomy?: {taxon_count:number};
+  countries?: Record<string,string>;
 };
 export const name = (sp: Species) => sp.common || sp.scientific || sp.id;
 export function clock(s: number) {
@@ -64,7 +72,7 @@ export function csv(result: Result) {
     end: number,
     scope: string,
     species: Species[],
-    type: "model_score" | "reference_percentile",
+    type: "model_score" | "reference_percentile" | "native_logit_uncalibrated",
   ) {
     for (const s of species)
       rows.push([
@@ -76,7 +84,7 @@ export function csv(result: Result) {
         s.common || "",
         s.scientific || "",
         type,
-        type === "model_score" ? (s.score ?? "") : (s.percentile ?? ""),
+        type !== "reference_percentile" ? (s.score ?? "") : (s.percentile ?? ""),
       ]);
   }
   add(
@@ -94,6 +102,8 @@ export function csv(result: Result) {
     "model_score",
   );
   for (const w of result.windows) {
+    add(w.start, w.end, "native_exploratory_not_alert", w.exploration?.candidates ?? [], "native_logit_uncalibrated");
+    add(w.start, w.end, "native_sound_event", w.exploration?.sound_events ?? [], "native_logit_uncalibrated");
     add(w.start, w.end, "independent_window", w.focal, "model_score");
     add(
       w.start,
@@ -134,7 +144,9 @@ export function download(result: Result, format: "json" | "csv") {
             score_types: {
               score: "model_score",
               percentile: "reference_percentile",
+              native_score: "uncalibrated raw native logit; exploratory, not a validated alert or probability",
             },
+            country_filter: "Exports retain unrestricted predictions; optional country filter affects display only.",
             time_unit: "seconds",
           },
           null,

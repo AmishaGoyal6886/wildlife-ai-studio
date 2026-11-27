@@ -28,6 +28,8 @@ The final **43-case HTTPS browser stress test** passed its software checks, but 
 
 The taxonomy remains **14,597 named taxa + 198 sound events**, with verified output indices and searchable names. Historical specialist benchmarks below remain unchanged and do not measure the unified abstention policy. [Native taxonomy details](docs/broad-exploration-v1.1.md).
 
+Search by English or scientific name. The dashboard shows the English name first, with the scientific name underneath. Its offline cache covers **13,319 of 14,597 native taxa** and **232 of 234 specialist classes**. The remaining entries display their scientific names. [Taxonomy sources and reproducible lookup](docs/species-names.md).
+
 ## Current unified demonstration
 
 [![Actual v1.2.0 upload, automatic identification, simultaneous historical alerts and uncertainty](docs/showcase/unified-demo.webp)](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/unified-v1.2.mp4)

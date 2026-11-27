@@ -13,12 +13,19 @@ from threadpoolctl import threadpool_limits
 from .media import EXTENSIONS
 from .exploration import COUNTRIES, region_context
 from .infer import InvalidAudio, MAX_BYTES, MAX_SECONDS, Recognizer, VERSION
+from .species_names import apply_display_names
+
+
+def load_dashboard_model():
+    model = Recognizer(os.getenv("MODEL_DIR", "/app/model"), os.getenv("PERCH_ONNX", "/app/perch/perch_v2.onnx"))
+    apply_display_names(model)
+    return model
 
 
 def create_app(factory=None):
     @asynccontextmanager
     async def lifespan(app):
-        load = factory or (lambda: Recognizer(os.getenv("MODEL_DIR","/app/model"),os.getenv("PERCH_ONNX","/app/perch/perch_v2.onnx")))
+        load = factory or load_dashboard_model
         with threadpool_limits(limits=int(os.getenv("INFERENCE_THREADS","2")),user_api="blas"):
             app.state.model = await run_in_threadpool(load)
             app.state.busy = asyncio.Lock()

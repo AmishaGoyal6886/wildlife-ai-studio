@@ -10,6 +10,7 @@ import {
   name,
 } from "./types";
 import "./style.css";
+import { SpeciesName } from "./SpeciesName";
 import { Coverage, ExplorationWindow } from "./Exploration";
 import { UnifiedOverview, UnifiedWindowDetail } from "./Unified";
 
@@ -122,8 +123,7 @@ function SpeciesList({
         <li key={s.id}>
           <span className="rank">{String(i + 1).padStart(2, "0")}</span>
           <span className="min-w-0">
-            <b>{name(s)}</b>
-            {s.scientific && s.scientific !== name(s) && <i>{s.scientific}</i>}
+            <SpeciesName species={s}/>
           </span>
           <strong>
             {rank
@@ -565,7 +565,9 @@ function App() {
                     Select a five-second window to listen and explore.
                   </p>
                   <div className="timeline">
-                    {result.windows.map((a, i) => (
+                    {result.windows.map((a, i) => {
+                      const primary = result.unified?.windows[i]?.primary;
+                      return (
                       <button
                         onClick={() => playWindow(i)}
                         key={a.start}
@@ -574,15 +576,15 @@ function App() {
                           (selected === i ? "selected " : "") +
                           (result.unified?.windows[i]?.historically_supported_alerts.length ? "has-alert" : "")
                         }
-                        title={result.unified?.windows[i]?.primary ? name(result.unified.windows[i].primary!) : "Identification withheld"}
+                        title={primary ? `Suggested · ${name(primary)}` : "Identification withheld"}
                       >
                         <Icon id="play" size={12} />
                         <span>
                           {clock(a.start)}–{clock(a.end)}
                         </span>
-                        <b>{result.unified?.windows[i]?.primary ? "Suggested" : "Uncertain"}</b>
+                        {primary ? <SpeciesName species={primary}/> : <b>Uncertain</b>}
                       </button>
-                    ))}
+                    );})}
                   </div>
                   {result.unified?.windows[selected] && <UnifiedWindowDetail window={result.unified.windows[selected]} onSelect={playWindow}/>}
                 </section>

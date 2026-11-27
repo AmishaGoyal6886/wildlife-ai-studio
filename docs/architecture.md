@@ -1,0 +1,30 @@
+# Wildlife AI V3 architecture
+
+```mermaid
+flowchart LR
+  A[WAV / OGG / FLAC upload] --> B[React dashboard]
+  B -->|multipart request| C[FastAPI single-job worker]
+  C --> D[Bounded decode to mono 32 kHz]
+  D --> E[Persistent Perch V2 ONNX]
+  E --> F[Five-second focal windows]
+  F --> G[Probe + ResMLP-SE heads]
+  G --> H[Ranked species and recording summary]
+  E --> I[Overlapping soundscape windows]
+  I --> J[Native Perch mapping + ridge SED]
+  J --> K[Per-class empirical calibration]
+  K --> L[15 production alerts + 219 exploratory scores]
+  H --> M[Timeline, spectrogram, exports]
+  L --> M
+```
+
+## Inference path
+
+The API accepts one audio file up to 120 seconds and 64 MiB. The upload is parsed once, bounded, decoded once, resampled to the evaluated 32 kHz mono representation, and released after processing. A persistent worker runs the frozen Perch V2 ONNX backbone and both existing task heads. Only one recording runs at a time; concurrent requests receive HTTP 429.
+
+The focal head scores independent five-second windows and presents a recording-level summary separately. The soundscape head produces a 234-class score vector for each overlapping window. Its calibrated values are empirical per-class percentiles, not probabilities. Only the existing 15 supported classes can produce production alerts. The other 219 scores remain exploratory. Timeline ranges are five-second window activity estimates, not verified call boundaries.
+
+## Data flow and privacy
+
+Audio remains in the request worker's temporary storage. Responses carry `Cache-Control: private, no-store`; there is no result retrieval endpoint or server-side recording library. The browser keeps the selected recording and results until the user clears them or closes the page. The Docker Compose port binds to loopback for local use.
+
+The frontend does not infer soundscape alerts from focal predictions. It renders the independent multi-label output, focal alternatives, waveform, spectrogram and aligned five-second windows separately.

@@ -1,0 +1,9 @@
+{
+  "id": "wildlife-threshold-replay-v1",
+  "partition": "Order recording IDs by SHA256 of id prefixed with wildlife-threshold-replay-v1/. First 28 fit, next 8 calibration, next 16 threshold development, final 14 assessment. Exact duplicate feature views across partitions invalidate the replay.",
+  "classifier": "Replay the existing fixed Phase 3 Ridge(alpha=1000), standardization, native fusion, temporal smoothing and per-class calibration. Use no labels outside fit to train it. The historical architecture has seen the corpus during earlier evaluation.",
+  "before": "Replay historical threshold rule on development only. Minimum 2 positive recordings and 2 alert windows, precision >=0.5, first eligible threshold among 0.95, 0.975, 0.99, 1.0.",
+  "after": "Minimum 3 positive recordings and 3 recordings without any positive label for that species on development. Require >=5 alert windows, true alerts in >=2 distinct recordings, and window precision >=0.80. Among attained percentile thresholds >=0.50 maximize TP, then precision, then threshold.",
+  "assessment": "Freeze both policies before accessing evaluation outcomes. Report all 234 classes, micro metrics, counts and cluster-bootstrap percentile intervals (2000 resamples, seed 20261127, excluding undefined replicates). Empty denominators are undefined. No-alert rate is a window-level abstention measure. No retuning.",
+  "promotion": "No transfer of replay thresholds to a differently fitted or calibrated production model. Expansion of the deployed policy requires evidence from recordings excluded from historical production training/calibration/selection. Preserve the existing 15 if such recordings are unavailable."
+}

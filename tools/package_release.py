@@ -1,0 +1,49 @@
+"""Build a portable, checksummed project release without the unknown-license backbone."""
+import hashlib
+import json
+import zipfile
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT.parent / "WildlifeAI_Studio_v1.0.0.zip"
+SIDECAR = OUT.with_suffix(OUT.suffix + ".sha256")
+MANIFEST = OUT.with_suffix(".manifest.json")
+
+
+def include(path: Path) -> bool:
+    rel = path.relative_to(ROOT)
+    parts = set(rel.parts)
+    if parts & {".git", "__pycache__", "node_modules", "dist", ".venv"}:
+        return False
+    if rel.parts[:2] == ("assets", "model"):
+        return False
+    if rel.as_posix() == "assets/perch_v2.onnx" or rel.suffix in {".pyc", ".log"}:
+        return False
+    return path.is_file()
+
+
+def main() -> None:
+    files = sorted(p for p in ROOT.rglob("*") if include(p))
+    with zipfile.ZipFile(OUT, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
+        for path in files:
+            zf.write(path, (Path("wildlife-ai-studio-v1.0.0") / path.relative_to(ROOT)).as_posix())
+    with OUT.open("rb") as stream:
+        digest = hashlib.file_digest(stream, "sha256").hexdigest()
+    SIDECAR.write_text(f"{digest}  {OUT.name}\n", encoding="ascii")
+    data = {
+        "version": "1.0.0",
+        "built_on": date.today().isoformat(),
+        "archive": OUT.name,
+        "bytes": OUT.stat().st_size,
+        "sha256": digest,
+        "files": len(files),
+        "perch_onnx_included": False,
+        "perch_reason": "Source dataset metadata lists the ONNX license as unknown; tools/prepare.py retrieves it from its pinned source and verifies SHA-256.",
+    }
+    MANIFEST.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(data, indent=2))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,106 @@
+{
+  "scope": "Kaggle CPU, in-process multipart HTTP TestClient, includes decoding and response serialization; parity uses previously evaluated development examples.",
+  "versions": {
+    "onnxruntime": "1.32.0",
+    "torch": "2.11.0+cpu",
+    "numpy": "2.1.3",
+    "scikit-learn": "1.6.1",
+    "fastapi": "0.116.1",
+    "starlette": "0.47.3",
+    "scipy": "1.16.3",
+    "soundfile": "0.14.0",
+    "soxr": "1.1.0",
+    "librosa": "0.11.0",
+    "joblib": "1.6.0",
+    "pandas": "2.3.3",
+    "Pillow": "13.0.0"
+  },
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "onnx_sha256": "bf0c8467a924cb074663970ca4a0ab1e143602121930209657d0dff5d5cefa1f",
+  "onnx_bytes": 409148616,
+  "unit_tests": {
+    "run": 4,
+    "passed": true,
+    "errors": "[]",
+    "failures": "[]"
+  },
+  "model_load_s": 8.689166776999969,
+  "info": {
+    "model_version": "wildlife-v3.1",
+    "focal_classes": 206,
+    "soundscape_classes": 234,
+    "alert_classes": 15,
+    "max_seconds": 120,
+    "max_bytes": 67108864,
+    "formats": [
+      "wav",
+      "ogg",
+      "flac"
+    ]
+  },
+  "perch_batch": 3,
+  "request_seconds": {
+    "first_five_seconds": 0.9583361589999413,
+    "warm_five_seconds": 0.7427341930000466,
+    "warm_60s_soundscape": 6.904671255000039,
+    "warm_single": 0.6181279499999164,
+    "short_silence": 0.563552854999898,
+    "short_stereo_noise": 0.591092591000006,
+    "synthetic_8s": 1.2874955809999165
+  },
+  "overlapping_species": {
+    "duration": 5.0,
+    "alert_ids": [
+      "24279",
+      "555146",
+      "65380",
+      "66971"
+    ],
+    "primary": null,
+    "windows": 1
+  },
+  "same_worker_determinism": true,
+  "soundscape_reference": {
+    "duration": 60.0,
+    "alert_ids": [
+      "22973"
+    ],
+    "primary": null,
+    "windows": 12,
+    "max_top5_focal_error": 1.1920928955078125e-07,
+    "max_all_234_rank_error": 0.0,
+    "values": 2808
+  },
+  "focal_reference": {
+    "duration": 5.0,
+    "alert_ids": [],
+    "primary": {
+      "id": "rufgna3",
+      "common": "Rufous Gnateater",
+      "scientific": "Conopophaga lineata",
+      "score": 0.9528324604034424
+    },
+    "windows": 1,
+    "max_top5_error": 1.862645149230957e-09
+  },
+  "silence": {
+    "duration": 1.0,
+    "alert_ids": [],
+    "primary": null,
+    "windows": 1
+  },
+  "stereo_noise": {
+    "duration": 0.15875,
+    "alert_ids": [],
+    "primary": null,
+    "windows": 1
+  },
+  "synthetic": {
+    "duration": 8.0,
+    "alert_ids": [],
+    "primary": null,
+    "windows": 2
+  },
+  "peak_process_rss_mib": 1251.2890625,
+  "passed": true
+}\n

@@ -1,0 +1,10 @@
+.git
+**/__pycache__
+frontend/node_modules
+frontend/dist
+assets/model.zip
+evaluation
+demo
+evidence
+notebooks
+docs

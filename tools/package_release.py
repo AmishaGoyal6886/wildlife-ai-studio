@@ -1,4 +1,4 @@
-"""Build a portable, checksummed project release without the unknown-license backbone."""
+"""Build a portable, checksummed project release without the separately retrieved backbone."""
 import hashlib
 import json
 import zipfile
@@ -6,7 +6,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 OUT = ROOT.parent / f"WildlifeAI_Studio_v{VERSION}.zip"
 SIDECAR = OUT.with_suffix(OUT.suffix + ".sha256")
 MANIFEST = OUT.with_suffix(".manifest.json")
@@ -40,7 +40,7 @@ def main() -> None:
         "sha256": digest,
         "files": len(files),
         "perch_onnx_included": False,
-        "perch_reason": "Source dataset metadata lists the ONNX license as unknown; tools/prepare.py retrieves it from its pinned source and verifies SHA-256.",
+        "perch_reason": "The separately retrieved ONNX matches the Apache-2.0 justinchuby/Perch-onnx artifact; tools/prepare.py retrieves it from its pinned source and verifies SHA-256.",
     }
     MANIFEST.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(data, indent=2))

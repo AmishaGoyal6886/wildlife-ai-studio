@@ -241,6 +241,7 @@ function App() {
     [info, setInfo] = useState<Info>({}),
     [file, setFile] = useState<File | null>(null),
     [url, setUrl] = useState(""),
+    [preview, setPreview] = useState<Blob | null>(null),
     [result, setResult] = useState<Result | null>(null),
     [error, setError] = useState(""),
     [busy, setBusy] = useState(false),
@@ -265,21 +266,23 @@ function App() {
       setUrl("");
       return;
     }
-    const u = URL.createObjectURL(file);
+    const u = URL.createObjectURL(preview ?? file);
     setUrl(u);
     return () => URL.revokeObjectURL(u);
-  }, [file]);
+  }, [file, preview]);
   function choose(f?: File) {
     if (!f || busy) return;
     setError("");
-    if (!/\.(wav|ogg|flac)$/i.test(f.name)) {
-      setError("Choose a WAV, OGG or FLAC recording.");
+    if (!/\.(wav|ogg|flac|mp3|m4a|aac|opus|wma|aiff|amr|mp4|webm)$/i.test(f.name)) {
+      setError("Choose one of the supported audio or video formats.");
       return;
     }
+    if (f.size > 64 * 1024 * 1024) { setError("Choose a file up to 64 MiB."); return; }
     if (!f.size) {
       setError("This file is empty. Choose another recording.");
       return;
     }
+    setPreview(null);
     setFile(f);
     setResult(null);
     setSelected(0);
@@ -288,6 +291,7 @@ function App() {
     stop.current = null;
   }
   function clear() {
+    setPreview(null);
     setFile(null);
     setResult(null);
     setError("");
@@ -305,6 +309,7 @@ function App() {
       data.append("file", file);
       const response = await fetch("/api/analyze", {
         method: "POST",
+        headers: { "X-Audio-Preview": "wav" },
         body: data,
       });
       if (!response.ok) {
@@ -317,7 +322,12 @@ function App() {
                 "). Please try again.",
         );
       }
-      const out: Result = await response.json();
+      const { playback_wav, ...out } = await response.json();
+      if (playback_wav) {
+        const bytes = Uint8Array.from(atob(playback_wav), c => c.charCodeAt(0));
+        setPreview(new Blob([bytes], { type: "audio/wav" }));
+        setAudioIssue("");
+      }
       setResult(out);
       setSelected(0);
     } catch (e) {
@@ -395,7 +405,7 @@ function App() {
                 className="sr-only"
                 tabIndex={-1}
                 aria-label="Audio recording"
-                accept=".wav,.ogg,.flac"
+                accept=".wav,.ogg,.flac,.mp3,.m4a,.aac,.opus,.wma,.aiff,.amr,.mp4,.webm"
                 disabled={busy}
                 onChange={(e) => {
                   choose(e.target.files?.[0]);
@@ -446,7 +456,7 @@ function App() {
               )}
               <div className="actions">
                 <small className="mono">
-                  WAV / OGG / FLAC <span>·</span> UP TO 2 MIN
+                  WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM <span>·</span> 2 MIN / 64 MiB
                 </small>
                 <button
                   className="primary"

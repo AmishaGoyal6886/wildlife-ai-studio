@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "heads": {
     "source": "tarang02agrawal/wildlifeai-college-research-system/2",
     "file": "WildlifeAI_models.zip",
@@ -28,6 +28,8 @@
     "dataset_version": 1,
     "file": "perch_v2.onnx",
     "bytes": 409148616,
-    "sha256": "bf0c8467a924cb074663970ca4a0ab1e143602121930209657d0dff5d5cefa1f"
+    "sha256": "bf0c8467a924cb074663970ca4a0ab1e143602121930209657d0dff5d5cefa1f",
+    "license": "Apache-2.0",
+    "identical_release": "https://huggingface.co/justinchuby/Perch-onnx/tree/da88bf8c37c0b3068fc706fe509f633b9fbd28c1"
   }
 }

@@ -1,0 +1,540 @@
+{
+  "origin": "http://127.0.0.1:7861",
+  "model_backed": true,
+  "cases": {
+    "wav": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.5344033241271973
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "burowl",
+          "22967"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "ogg": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.5717473030090332
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "burowl",
+          "grasal3"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "flac": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.5344033241271973
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "burowl",
+          "22967"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "mp3": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.6041721105575562
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "burowl",
+          "grasal3"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "m4a": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3.008,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.5395441055297852
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "burowl",
+          "rubthr1"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "aac": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3.04,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.5092517733573914
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "burowl",
+          "22967"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "opus": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.5051350593566895
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "burowl",
+          "compau",
+          "rubthr1"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "wma": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 2.944,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.54518061876297
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "burowl",
+          "rubthr1"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "aiff": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.5344033241271973
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "burowl",
+          "22967"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "amr": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3.02,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.7036656737327576
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "grasal3",
+          "sobcac1"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "mp4": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3.008,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.5395441055297852
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "compau",
+          "burowl",
+          "rubthr1"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "webm": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 3,
+        "windows": 1,
+        "primary": {
+          "id": "bkcdon",
+          "common": "Black-capped Donacobius",
+          "scientific": "Donacobius atricapilla",
+          "score": 0.5269716382026672
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "bkcdon",
+          "22973",
+          "burowl",
+          "compau",
+          "rubthr1"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "labeled-mp3": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 5,
+        "windows": 1,
+        "primary": {
+          "id": "1161364",
+          "common": "Guyalna cuta",
+          "scientific": "Guyalna cuta",
+          "score": 0.5332359075546265
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "1161364",
+          "trokin",
+          "houspa",
+          "whtdov",
+          "rinkin1"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "single": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 5,
+        "windows": 1,
+        "primary": {
+          "id": "1161364",
+          "common": "Guyalna cuta",
+          "scientific": "Guyalna cuta",
+          "score": 0.5574475526809692
+        },
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "1161364",
+          "whtdov",
+          "houspa",
+          "trokin",
+          "roahaw"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true
+      }
+    },
+    "overlap": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 5,
+        "windows": 1,
+        "primary": null,
+        "alert_ids": [
+          "24279",
+          "555146",
+          "65380",
+          "66971"
+        ],
+        "ranked_focal_top5": [
+          "24279",
+          "65380",
+          "24285",
+          "66971",
+          "555146"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true,
+        "annotation_match_count": 4,
+        "annotation_species_count": 5
+      }
+    },
+    "silence": {
+      "status": 200,
+      "alert_classes": 15,
+      "page_errors": [],
+      "prediction": {
+        "model_version": "wildlife-v3.1",
+        "duration": 5,
+        "windows": 1,
+        "primary": null,
+        "alert_ids": [],
+        "ranked_focal_top5": [
+          "trokin",
+          "houspa",
+          "brnowl",
+          "coffal1",
+          "trsowl"
+        ],
+        "score_types": {
+          "focal": "ensemble score",
+          "soundscape": "calibration reference percentile (0\u00e2\u20ac\u201c1)"
+        },
+        "waveform_points": 512,
+        "spectrogram_rendered": true,
+        "audio_player_present": true,
+        "timeline_playback_advanced": true,
+        "json_csv_exports_match": true,
+        "uncertain_no_alerts": true
+      }
+    },
+    "invalid": {
+      "status": 422,
+      "alert_classes": 15,
+      "page_errors": [],
+      "error": "The audio file could not be decoded."
+    }
+  },
+  "passed": true,
+  "tested_at": "2026-11-27T14:27:00.129Z"
+}

@@ -1,6 +1,14 @@
 # Wildlife AI V3 product release report
 
-Version: 1.0.1
+## Version 1.0.2
+
+Docker and Edge completed real upload, inference, timeline playback, spectrogram and CSV/JSON export checks for WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4 and WEBM. Both video samples contained a video track and an audio track. Audio duration and time windows reflect the decoded samples, including codec padding. See the [format test evidence](demo/v1.0.2-local.json).
+
+Through the password-protected Cloudflare HTTPS endpoint, the MP3 and WAV both returned Guyalna cuta (ID 1161364). The overlap returned four matching alerts for five annotated species. Silence returned no primary or alerts. Malformed audio returned 422. Duration over 120 seconds and video without audio also returned 422 in the local Docker tests. The existing four API tests passed. The HTTPS gateway returned 401 without viewer credentials, and the tested model file paths returned 404. See the [HTTPS evidence](demo/v1.0.2-https.json) and [hosting and licensing review](docs/hosting-v1.0.2.md).
+
+The models, class order, and alert thresholds are the v1.0.1 artifacts. These release checks used development examples to verify software behavior. The research metrics below come from earlier evaluations.
+
+## Archived v1.0.1 report
 
 ## Preserved research benchmarks
 

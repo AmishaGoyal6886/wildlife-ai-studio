@@ -5,6 +5,8 @@ import csv
 import io
 import json
 import os
+import subprocess
+from .media import decode_media
 from pathlib import Path
 
 import joblib
@@ -28,22 +30,40 @@ class InvalidAudio(ValueError):
 
 
 def decode(file):
+    if isinstance(file, (Path, str)):
+        with open(file, "rb") as stream:
+            return decode(stream)
+    file.seek(0, 2)
+    if file.tell() > MAX_BYTES:
+        raise InvalidAudio("Upload exceeds 64 MiB.")
+    file.seek(0)
     try:
         with sf.SoundFile(file) as stream:
             if stream.format not in FORMATS:
-                raise InvalidAudio("Use a WAV, OGG or FLAC recording.")
+                raise sf.LibsndfileError(1)
             if not (1 <= stream.channels <= 8 and 1000 <= stream.samplerate <= 192000):
                 raise InvalidAudio("Use 1–8 channels and a sample rate between 1 and 192 kHz.")
             rate = stream.samplerate
             if not 0 < stream.frames <= MAX_SECONDS * rate:
                 raise InvalidAudio("Recordings must contain audio and be at most two minutes long.")
             # Downmix blocks before concatenation to bound transient memory for multichannel input.
-            chunks = [block.mean(axis=1) for block in stream.blocks(blocksize=32768, dtype="float32", always_2d=True)]
+            chunks = []
+            frames = 0
+            for block in stream.blocks(blocksize=32768, dtype="float32", always_2d=True):
+                frames += len(block)
+                if frames > MAX_SECONDS * rate:
+                    raise InvalidAudio("Recordings must be at most two minutes long.")
+                chunks.append(block.mean(axis=1))
             if not chunks:
                 raise InvalidAudio("No decodable audio samples.")
             wave = np.concatenate(chunks)
-    except (sf.LibsndfileError, RuntimeError, OSError) as exc:
-        raise InvalidAudio("The audio file could not be decoded.") from exc
+    except (sf.LibsndfileError, RuntimeError, OSError):
+        try:
+            wave, rate = decode_media(file, MAX_BYTES, MAX_SECONDS)
+        except ValueError as exc:
+            raise InvalidAudio(str(exc)) from exc
+        except (OSError, subprocess.SubprocessError, KeyError) as exc:
+            raise InvalidAudio("The audio file could not be decoded.") from exc
     if not np.isfinite(wave).all():
         raise InvalidAudio("The recording contains invalid samples.")
     if rate != RATE:
@@ -125,6 +145,14 @@ class Recognizer:
 
     def analyze(self, file):
         return self.analyze_wave(decode(file))
+
+    def analyze_with_playback(self, file):
+        wave = decode(file)
+        result = self.analyze_wave(wave)
+        buffer = io.BytesIO()
+        sf.write(buffer, wave, RATE, format="WAV", subtype="PCM_16")
+        result["playback_wav"] = base64.b64encode(buffer.getbuffer()).decode("ascii")
+        return result
 
     def analyze_wave(self, wave):
         starts = np.arange(0, len(wave), WINDOW)/RATE

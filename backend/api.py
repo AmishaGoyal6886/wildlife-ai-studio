@@ -10,6 +10,7 @@ from starlette.formparsers import MultiPartException, MultiPartParser
 from starlette.staticfiles import StaticFiles
 from threadpoolctl import threadpool_limits
 
+from .media import EXTENSIONS
 from .infer import InvalidAudio, MAX_BYTES, MAX_SECONDS, Recognizer, VERSION
 
 
@@ -36,9 +37,9 @@ def create_app(factory=None):
     @app.get("/api/info")
     def info():
         model = app.state.model
-        return dict(model_version=VERSION, focal_classes=len(model.focal_labels), soundscape_classes=len(model.labels),
+        return dict(release="1.0.2",model_version=VERSION, focal_classes=len(model.focal_labels), soundscape_classes=len(model.labels),
                     alert_classes=int(model.eligible.sum()), max_seconds=MAX_SECONDS, max_bytes=MAX_BYTES,
-                    formats=["wav","ogg","flac"])
+                    formats=EXTENSIONS)
 
     @app.post("/api/analyze")
     async def analyze(request:Request):
@@ -74,10 +75,11 @@ def create_app(factory=None):
                     raise HTTPException(400,"Choose a recording in the file field.")
                 if (upload.size or 0) > MAX_BYTES:
                     raise HTTPException(413,"Upload exceeds the 64 MiB limit.")
-                if Path(upload.filename).suffix.lower() not in {".wav",".ogg",".flac"}:
-                    raise HTTPException(415,"Supported file types are WAV, OGG and FLAC.")
+                if Path(upload.filename).suffix.lower()[1:] not in EXTENSIONS:
+                    raise HTTPException(415,"Use one of the supported audio or video formats.")
                 try:
-                    return await run_in_threadpool(app.state.model.analyze,upload.file)
+                    method = (app.state.model.analyze_with_playback if request.headers.get("x-audio-preview") == "wav" else app.state.model.analyze)
+                    return await run_in_threadpool(method,upload.file)
                 except InvalidAudio as exc:
                     raise HTTPException(422,str(exc)) from exc
 

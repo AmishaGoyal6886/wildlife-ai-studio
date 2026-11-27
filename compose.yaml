@@ -2,6 +2,9 @@ services:
   wildlife:
     build: .
     ports:
-      - "127.0.0.1:7860:7860"
+      - "127.0.0.1:7861:7860"
+    mem_limit: 3g
+    pids_limit: 256
+    security_opt: ["no-new-privileges:true"]
     init: true
     restart: unless-stopped

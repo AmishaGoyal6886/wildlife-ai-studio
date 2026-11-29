@@ -35,6 +35,8 @@ export type Result = {
   unified?: UnifiedResult;
 };
 export type Info = {
+  max_bytes?: number;
+  max_seconds?: number;
   model_version?: string;
   alert_classes?: number;
   focal_classes?: number;

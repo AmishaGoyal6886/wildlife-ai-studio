@@ -10,6 +10,7 @@ import {
   name,
 } from "./types";
 import "./style.css";
+import { demoPath, examplesOnly, savedExamplesAvailable } from "./hosting";
 import { SpeciesName } from "./SpeciesName";
 import { Coverage, ExplorationWindow } from "./Exploration";
 import { UnifiedOverview, UnifiedWindowDetail } from "./Unified";
@@ -257,8 +258,10 @@ function App() {
   const [demoLoading, setDemoLoading] = useState(false);
   const player = useRef<HTMLAudioElement>(null),
     stop = useRef<number | null>(null);
+  const maxBytes = info.max_bytes ?? (import.meta.env.MODE === "public" ? 4 : 64) * 1024 ** 2;
+  const maxSeconds = info.max_seconds ?? (import.meta.env.MODE === "public" ? 20 : 120);
   useEffect(() => {
-    fetch("/api/info")
+    if (!examplesOnly) fetch("/api/info")
       .then((r) => (r.ok ? r.json() : {}))
       .then(setInfo)
       .catch(() => {});
@@ -282,7 +285,7 @@ function App() {
       setError("Choose one of the supported audio or video formats.");
       return;
     }
-    if (f.size > 64 * 1024 * 1024) { setError("Choose a file up to 64 MiB."); return; }
+    if (f.size > maxBytes) { setError(`Choose a file up to ${maxBytes / 1024 ** 2} MiB.`); return; }
     if (!f.size) {
       setError("This file is empty. Choose another recording.");
       return;
@@ -309,10 +312,19 @@ function App() {
     setDemoLoading(true);
     setError("");
     try {
-      const response = await fetch(`/demos/${filename}`);
+      const response = await fetch(demoPath(filename));
       if (!response.ok) throw Error("The example could not be loaded. Please upload a recording.");
       const blob = await response.blob();
-      choose(new File([blob], filename, { type: blob.type }));
+      const recording = new File([blob], filename, { type: blob.type });
+      if (examplesOnly) {
+        const saved = await fetch(demoPath(filename + ".json"));
+        if (!saved.ok) throw Error("The saved analysis could not be loaded.");
+        const analysis: Result = await saved.json();
+        choose(recording);
+        setResult(analysis);
+      } else {
+        choose(recording);
+      }
     } catch (e) { setError(e instanceof Error ? e.message : "Example unavailable."); }
     finally { setDemoLoading(false); }
   }
@@ -413,8 +425,14 @@ function App() {
             <section className="card input-card">
               <div className="sectionhead">
                 <Icon id="headphones" />
-                <h2>Audio input</h2>
+                <h2>{examplesOnly ? "Explore a saved analysis" : "Audio input"}</h2>
               </div>
+              {examplesOnly ? <>
+                <p>Play a recording and inspect its saved model output, or <a href="./">upload your own recording for live analysis</a>.</p>
+                <div className="demo-actions">{[["Indian Nightjar","indian-nightjar.ogg"],["Overlapping chorus","overlapping-chorus.ogg"],["Silence","silence.wav"]].map(([label,filename])=><button key={filename} disabled={demoLoading} onClick={()=>loadExample(filename)}>{label}</button>)}</div>
+                <small role="status">{demoLoading ? "Loading example…" : file ? "Saved result · " + file.name : "Select an example to see its timeline and predictions."}</small>
+                <p><a href={demoPath("ATTRIBUTION.html")}>Recording credits</a></p>
+              </> : <>
               <p className="muted input-caption">Upload audio or video. Explore matches and uncertainty.</p>
               {!file ? (
                 <div
@@ -465,7 +483,7 @@ function App() {
                 </div>
               )}
               <div className="actions">
-                <details className="format-help"><summary>14 formats · 2 min · 64 MiB</summary><p>WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG and MPG. Video uses its first audio track.</p></details>
+                <details className="format-help"><summary>14 formats · {maxSeconds === 120 ? "2 min" : maxSeconds + " s"} · {maxBytes / 1024 ** 2} MiB</summary><p>WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG and MPG. Video uses its first audio track.</p></details>
                 <button
                   className="primary"
                   onClick={analyze}
@@ -482,15 +500,16 @@ function App() {
                 <ol><li>Choose a recording, or load an example below, then select Analyze recording.</li><li>Read the primary suggestion and its reliability label. Exploratory candidates and historical threshold alerts are not confirmed sightings.</li><li>Select timeline windows to listen, inspect the spectrogram, and export CSV or JSON. Advanced Analysis keeps the original model scores.</li></ol>
                 <div className="demo-actions">{[["Indian Nightjar", "indian-nightjar.ogg"], ["Overlapping chorus", "overlapping-chorus.ogg"], ["Silence", "silence.wav"], ["Unsupported test tone", "unsupported-tone.wav"]].map(([label, filename]) => <button key={filename} type="button" disabled={busy || demoLoading} onClick={() => loadExample(filename)}>{label}</button>)}</div>
                 <p className="muted" role="status">{demoLoading ? "Loading example…" : "Examples demonstrate behavior, including missed calls and abstention; they are not an accuracy test."}</p>
-                <p className="muted">Nightjar: Gypsypkd, public domain. Chorus: Sueur, Pavoine, Hamerlynck &amp; Duvail (2008), CC BY 2.5; four-second source excerpt. <a href="/demos/ATTRIBUTION.html" target="_blank" rel="noreferrer">Sources, licenses &amp; downloads</a>.</p>
+                <p className="muted">Nightjar: Gypsypkd, public domain. Chorus: Sueur, Pavoine, Hamerlynck &amp; Duvail (2008), CC BY 2.5; four-second source excerpt. <a href={demoPath("ATTRIBUTION.html")} target="_blank" rel="noreferrer">Sources, licenses &amp; downloads</a>.</p>
               </details>
               </details>
+              </>}
               {busy && (
                 <div className="processing" role="status"><span className="wave-bars" aria-hidden="true"><i/><i/><i/><i/><i/></span><span>Listening to your recording…<small>Finding matches across each window.</small></span></div>
               )}
               {error && (
                 <p role="alert" className="error">
-                  {error}
+                  {error} {savedExamplesAvailable && !examplesOnly && <a href="?examples=1">Explore saved examples</a>}
                 </p>
               )}
             </section>

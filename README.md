@@ -12,7 +12,7 @@ app_port: 7860
 
 **One upload. One automatic analysis.** Wildlife AI combines specialized research models with the full native Perch taxonomy, then suggests a species or abstains. Explore potential simultaneous callers and their timeline without choosing a model. Model-specific diagnostics stay in Advanced Analysis.
 
-[**Watch the recorded demo**](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/unified-v1.2.mp4) · [Temporary HTTPS dashboard](https://premises-elderly-registered-notebook.trycloudflare.com) · [Download v1.2.0](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.2.0)
+[**Open the public dashboard**](https://wildlife-ai-audio-lab.vercel.app) · [Watch the recorded demo](https://github.com/Tarang06go/Tarang06go/blob/main/wildlife-ai-studio/unified-v1.2.mp4) · [Download v1.2.0](https://github.com/Tarang06go/wildlife-ai-studio/releases/tag/v1.2.0)
 
 ![Python](https://img.shields.io/badge/Python-3.12-214a38) ![Perch](https://img.shields.io/badge/Perch-V2-49644c) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-CPU-334c44) ![FastAPI](https://img.shields.io/badge/FastAPI-inference-36715f) ![React](https://img.shields.io/badge/React-TypeScript-405a52) ![Docker](https://img.shields.io/badge/Docker-Linux-6a6247)
 
@@ -111,7 +111,7 @@ Open [localhost:7861](http://127.0.0.1:7861). Preparation verifies the Perch bac
 
 **Inputs:** WAV, OGG, FLAC, MP3, M4A, AAC, OPUS, WMA, AIFF, AMR, MP4, WEBM, MPEG and MPG. The first audio track is analyzed. Limits are 120 seconds and 64 MiB. [Final 14-format verification](evaluation/release-final/browser-formats.json) · [Final HTTPS workflow and restart](evaluation/release-final/README.md)
 
-**Hosting:** The password-protected HTTPS demo uses a temporary Cloudflare Tunnel. It requires the owner’s PC, Docker and connector to stay online. Restarting the connector can change the address. The public recorded demo works independently of the tunnel.
+The public dashboard runs on Vercel Hobby. Visitors can upload a recording up to **4 MiB and 20 seconds** without signing in. The static frontend and private CPU inference container run independently of the owner's PC. The local Docker edition supports 64 MiB and 120 seconds. [Hosting and verification](docs/public-hosting.md).
 
 ## Attribution and privacy
 

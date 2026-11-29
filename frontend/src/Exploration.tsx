@@ -3,9 +3,11 @@ import { Activity, Info, Result, Species, name } from "./types";
 import { ScientificName, SpeciesName } from "./SpeciesName";
 
 export function Coverage({ mode, info }: { mode: string; info: Info }) {
+  const [open, setOpen] = useState(false);
   const [query, setQuery] = useState(""), [found, setFound] = useState<{total:number; results:Species[]} | null>(null);
   const [error, setError] = useState("");
   useEffect(() => {
+    if (!open) return;
     const controller = new AbortController();
     const timer = setTimeout(() => {
       setFound(null); setError("");
@@ -14,8 +16,8 @@ export function Coverage({ mode, info }: { mode: string; info: Info }) {
         .catch(e => {if(e.name !== "AbortError") setError("Species search is temporarily unavailable.")});
     }, 250);
     return () => { clearTimeout(timer); controller.abort(); };
-  }, [query, mode]);
-  return <details className="coverage"><summary>Search supported species · {mode === "broad" ? (info.native_taxonomy?.taxon_count ?? 14597).toLocaleString() + " native taxa" : "234 soundscape classes"}</summary>
+  }, [query, mode, open]);
+  return <details className="coverage" onToggle={event=>setOpen(event.currentTarget.open)}><summary>Search supported species · {mode === "broad" ? (info.native_taxonomy?.taxon_count ?? 14597).toLocaleString() + " native taxa" : "234 soundscape classes"}</summary>
     <label>Common or scientific name<input type="search" value={query} maxLength={100} onChange={e => setQuery(e.target.value)} placeholder="e.g. Indian Peafowl or Pavo cristatus" /></label>
     <p className="muted">Coverage means the model has an output, not verified recognition accuracy. Common names are provided only where mapped; scientific-name search covers all native taxa.</p>
     <p role="status">{error || (found ? `${found.total.toLocaleString()} matches${found.total > 50 ? " · first 50 shown" : ""}` : "Searching…")}</p>

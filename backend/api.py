@@ -22,7 +22,7 @@ def load_dashboard_model():
     return model
 
 
-def create_app(factory=None):
+def create_app(factory=None, *, max_bytes=MAX_BYTES, max_seconds=MAX_SECONDS):
     @asynccontextmanager
     async def lifespan(app):
         load = factory or load_dashboard_model
@@ -46,7 +46,7 @@ def create_app(factory=None):
     def info():
         model = app.state.model
         return dict(release="1.2.0",model_version=VERSION, focal_classes=len(model.focal_labels), soundscape_classes=len(model.labels),
-                    alert_classes=int(model.eligible.sum()), max_seconds=MAX_SECONDS, max_bytes=MAX_BYTES,
+                    alert_classes=int(model.eligible.sum()), max_seconds=max_seconds, max_bytes=max_bytes,
                     formats=EXTENSIONS, native_taxonomy=getattr(getattr(model,"explorer",None),"metadata",None), countries=COUNTRIES)
 
     @app.get("/api/species")
@@ -80,8 +80,9 @@ def create_app(factory=None):
             size = int(request.headers.get("content-length","0"))
         except ValueError:
             raise HTTPException(400,"Invalid content length.")
-        if size > MAX_BYTES + 65536:
-            raise HTTPException(413,"Upload exceeds the 64 MiB limit.")
+        size_error = f"Upload exceeds the {max_bytes // 1024**2} MiB limit."
+        if size > max_bytes + 65536:
+            raise HTTPException(413,size_error)
         if app.state.busy.locked():
             raise HTTPException(429,"Another recording is processing. Please retry shortly.",headers={"Retry-After":"5"})
 
@@ -89,23 +90,23 @@ def create_app(factory=None):
             received = 0
             async for chunk in request.stream():
                 received += len(chunk)
-                if received > MAX_BYTES + 65536:
-                    raise MultiPartException("Upload exceeds the 64 MiB limit.")
+                if received > max_bytes + 65536:
+                    raise MultiPartException(size_error)
                 yield chunk
 
         async with app.state.busy:
             try:
                 form = await MultiPartParser(request.headers,chunks(),max_files=1,max_fields=0).parse()
             except MultiPartException as exc:
-                raise HTTPException(413 if "64 MiB" in exc.message else 400,exc.message) from exc
+                raise HTTPException(413 if exc.message == size_error else 400,exc.message) from exc
             except ValueError as exc:
                 raise HTTPException(400,"Invalid multipart data.") from exc
             try:
                 upload = form.get("file")
                 if not isinstance(upload,UploadFile) or not upload.filename:
                     raise HTTPException(400,"Choose a recording in the file field.")
-                if (upload.size or 0) > MAX_BYTES:
-                    raise HTTPException(413,"Upload exceeds the 64 MiB limit.")
+                if (upload.size or 0) > max_bytes:
+                    raise HTTPException(413,size_error)
                 if Path(upload.filename).suffix.lower()[1:] not in EXTENSIONS:
                     raise HTTPException(415,"Use one of the supported audio or video formats.")
                 try:
